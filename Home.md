@@ -7,7 +7,7 @@ Each week we will discuss a different paper. The paper to discuss is announced a
 
 The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick of the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
-Time and location: Wednesdays 11am, Room tdb.
+Time and location: Wednesdays 11am in Wean 4220.
 Organizer: tbd.
 
 ## Agenda
