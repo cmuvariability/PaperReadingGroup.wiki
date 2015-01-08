@@ -13,7 +13,7 @@ Organizer: tbd.
 ## Agenda
 
 ### Jan 14 2015
-Xuejun Yang, Yang Chen, Eric Eide and John Regehr. Finding and Understanding Bugs in C Compilers. Proc. of PLDI: 283—294 (2011) [PDF](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf)
+Xuejun Yang, Yang Chen, Eric Eide and John Regehr. [Finding and Understanding Bugs in C Compilers](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf). Proc. of PLDI: 283—294 (2011) 
 Moderator: Christian
 
 ## Suggestions for future readings
