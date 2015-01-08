@@ -7,16 +7,16 @@ Each week we will discuss a different paper. The paper to discuss is announced a
 
 The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick of the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
-Time and location: tbd.
+Time and location: Wednesdays 11am, Room tdb.
 Organizer: tbd.
 
-Agenda
-===
+## Agenda
 
-* Xuejun Yang, Yang Chen, Eric Eide and John Regehr. Finding and Understanding Bugs in C Compilers. Proc. of PLDI: 283—294 (2011)
+### Jan 14
+Xuejun Yang, Yang Chen, Eric Eide and John Regehr. Finding and Understanding Bugs in C Compilers. Proc. of PLDI: 283—294 (2011) [PDF](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf)
 
-Pool of potential papers
-===
+## Pool of potential papers
+
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
 
  * Batory, Don, Jacob Neal Sarvela, and Axel Rauschmayer. "Scaling step-wise refinement." Software Engineering, IEEE Transactions on 30.6 (2004): 355-371.
