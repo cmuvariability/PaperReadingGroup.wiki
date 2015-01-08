@@ -16,7 +16,7 @@ Organizer: tbd.
 Xuejun Yang, Yang Chen, Eric Eide and John Regehr. Finding and Understanding Bugs in C Compilers. Proc. of PLDI: 283—294 (2011) [PDF](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf)
 Moderator: Christian
 
-## Pool of potential papers
+## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
 
