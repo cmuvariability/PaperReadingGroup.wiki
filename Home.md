@@ -34,3 +34,7 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
  * Programming with Crosscutting Effective Views. Doug Janzen and Kris De Volder. Proc. of ECOOP: 275—306 (2004)
  * mbeddr
  * on peer reviews, e.g., Conference Reviewing Considered Harmful. Thomas Anderson. SIGOPS Oper. Syst. Rev. 43(2): 108—116 (2009)
+ * Revisiting Information Hiding: Reflections on Classical and Nonclassical Modularity (Ostermann, Giarrusso, Kaestner, Rendel)
+ * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
+ * Delta debugging
+ * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
