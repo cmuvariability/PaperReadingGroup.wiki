@@ -37,5 +37,5 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
  * something on peer reviews, e.g., Conference Reviewing Considered Harmful. Thomas Anderson. SIGOPS Oper. Syst. Rev. 43(2): 108—116 (2009)
  * Revisiting Information Hiding: Reflections on Classical and Nonclassical Modularity (Ostermann, Giarrusso, Kaestner, Rendel)
  * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
- * Delta debugging
+ * something on Delta debugging, preferably one of the follow up papers
  * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
