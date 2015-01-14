@@ -13,14 +13,15 @@ Organizer: Gabriel Ferreira.
 ## Agenda
 
 ### Jan 14 2015
-Xuejun Yang, Yang Chen, Eric Eide and John Regehr. [Finding and Understanding Bugs in C Compilers](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf). Proc. of PLDI: 283—294 (2011) 
-Moderator: Christian
+Xuejun Yang, Yang Chen, Eric Eide and John Regehr. [Finding and Understanding Bugs in C Compilers](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf). Proc. of PLDI: 283—294 (2011) **Moderator: Christian**
+
+### Jan 21 2015
+Batory, Don, Jacob Neal Sarvela, and Axel Rauschmayer. [Scaling step-wise refinement](ftp://ftp.cs.utexas.edu/pub/predator/TSE-AHEAD.pdf). Software Engineering, IEEE Transactions on 30.6 (2004): 355-371. **Moderator: Gabriel**
 
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
 
- * Batory, Don, Jacob Neal Sarvela, and Axel Rauschmayer. "Scaling step-wise refinement." Software Engineering, IEEE Transactions on 30.6 (2004): 355-371.
  * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
  * Robert J. Walker, Shreya Rawal and Jonathan Sillito. Do crosscutting concerns cause modularity problems?. Proc. of ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering (FSE) (2012)
  * Five Misunderstandings About Case-Study Research. Bent Flyvbjerg. Qualitative Inquiry 12(2): 219—245 (2006)
