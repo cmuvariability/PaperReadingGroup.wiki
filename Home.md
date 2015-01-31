@@ -19,7 +19,7 @@ Xuejun Yang, Yang Chen, Eric Eide and John Regehr. [Finding and Understanding Bu
 Batory, Don, Jacob Neal Sarvela, and Axel Rauschmayer. [Scaling step-wise refinement](ftp://ftp.cs.utexas.edu/pub/predator/TSE-AHEAD.pdf). Software Engineering, IEEE Transactions on 30.6 (2004): 355-371. **Moderator: Gabriel**
 
 ### Feb 04 2015
-Godefroid, Patrice, Nils Klarlund, and Koushik Sen. [DART: directed automated random testing](http://srl.cs.berkeley.edu/~ksen/papers/dart.ps). ACM Sigplan Notices. Vol. 40. No. 6. ACM, 2005. **Moderator: Shurui**
+Godefroid, Patrice, Nils Klarlund, and Koushik Sen. [DART: directed automated random testing](https://dl.acm.org/citation.cfm?id=1065036). ACM Sigplan Notices. Vol. 40. No. 6. ACM, 2005. **Moderator: Shurui**
 
 ## Suggestions for future readings
 
