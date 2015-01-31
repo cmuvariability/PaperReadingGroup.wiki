@@ -18,6 +18,9 @@ Xuejun Yang, Yang Chen, Eric Eide and John Regehr. [Finding and Understanding Bu
 ### Jan 21 2015
 Batory, Don, Jacob Neal Sarvela, and Axel Rauschmayer. [Scaling step-wise refinement](ftp://ftp.cs.utexas.edu/pub/predator/TSE-AHEAD.pdf). Software Engineering, IEEE Transactions on 30.6 (2004): 355-371. **Moderator: Gabriel**
 
+### Feb 04 2015
+Godefroid, Patrice, Nils Klarlund, and Koushik Sen. [DART: directed automated random testing](http://srl.cs.berkeley.edu/~ksen/papers/dart.ps). ACM Sigplan Notices. Vol. 40. No. 6. ACM, 2005. **Moderator: Shurui**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
@@ -40,3 +43,4 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
  * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
  * something on Delta debugging, preferably one of the follow up papers
  * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
+ * Evolution in software product lines: Two cases. (Svahnber, Bosch) ???
