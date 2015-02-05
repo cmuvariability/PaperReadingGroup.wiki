@@ -16,10 +16,13 @@ Organizer: Gabriel Ferreira.
 Xuejun Yang, Yang Chen, Eric Eide and John Regehr. [Finding and Understanding Bugs in C Compilers](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf). Proc. of PLDI: 283—294 (2011) **Moderator: Christian**
 
 ### Jan 21 2015
-Batory, Don, Jacob Neal Sarvela, and Axel Rauschmayer. [Scaling step-wise refinement](ftp://ftp.cs.utexas.edu/pub/predator/TSE-AHEAD.pdf). Software Engineering, IEEE Transactions on 30.6 (2004): 355-371. **Moderator: Gabriel**
+Don Batory, Jacob Neal Sarvela, and Axel Rauschmayer. [Scaling step-wise refinement](ftp://ftp.cs.utexas.edu/pub/predator/TSE-AHEAD.pdf). Proc. of ICSE: 187-197 (2003) **Moderator: Gabriel**
 
 ### Feb 04 2015
-Godefroid, Patrice, Nils Klarlund, and Koushik Sen. [DART: directed automated random testing](https://dl.acm.org/citation.cfm?id=1065036). ACM Sigplan Notices. Vol. 40. No. 6. ACM, 2005. **Moderator: Shurui**
+Patrice Godefroid , Nils Klarlund , Koushik Sen. [DART: directed automated random testing](https://dl.acm.org/citation.cfm?id=1065036). Proc. of PLDI: 213-223 (2005). **Moderator: Shurui**
+
+### Feb 11 2015
+Rohan Padhye, Senthil Mani, and Vibha Singhal Sinha. [NeedFeed: taming change notifications by modeling code relevance](http://dl.acm.org/citation.cfm?id=2642985). Proc. of ASE:  665-676 (2014) **Moderator: Raman**
 
 ## Suggestions for future readings
 
