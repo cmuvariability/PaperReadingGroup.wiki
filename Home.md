@@ -24,6 +24,10 @@ Patrice Godefroid , Nils Klarlund , Koushik Sen. [DART: directed automated rando
 ### Feb 11 2015
 Rohan Padhye, Senthil Mani, and Vibha Singhal Sinha. [NeedFeed: taming change notifications by modeling code relevance](http://dl.acm.org/citation.cfm?id=2642985). Proc. of ASE:  665-676 (2014) **Moderator: Raman**
 
+### Feb 18 2015
+Thorsten Berger, Rolf-Helge Pfeiffer, Reinhard Tartler, Steffen Dienst, Krzysztof Czarnecki, Andrzej Wąsowski, Steven She. [Variability mechanisms in software ecosystems](http://www.sciencedirect.com/science/article/pii/S0950584914001220). Information and Software Technology, Vol 56(11): 1520-1535 (2014) 
+**Moderator: Waqar**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
