@@ -28,6 +28,9 @@ Rohan Padhye, Senthil Mani, and Vibha Singhal Sinha. [NeedFeed: taming change no
 Thorsten Berger, Rolf-Helge Pfeiffer, Reinhard Tartler, Steffen Dienst, Krzysztof Czarnecki, Andrzej Wąsowski, Steven She. [Variability mechanisms in software ecosystems](http://www.sciencedirect.com/science/article/pii/S0950584914001220). Information and Software Technology, Vol 56(11): 1520-1535 (2014) 
 **Moderator: Waqar**
 
+### Feb 25 2015
+Joseph Tucek, Weiwei Xiong, and Yuanyuan Zhou. [Efficient online validation with delta execution](http://doi.acm.org/10.1145/1508284.1508267). Proc. of ASPLOS: 193-204 (2009) **Moderator: Chu-Pan**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
