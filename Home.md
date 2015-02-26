@@ -43,14 +43,12 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
  * Feature oriented refactoring of legacy applications. Jia Liu, Don Batory and Christian Lengauer. Proc. of ICSE: 112—121 (2006)
  * Czarnecki, Krzysztof, and Michał Antkiewicz. "Mapping features to models: A template approach based on superimposed variants." In Generative Programming and Component Engineering, pp. 422-437. Springer Berlin Heidelberg, 2005.
  * Thaker, Sahil, Don Batory, David Kitchin, and William Cook. "Safe composition of product lines." In Proceedings of the 6th international conference on Generative programming and component engineering, pp. 95-104. ACM, 2007.
- * something on Dynamic Symbolic Execution (CUTE, DART etc)...
  * The Choice Calculus
  * Declaratively Programming the Mobile Web with Mobl (Hemmel, Visser)
  * Reverse Engineering Feature Models (She, Lotufo, Berger, Wasowski, Czarnecki)
  * Feature-Oriented Programming: A Fresh Look at Objects (Prehofer)
  * Programming with Crosscutting Effective Views. Doug Janzen and Kris De Volder. Proc. of ECOOP: 275—306 (2004)
  * something on mbeddr
- * something on peer reviews, e.g., Conference Reviewing Considered Harmful. Thomas Anderson. SIGOPS Oper. Syst. Rev. 43(2): 108—116 (2009)
  * Revisiting Information Hiding: Reflections on Classical and Nonclassical Modularity (Ostermann, Giarrusso, Kaestner, Rendel)
  * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
  * something on Delta debugging, preferably one of the follow up papers
