@@ -16,20 +16,22 @@ Organizer: Gabriel Ferreira.
 Xuejun Yang, Yang Chen, Eric Eide and John Regehr. [Finding and Understanding Bugs in C Compilers](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf). Proc. of PLDI: 283—294 (2011) **Moderator: Christian**
 
 ### Jan 21 2015
-Don Batory, Jacob Neal Sarvela, and Axel Rauschmayer. [Scaling step-wise refinement](ftp://ftp.cs.utexas.edu/pub/predator/TSE-AHEAD.pdf). Proc. of ICSE: 187-197 (2003) **Moderator: Gabriel**
+Don Batory, Jacob Neal Sarvela, and Axel Rauschmayer. [Scaling Step-wise Refinement](ftp://ftp.cs.utexas.edu/pub/predator/TSE-AHEAD.pdf). Proc. of ICSE: 187-197 (2003) **Moderator: Gabriel**
 
 ### Feb 04 2015
-Patrice Godefroid , Nils Klarlund , Koushik Sen. [DART: directed automated random testing](https://dl.acm.org/citation.cfm?id=1065036). Proc. of PLDI: 213-223 (2005). **Moderator: Shurui**
+Patrice Godefroid , Nils Klarlund , Koushik Sen. [DART: Directed Automated Random Testing](https://dl.acm.org/citation.cfm?id=1065036). Proc. of PLDI: 213-223 (2005). **Moderator: Shurui**
 
 ### Feb 11 2015
-Rohan Padhye, Senthil Mani, and Vibha Singhal Sinha. [NeedFeed: taming change notifications by modeling code relevance](http://dl.acm.org/citation.cfm?id=2642985). Proc. of ASE:  665-676 (2014) **Moderator: Raman**
+Rohan Padhye, Senthil Mani, and Vibha Singhal Sinha. [NeedFeed: Taming Change Notifications by Modeling Code Relevance](http://dl.acm.org/citation.cfm?id=2642985). Proc. of ASE:  665-676 (2014) **Moderator: Raman**
 
 ### Feb 18 2015
-Thorsten Berger, Rolf-Helge Pfeiffer, Reinhard Tartler, Steffen Dienst, Krzysztof Czarnecki, Andrzej Wąsowski, Steven She. [Variability mechanisms in software ecosystems](http://www.sciencedirect.com/science/article/pii/S0950584914001220). Information and Software Technology, Vol 56(11): 1520-1535 (2014) 
-**Moderator: Waqar**
+Thorsten Berger, Rolf-Helge Pfeiffer, Reinhard Tartler, Steffen Dienst, Krzysztof Czarnecki, Andrzej Wąsowski, Steven She. [Variability Mechanisms in Software Ecosystems](http://www.sciencedirect.com/science/article/pii/S0950584914001220). Information and Software Technology, Vol 56(11): 1520-1535 (2014) **Moderator: Waqar**
 
 ### Feb 25 2015
-Joseph Tucek, Weiwei Xiong, and Yuanyuan Zhou. [Efficient online validation with delta execution](http://doi.acm.org/10.1145/1508284.1508267). Proc. of ASPLOS: 193-204 (2009) **Moderator: Chu-Pan**
+Joseph Tucek, Weiwei Xiong, and Yuanyuan Zhou. [Efficient Online Validation with Delta Execution](http://doi.acm.org/10.1145/1508284.1508267). Proc. of ASPLOS: 193-204 (2009) **Moderator: Chu-Pan**
+
+### March 4 2015
+Thomas Anderson. [Conference Reviewing Considered Harmful](https://dl.acm.org/citation.cfm?id=1531815). ACM SIGOPS, Vol 43(2): 108-116 (2009) **Moderator: Christian**
 
 ## Suggestions for future readings
 
