@@ -54,9 +54,18 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
  * Reverse Engineering Feature Models (She, Lotufo, Berger, Wasowski, Czarnecki)
  * Feature-Oriented Programming: A Fresh Look at Objects (Prehofer)
  * Programming with Crosscutting Effective Views. Doug Janzen and Kris De Volder. Proc. of ECOOP: 275—306 (2004)
- * something on mbeddr
+ * something on mbeddr, e.g., Embedded Software Development with Projectional Language Workbechnes (Voelter)
  * Revisiting Information Hiding: Reflections on Classical and Nonclassical Modularity (Ostermann, Giarrusso, Kaestner, Rendel)
  * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
  * something on Delta debugging, preferably one of the follow up papers
  * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
  * Evolution in software product lines: Two cases. (Svahnber, Bosch) ???
+ * A Degree-of-Knowledge Model to Capture Source Code Familiarity (Fritz, Ou, Murphy, Murphy-Hill)
+ * Hipikat: Recommending Pertinent Software Development Artifacts (Cubranic, Murphy)
+ * A large scale study of programming languages and code quality in github (Ray et al.)
+ * The Science of Scientific Writing (Gopen and Swan)
+ * Lightweight control-flow instrumentation and postmortem analysis in support of debugging (P. Ohmann, B. Liblit)
+ * How do Professional Developers Comprehend Software? (Röhm, Tiarks, Koscke, Maalej)
+ * Delta-Oriented Programming of Software Product Lines (Schaefer, Bettini, Bono, Damiani, Tanzarella)
+ * An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time (Hanenberg)
+ * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
