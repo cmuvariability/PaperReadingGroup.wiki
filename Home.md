@@ -39,6 +39,9 @@ Joseph Tucek, Weiwei Xiong, and Yuanyuan Zhou. [Efficient Online Validation with
 ### March 4 2015
 Thomas Anderson. [Conference Reviewing Considered Harmful](https://dl.acm.org/citation.cfm?id=1531815). ACM SIGOPS, Vol 43(2): 108-116 (2009) **Moderator: Christian**
 
+### March 11 2015
+Tobias Roehm, Rebecca Tiarks, Rainer Koschke, and Walid Maalej. [How do professional developers comprehend software?](http://dl.acm.org/citation.cfm?id=2337254) Proc. of ICSE: 255-265 (2012) **Moderator: Gabriel** 
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
@@ -65,7 +68,6 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
  * A large scale study of programming languages and code quality in github (Ray et al.)
  * The Science of Scientific Writing (Gopen and Swan)
  * Lightweight control-flow instrumentation and postmortem analysis in support of debugging (P. Ohmann, B. Liblit)
- * How do Professional Developers Comprehend Software? (Röhm, Tiarks, Koscke, Maalej)
  * Delta-Oriented Programming of Software Product Lines (Schaefer, Bettini, Bono, Damiani, Tanzarella)
  * An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time (Hanenberg)
  * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
