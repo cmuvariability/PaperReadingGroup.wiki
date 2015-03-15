@@ -42,6 +42,9 @@ Thomas Anderson. [Conference Reviewing Considered Harmful](https://dl.acm.org/ci
 ### March 11 2015
 Tobias Roehm, Rebecca Tiarks, Rainer Koschke, and Walid Maalej. [How do professional developers comprehend software?](http://dl.acm.org/citation.cfm?id=2337254) Proc. of ICSE: 255-265 (2012) **Moderator: Gabriel** 
 
+### March 18, 2015
+Reinhard Tartler, Daniel Lohmann, Julio Sincero, and Wolfgang Schröder-Preikschat. [Feature consistency in compile-time-configurable system software: facing the linux 10,000 feature problem](http://doi.acm.org/10.1145/1966445.1966451). Proc. of EuroSys: 47-60 (2011). **Moderator: Shurui**
+ 
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
