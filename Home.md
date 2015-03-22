@@ -40,10 +40,13 @@ Joseph Tucek, Weiwei Xiong, and Yuanyuan Zhou. [Efficient Online Validation with
 Thomas Anderson. [Conference Reviewing Considered Harmful](https://dl.acm.org/citation.cfm?id=1531815). ACM SIGOPS, Vol 43(2): 108-116 (2009) **Moderator: Christian**
 
 ### March 11 2015
-Tobias Roehm, Rebecca Tiarks, Rainer Koschke, and Walid Maalej. [How do professional developers comprehend software?](http://dl.acm.org/citation.cfm?id=2337254) Proc. of ICSE: 255-265 (2012) **Moderator: Gabriel** 
+Tobias Roehm, Rebecca Tiarks, Rainer Koschke, and Walid Maalej. [How do Professional Developers Comprehend Software?](http://dl.acm.org/citation.cfm?id=2337254) Proc. of ICSE: 255-265 (2012) **Moderator: Gabriel** 
 
 ### March 18, 2015
-Reinhard Tartler, Daniel Lohmann, Julio Sincero, and Wolfgang Schröder-Preikschat. [Feature consistency in compile-time-configurable system software: facing the linux 10,000 feature problem](http://doi.acm.org/10.1145/1966445.1966451). Proc. of EuroSys: 47-60 (2011). **Moderator: Shurui**
+Reinhard Tartler, Daniel Lohmann, Julio Sincero, and Wolfgang Schröder-Preikschat. [Feature Consistency in Compile-time-configurable System Software: Facing the Linux 10,000 Feature Problem](http://doi.acm.org/10.1145/1966445.1966451). Proc. of EuroSys: 47-60 (2011). **Moderator: Shurui**
+
+### March 25
+Deian Stefan, Edward Z. Yang, Petr Marchenko, Alejandro Russo, Dave Herman, Brad Karp, and David Mazières. [Protecting Users by Confining JavaScript with COWL (http://www.scs.stanford.edu/~deian/pubs/stefan:2014:protecting.pdf). Proc. of OSDI: 131-146 (2014). **Moderator: Christian**
  
 ## Suggestions for future readings
 
