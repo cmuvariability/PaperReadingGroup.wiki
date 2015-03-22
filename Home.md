@@ -46,7 +46,7 @@ Tobias Roehm, Rebecca Tiarks, Rainer Koschke, and Walid Maalej. [How do Professi
 Reinhard Tartler, Daniel Lohmann, Julio Sincero, and Wolfgang Schröder-Preikschat. [Feature Consistency in Compile-time-configurable System Software: Facing the Linux 10,000 Feature Problem](http://doi.acm.org/10.1145/1966445.1966451). Proc. of EuroSys: 47-60 (2011). **Moderator: Shurui**
 
 ### March 25
-Deian Stefan, Edward Z. Yang, Petr Marchenko, Alejandro Russo, Dave Herman, Brad Karp, and David Mazières. [Protecting Users by Confining JavaScript with COWL (http://www.scs.stanford.edu/~deian/pubs/stefan:2014:protecting.pdf). Proc. of OSDI: 131-146 (2014). **Moderator: Christian**
+Deian Stefan, Edward Z. Yang, Petr Marchenko, Alejandro Russo, Dave Herman, Brad Karp, and David Mazières. [Protecting Users by Confining JavaScript with COWL](http://www.scs.stanford.edu/~deian/pubs/stefan:2014:protecting.pdf). Proc. of OSDI: 131-146 (2014). **Moderator: Christian**
  
 ## Suggestions for future readings
 
