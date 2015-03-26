@@ -77,3 +77,4 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
  * Delta-Oriented Programming of Software Product Lines (Schaefer, Bettini, Bono, Damiani, Tanzarella)
  * An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time (Hanenberg)
  * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
+ * Kıvanç Muşlu, Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. Speculative Analysis of Integrated Development Environment Recommendations. In Proceedings of the International Conference on Object Oriented Programming Systems Languages and Applications (OOPSLA). 2012. 669-682.
