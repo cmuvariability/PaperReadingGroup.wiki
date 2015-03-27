@@ -47,6 +47,9 @@ Reinhard Tartler, Daniel Lohmann, Julio Sincero, and Wolfgang Schröder-Preiksch
 
 ### March 25
 Deian Stefan, Edward Z. Yang, Petr Marchenko, Alejandro Russo, Dave Herman, Brad Karp, and David Mazières. [Protecting Users by Confining JavaScript with COWL](http://www.scs.stanford.edu/~deian/pubs/stefan:2014:protecting.pdf). Proc. of OSDI: 131-146 (2014). **Moderator: Christian**
+
+### April 1
+Christopher Kruegel and Giovanni Vigna. 2003. [Anomaly Detection of Web-based Attacks](http://doi.acm.org/10.1145/948109.948144). Proc. of CCS: 251-261 (2003). **Moderator: Raman**
  
 ## Suggestions for future readings
 
