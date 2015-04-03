@@ -51,6 +51,9 @@ Deian Stefan, Edward Z. Yang, Petr Marchenko, Alejandro Russo, Dave Herman, Brad
 ### April 1, 2015
 Christopher Kruegel and Giovanni Vigna. [Anomaly Detection of Web-based Attacks](http://doi.acm.org/10.1145/948109.948144). Proc. of CCS: 251-261 (2003). **Moderator: Raman**
  
+### April 8, 2015
+Li Li, Alexandre Bartel, Tegawendé Bissyandé, Jacques Klein, Yves Le Traon, Steven Arzt, Siegfried Rasthofer, Eric Bodden, Damien Octeau, Patrick McDaniel. [IccTA: Detecting Inter-Component Privacy Leaks in Android Apps](http://www.bodden.de/pubs/lbb+15iccta.pdf). Proc. of ICSE: ??--?? (2015). **Moderator: Waqar**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
