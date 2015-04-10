@@ -54,6 +54,10 @@ Christopher Kruegel and Giovanni Vigna. [Anomaly Detection of Web-based Attacks]
 ### April 8, 2015
 Li Li, Alexandre Bartel, Tegawendé Bissyandé, Jacques Klein, Yves Le Traon, Steven Arzt, Siegfried Rasthofer, Eric Bodden, Damien Octeau, Patrick McDaniel. [IccTA: Detecting Inter-Component Privacy Leaks in Android Apps](http://www.bodden.de/pubs/lbb+15iccta.pdf). Proc. of ICSE: ??--?? (2015). **Moderator: Waqar**
 
+### April 15 2015
+Kıvanç Muşlu, Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. [Speculative Analysis of Integrated Development Environment Recommendations](https://dl.acm.org/citation.cfm?id=2384665). Proc. of OOPSLA: 669-682 (2012) **Moderator: Chu-Pan**
+
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
