@@ -57,6 +57,9 @@ Li Li, Alexandre Bartel, Tegawendé Bissyandé, Jacques Klein, Yves Le Traon, St
 ### April 15 2015
 Kıvanç Muşlu, Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. [Speculative Analysis of Integrated Development Environment Recommendations](https://dl.acm.org/citation.cfm?id=2384665). Proc. of OOPSLA: 669-682 (2012) **Moderator: Chu-Pan**
 
+### April 22 2015
+Jörg Liebig, Andreas Janker, Florian Garbe, Sven Apel, and Christian
+Lengauer. [Morpheus: Variability-Aware Refactoring in the Wild](http://www.infosun.fim.uni-passau.de/publications/docs/LiJaGa+15.pdf). Proc. of ICSE: ??-?? (2015) **Moderator: Christian**
 
 ## Suggestions for future readings
 
