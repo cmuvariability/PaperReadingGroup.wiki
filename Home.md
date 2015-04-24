@@ -1,7 +1,7 @@
 Reading Group
 ===
 
-The paper reading group meets weekly during the semester to discuss papers. Participation is open to all, guest are always welcome; if you are interested in receiving invitations contact the organizer.
+The paper reading group meets weekly during the semester to discuss papers. Participation is open to all, guests are always welcome; if you are interested in receiving invitations contact the organizer.
 
 Each week we will discuss a different paper. The paper to discuss is announced about one week in advance by the organizer. All participants are expected to read the paper before the meeting. It is recommended to take notes about insights, questions, and other points potentially worth discussing.
 
@@ -11,7 +11,7 @@ The goals of the reading group are:
  * Exposure to a broad range of research topics
  * Practice of leading group discussions
 
-The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick of the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
+The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
 Time and location: Wednesdays 11am in Wean 4220.
 Organizer: Gabriel Ferreira.
@@ -52,14 +52,17 @@ Deian Stefan, Edward Z. Yang, Petr Marchenko, Alejandro Russo, Dave Herman, Brad
 Christopher Kruegel and Giovanni Vigna. [Anomaly Detection of Web-based Attacks](http://doi.acm.org/10.1145/948109.948144). Proc. of CCS: 251-261 (2003). **Moderator: Raman**
  
 ### April 8, 2015
-Li Li, Alexandre Bartel, Tegawendé Bissyandé, Jacques Klein, Yves Le Traon, Steven Arzt, Siegfried Rasthofer, Eric Bodden, Damien Octeau, Patrick McDaniel. [IccTA: Detecting Inter-Component Privacy Leaks in Android Apps](http://www.bodden.de/pubs/lbb+15iccta.pdf). Proc. of ICSE: ??--?? (2015). **Moderator: Waqar**
+Li Li, Alexandre Bartel, Tegawendé Bissyandé, Jacques Klein, Yves Le Traon, Steven Arzt, Siegfried Rasthofer, Eric Bodden, Damien Octeau, Patrick McDaniel. [IccTA: Detecting Inter-Component Privacy Leaks in Android Apps](http://www.bodden.de/pubs/lbb+15iccta.pdf). Proc. of ICSE (2015). **Moderator: Waqar**
 
 ### April 15 2015
 Kıvanç Muşlu, Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. [Speculative Analysis of Integrated Development Environment Recommendations](https://dl.acm.org/citation.cfm?id=2384665). Proc. of OOPSLA: 669-682 (2012) **Moderator: Chu-Pan**
 
 ### April 22 2015
 Jörg Liebig, Andreas Janker, Florian Garbe, Sven Apel, and Christian
-Lengauer. [Morpheus: Variability-Aware Refactoring in the Wild](http://www.infosun.fim.uni-passau.de/publications/docs/LiJaGa+15.pdf). Proc. of ICSE: ??-?? (2015) **Moderator: Christian**
+Lengauer. [Morpheus: Variability-Aware Refactoring in the Wild](http://www.infosun.fim.uni-passau.de/publications/docs/LiJaGa+15.pdf). Proc. of ICSE (2015) **Moderator: Christian**
+
+### April 29 2015
+Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer, and Thorsten Berger. [Presence-Condition Simplification in Highly Configurable Systems](http://www.infosun.fim.uni-passau.de/publications/docs/RhGrAp+15.pdf). Proc. of ICSE (2015) ** Moderator: Shurui **
 
 ## Suggestions for future readings
 
@@ -90,4 +93,3 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
  * Delta-Oriented Programming of Software Product Lines (Schaefer, Bettini, Bono, Damiani, Tanzarella)
  * An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time (Hanenberg)
  * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
- * Kıvanç Muşlu, Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. Speculative Analysis of Integrated Development Environment Recommendations. In Proceedings of the International Conference on Object Oriented Programming Systems Languages and Applications (OOPSLA). 2012. 669-682.
