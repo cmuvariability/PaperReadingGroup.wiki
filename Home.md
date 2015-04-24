@@ -62,7 +62,7 @@ Jörg Liebig, Andreas Janker, Florian Garbe, Sven Apel, and Christian
 Lengauer. [Morpheus: Variability-Aware Refactoring in the Wild](http://www.infosun.fim.uni-passau.de/publications/docs/LiJaGa+15.pdf). Proc. of ICSE (2015) **Moderator: Christian**
 
 ### April 29 2015
-Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer, and Thorsten Berger. [Presence-Condition Simplification in Highly Configurable Systems](http://www.infosun.fim.uni-passau.de/publications/docs/RhGrAp+15.pdf). Proc. of ICSE (2015) ** Moderator: Shurui **
+Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer, and Thorsten Berger. [Presence-Condition Simplification in Highly Configurable Systems](http://www.infosun.fim.uni-passau.de/publications/docs/RhGrAp+15.pdf). Proc. of ICSE (2015) **Moderator: Shurui**
 
 ## Suggestions for future readings
 
