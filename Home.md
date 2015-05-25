@@ -71,7 +71,7 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
 Methods and about research
  * Five Misunderstandings About Case-Study Research. Bent Flyvbjerg. Qualitative Inquiry 12(2): 219—245 (2006)
  * The Science of Scientific Writing (Gopen and Swan)
-
+ * Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel)
 
 Product lines (in the broadest sense)
  * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
@@ -101,3 +101,5 @@ Software engineering and empirical studies
  * A large scale study of programming languages and code quality in github (Ray et al.)
  * Lightweight control-flow instrumentation and postmortem analysis in support of debugging (P. Ohmann, B. Liblit)
  * An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time (Hanenberg)
+ * Truth in Advertising: The Hidden Cost of Mobile Ads for Software Developers (Gui, Mcilroy, Nagappan, Halfond)
+ * A Comparative Study of Programming Languages in Rosetta Code (Nanz, Furia)
