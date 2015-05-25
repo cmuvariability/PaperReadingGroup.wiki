@@ -68,28 +68,36 @@ Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
 
- * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
- * Robert J. Walker, Shreya Rawal and Jonathan Sillito. Do crosscutting concerns cause modularity problems?. Proc. of ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering (FSE) (2012)
+Methods and about research
  * Five Misunderstandings About Case-Study Research. Bent Flyvbjerg. Qualitative Inquiry 12(2): 219—245 (2006)
+ * The Science of Scientific Writing (Gopen and Swan)
+
+
+Product lines (in the broadest sense)
+ * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
  * Feature oriented refactoring of legacy applications. Jia Liu, Don Batory and Christian Lengauer. Proc. of ICSE: 112—121 (2006)
  * Czarnecki, Krzysztof, and Michał Antkiewicz. "Mapping features to models: A template approach based on superimposed variants." In Generative Programming and Component Engineering, pp. 422-437. Springer Berlin Heidelberg, 2005.
  * Thaker, Sahil, Don Batory, David Kitchin, and William Cook. "Safe composition of product lines." In Proceedings of the 6th international conference on Generative programming and component engineering, pp. 95-104. ACM, 2007.
  * The Choice Calculus
- * Declaratively Programming the Mobile Web with Mobl (Hemmel, Visser)
  * Reverse Engineering Feature Models (She, Lotufo, Berger, Wasowski, Czarnecki)
  * Feature-Oriented Programming: A Fresh Look at Objects (Prehofer)
- * Programming with Crosscutting Effective Views. Doug Janzen and Kris De Volder. Proc. of ECOOP: 275—306 (2004)
- * something on mbeddr, e.g., Embedded Software Development with Projectional Language Workbechnes (Voelter)
- * Revisiting Information Hiding: Reflections on Classical and Nonclassical Modularity (Ostermann, Giarrusso, Kaestner, Rendel)
- * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
- * something on Delta debugging, preferably one of the follow up papers
- * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
+ * Delta-Oriented Programming of Software Product Lines (Schaefer, Bettini, Bono, Damiani, Tanzarella)
  * Evolution in software product lines: Two cases. (Svahnber, Bosch) ???
+
+DSLs and modularity
+ * Declaratively Programming the Mobile Web with Mobl (Hemmel, Visser)
+ * something on mbeddr, e.g., Embedded Software Development with Projectional Language Workbechnes (Voelter)
+ * Robert J. Walker, Shreya Rawal and Jonathan Sillito. Do crosscutting concerns cause modularity problems?. Proc. of ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering (FSE) (2012)
+ * Programming with Crosscutting Effective Views. Doug Janzen and Kris De Volder. Proc. of ECOOP: 275—306 (2004)
+ * something on module systems
+ * Revisiting Information Hiding: Reflections on Classical and Nonclassical Modularity (Ostermann, Giarrusso, Kaestner, Rendel)
+ * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
+
+Software engineering and empirical studies
+ * something on Delta debugging, preferably one of the follow up papers
+ * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
  * A Degree-of-Knowledge Model to Capture Source Code Familiarity (Fritz, Ou, Murphy, Murphy-Hill)
  * Hipikat: Recommending Pertinent Software Development Artifacts (Cubranic, Murphy)
  * A large scale study of programming languages and code quality in github (Ray et al.)
- * The Science of Scientific Writing (Gopen and Swan)
  * Lightweight control-flow instrumentation and postmortem analysis in support of debugging (P. Ohmann, B. Liblit)
- * Delta-Oriented Programming of Software Product Lines (Schaefer, Bettini, Bono, Damiani, Tanzarella)
  * An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time (Hanenberg)
- * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
