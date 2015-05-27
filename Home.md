@@ -64,6 +64,11 @@ Lengauer. [Morpheus: Variability-Aware Refactoring in the Wild](http://www.infos
 ### April 29 2015
 Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer, and Thorsten Berger. [Presence-Condition Simplification in Highly Configurable Systems](http://www.infosun.fim.uni-passau.de/publications/docs/RhGrAp+15.pdf). Proc. of ICSE (2015) **Moderator: Shurui**
 
+### June 2 2015
+Caitlin Sadowski, Jeffrey van Gogh, Ciera Jaspan, Emma Soederberg, and Collin Winter. [Tricorder: Building a Program Analysis Ecosystem](http://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/43322.pdf). Proc. of ICSE (2015) **Moderator: Christian**
+
+
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
