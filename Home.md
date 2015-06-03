@@ -67,7 +67,8 @@ Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer
 ### June 2 2015
 Caitlin Sadowski, Jeffrey van Gogh, Ciera Jaspan, Emma Soederberg, and Collin Winter. [Tricorder: Building a Program Analysis Ecosystem](http://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/43322.pdf). Proc. of ICSE (2015) **Moderator: Christian**
 
-
+### June 9 2015
+Michaela Greiler, Arie van Deursen, and Margaret-Anne Storey. [Test Confessions: A Study of Testing Practices for Plug-in Systems](http://dl.acm.org/citation.cfm?id=2337253). Proc. of ICSE: 244-254  (2012) **Moderator: Gabriel**
 
 ## Suggestions for future readings
 
