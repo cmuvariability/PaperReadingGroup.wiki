@@ -70,6 +70,9 @@ Caitlin Sadowski, Jeffrey van Gogh, Ciera Jaspan, Emma Soederberg, and Collin Wi
 ### June 9 2015
 Michaela Greiler, Arie van Deursen, and Margaret-Anne Storey. [Test Confessions: A Study of Testing Practices for Plug-in Systems](http://dl.acm.org/citation.cfm?id=2337253). Proc. of ICSE: 244-254  (2012) **Moderator: Gabriel**
 
+### June 16 2015
+Reid Holmes and Robert J. Walker. [Customized Awareness: Recommending Relevant External Change Events](http://dl.acm.org/citation.cfm?id=1806867). Proc. of ICSE: 465-474 (2010) **Moderator: Raman**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
