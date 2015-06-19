@@ -73,6 +73,10 @@ Michaela Greiler, Arie van Deursen, and Margaret-Anne Storey. [Test Confessions:
 ### June 16 2015
 Reid Holmes and Robert J. Walker. [Customized Awareness: Recommending Relevant External Change Events](http://dl.acm.org/citation.cfm?id=1806867). Proc. of ICSE: 465-474 (2010) **Moderator: Raman**
 
+### June 23 2015
+Holger Cleve and Andreas Zeller. [Locating Causes of Program Failures](http://dl.acm.org/citation.cfm?id=1062522). Proc. of ICSE: 342-351 (2005) **Moderator: Chu-Pan**
+
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
