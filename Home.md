@@ -76,6 +76,9 @@ Reid Holmes and Robert J. Walker. [Customized Awareness: Recommending Relevant E
 ### June 23 2015
 Holger Cleve and Andreas Zeller. [Locating Causes of Program Failures](http://dl.acm.org/citation.cfm?id=1062522). Proc. of ICSE: 342-351 (2005) **Moderator: Chu-Pan**
 
+# June 30 2015
+Julia Rubin and Marsha Chechik. [N-way Model Merging](http://dl.acm.org/citation.cfm?id=2491446). Proc. of ESEC/FSE: 301-311 (2013) **Moderator: Shurui**
+
 
 ## Suggestions for future readings
 
