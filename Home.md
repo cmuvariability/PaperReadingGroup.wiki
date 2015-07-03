@@ -79,6 +79,8 @@ Holger Cleve and Andreas Zeller. [Locating Causes of Program Failures](http://dl
 ### June 30 2015
 Julia Rubin and Marsha Chechik. [N-way Model Merging](http://dl.acm.org/citation.cfm?id=2491446). Proc. of ESEC/FSE: 301-311 (2013) **Moderator: Shurui**
 
+### July 7 2015
+Manuel Fähndrich and K. Rustan M. Leino. [Declaring and Checking Non-null Types in an Object-oriented Language](http://dl.acm.org/citation.cfm?id=949305.949332). Proc. of OOPSLA: 302-312 (2003) **Moderator: Sophie**
 
 ## Suggestions for future readings
 
