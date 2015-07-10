@@ -82,6 +82,9 @@ Julia Rubin and Marsha Chechik. [N-way Model Merging](http://dl.acm.org/citation
 ### July 7 2015
 Manuel Fähndrich and K. Rustan M. Leino. [Declaring and Checking Non-null Types in an Object-oriented Language](http://dl.acm.org/citation.cfm?id=949305.949332). Proc. of OOPSLA: 302-312 (2003) **Moderator: Sophie**
 
+### July 14 2015
+Richard R. Hamming. [You and Your Research](http://calhoun.nps.edu/handle/10945/37504). Art of Doing Science and Engineering: Learning to Learn, Chapter 30 (1997) **Moderator: Gabriel**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
