@@ -85,6 +85,9 @@ Manuel Fähndrich and K. Rustan M. Leino. [Declaring and Checking Non-null Types
 ### July 14 2015
 Richard R. Hamming. [You and Your Research](http://calhoun.nps.edu/handle/10945/37504). Art of Doing Science and Engineering: Learning to Learn, Chapter 30 (1997) **Moderator: Gabriel**
 
+### July 21 2015
+Mary Shaw. [Writing Good Software Engineering Research Papers: Minitutorial](http://dl.acm.org/citation.cfm?id=776925). Proc. of ICSE: 726-736 (2003). **Moderator: Chu-Pan**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
