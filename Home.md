@@ -89,7 +89,7 @@ Richard R. Hamming. [You and Your Research](http://calhoun.nps.edu/handle/10945/
 Mary Shaw. [Writing Good Software Engineering Research Papers: Minitutorial](http://dl.acm.org/citation.cfm?id=776925). Proc. of ICSE: 726-736 (2003). **Moderator: Chu-Pan**
 
 ### July 28 2015
-Todd Mytkowicz, Amer Diwan, Matthias Hauswirth, and Peter F. Sweeney. [Producing Wrong Data without Doing Anything Obviously Wrong!](http://dl.acm.org/citation.cfm?id=1508275). Proc. of ASPLOS: 265-276 (2009). **Moderator:Akshay**
+Todd Mytkowicz, Amer Diwan, Matthias Hauswirth, and Peter F. Sweeney. [Producing Wrong Data without Doing Anything Obviously Wrong!](http://dl.acm.org/citation.cfm?id=1508275). Proc. of ASPLOS: 265-276 (2009). **Moderator: Akshay**
 
 ## Suggestions for future readings
 
