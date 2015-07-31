@@ -91,6 +91,9 @@ Mary Shaw. [Writing Good Software Engineering Research Papers: Minitutorial](htt
 ### July 28 2015
 Todd Mytkowicz, Amer Diwan, Matthias Hauswirth, and Peter F. Sweeney. [Producing Wrong Data without Doing Anything Obviously Wrong!](http://dl.acm.org/citation.cfm?id=1508275). Proc. of ASPLOS: 265-276 (2009). **Moderator: Akshay**
 
+### August 4 2015
+Thomas Zimmermann and Nachiappan Nagappan. [Predicting Defects using Network Analysis on Dependency Graphs](http://dl.acm.org/citation.cfm?id=1368161). Proc. of ICSE: 531-540 (2008) **Moderator: Htut Khine**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
