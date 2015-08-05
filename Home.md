@@ -62,10 +62,10 @@ Jörg Liebig, Andreas Janker, Florian Garbe, Sven Apel, and Christian
 Lengauer. [Morpheus: Variability-Aware Refactoring in the Wild](http://www.infosun.fim.uni-passau.de/publications/docs/LiJaGa+15.pdf). Proc. of ICSE (2015) **Moderator: Christian**
 
 ### April 29 2015
-Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer, and Thorsten Berger. [Presence-Condition Simplification in Highly Configurable Systems](http://www.infosun.fim.uni-passau.de/publications/docs/RhGrAp+15.pdf). Proc. of ICSE (2015) **Moderator: Shurui**
+Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer, and Thorsten Berger. [Presence-Condition Simplification in Highly Configurable Systems](http://www.infosun.fim.uni-passau.de/publications/docs/RhGrAp+15.pdf). Proc. of ICSE (2015). **Moderator: Shurui**
 
 ### June 2 2015
-Caitlin Sadowski, Jeffrey van Gogh, Ciera Jaspan, Emma Soederberg, and Collin Winter. [Tricorder: Building a Program Analysis Ecosystem](http://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/43322.pdf). Proc. of ICSE (2015) **Moderator: Christian**
+Caitlin Sadowski, Jeffrey van Gogh, Ciera Jaspan, Emma Soederberg, and Collin Winter. [Tricorder: Building a Program Analysis Ecosystem](http://static.googleusercontent.com/media/research.google.com/en/us/pubs/archive/43322.pdf). Proc. of ICSE (2015). **Moderator: Christian**
 
 ### June 9 2015
 Michaela Greiler, Arie van Deursen, and Margaret-Anne Storey. [Test Confessions: A Study of Testing Practices for Plug-in Systems](http://dl.acm.org/citation.cfm?id=2337253). Proc. of ICSE: 244-254  (2012) **Moderator: Gabriel**
@@ -77,13 +77,13 @@ Reid Holmes and Robert J. Walker. [Customized Awareness: Recommending Relevant E
 Holger Cleve and Andreas Zeller. [Locating Causes of Program Failures](http://dl.acm.org/citation.cfm?id=1062522). Proc. of ICSE: 342-351 (2005) **Moderator: Chu-Pan**
 
 ### June 30 2015
-Julia Rubin and Marsha Chechik. [N-way Model Merging](http://dl.acm.org/citation.cfm?id=2491446). Proc. of ESEC/FSE: 301-311 (2013) **Moderator: Shurui**
+Julia Rubin and Marsha Chechik. [N-way Model Merging](http://dl.acm.org/citation.cfm?id=2491446). Proc. of ESEC/FSE: 301-311 (2013). **Moderator: Shurui**
 
 ### July 7 2015
-Manuel Fähndrich and K. Rustan M. Leino. [Declaring and Checking Non-null Types in an Object-oriented Language](http://dl.acm.org/citation.cfm?id=949305.949332). Proc. of OOPSLA: 302-312 (2003) **Moderator: Sophie**
+Manuel Fähndrich and K. Rustan M. Leino. [Declaring and Checking Non-null Types in an Object-oriented Language](http://dl.acm.org/citation.cfm?id=949305.949332). Proc. of OOPSLA: 302-312 (2003). **Moderator: Sophie**
 
 ### July 14 2015
-Richard R. Hamming. [You and Your Research](http://calhoun.nps.edu/handle/10945/37504). Art of Doing Science and Engineering: Learning to Learn, Chapter 30 (1997) **Moderator: Gabriel**
+Richard R. Hamming. [You and Your Research](http://calhoun.nps.edu/handle/10945/37504). Art of Doing Science and Engineering: Learning to Learn, Chapter 30 (1997). **Moderator: Gabriel**
 
 ### July 21 2015
 Mary Shaw. [Writing Good Software Engineering Research Papers: Minitutorial](http://dl.acm.org/citation.cfm?id=776925). Proc. of ICSE: 726-736 (2003). **Moderator: Chu-Pan**
@@ -92,7 +92,10 @@ Mary Shaw. [Writing Good Software Engineering Research Papers: Minitutorial](htt
 Todd Mytkowicz, Amer Diwan, Matthias Hauswirth, and Peter F. Sweeney. [Producing Wrong Data without Doing Anything Obviously Wrong!](http://dl.acm.org/citation.cfm?id=1508275). Proc. of ASPLOS: 265-276 (2009). **Moderator: Akshay**
 
 ### August 4 2015
-Thomas Zimmermann and Nachiappan Nagappan. [Predicting Defects using Network Analysis on Dependency Graphs](http://dl.acm.org/citation.cfm?id=1368161). Proc. of ICSE: 531-540 (2008) **Moderator: Htut Khine**
+Thomas Zimmermann and Nachiappan Nagappan. [Predicting Defects using Network Analysis on Dependency Graphs](http://dl.acm.org/citation.cfm?id=1368161). Proc. of ICSE: 531-540 (2008). **Moderator: Htut Khine**
+
+### August 12 2015 
+Leticia Montalvillo and Oscar Díaz. [Tuning Github for SPL Development: Branching Models and Repository Operations for Product Engineers](https://www.researchgate.net/publication/280566698_Tuning_Github_for_SPL_development_branching_models_and_repository_operations_for_product_engineers). Proc. of SPLC (2015). **Moderator: Shurui**
 
 ## Suggestions for future readings
 
