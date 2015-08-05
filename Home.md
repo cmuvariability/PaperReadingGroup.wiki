@@ -94,7 +94,7 @@ Todd Mytkowicz, Amer Diwan, Matthias Hauswirth, and Peter F. Sweeney. [Producing
 ### August 4 2015
 Thomas Zimmermann and Nachiappan Nagappan. [Predicting Defects using Network Analysis on Dependency Graphs](http://dl.acm.org/citation.cfm?id=1368161). Proc. of ICSE: 531-540 (2008). **Moderator: Htut Khine**
 
-### August 12 2015 
+### August 11 2015 
 Leticia Montalvillo and Oscar Díaz. [Tuning Github for SPL Development: Branching Models and Repository Operations for Product Engineers](https://www.researchgate.net/publication/280566698_Tuning_Github_for_SPL_development_branching_models_and_repository_operations_for_product_engineers). Proc. of SPLC (2015). **Moderator: Shurui**
 
 ## Suggestions for future readings
