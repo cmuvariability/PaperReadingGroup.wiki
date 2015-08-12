@@ -97,6 +97,9 @@ Thomas Zimmermann and Nachiappan Nagappan. [Predicting Defects using Network Ana
 ### August 11 2015 
 Leticia Montalvillo and Oscar Díaz. [Tuning Github for SPL Development: Branching Models and Repository Operations for Product Engineers](https://www.researchgate.net/publication/280566698_Tuning_Github_for_SPL_development_branching_models_and_repository_operations_for_product_engineers). Proc. of SPLC (2015). **Moderator: Shurui**
 
+### August 18 2015
+Richard Demillo, Richard Lipton, and Frederick Sayward. [Hints on Test Data Selection: Help for the Practicing Programmer](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1646911&tag=1). Computer, Vol.11, no.4: 34-41 (1978).  **Moderator: Christian**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
