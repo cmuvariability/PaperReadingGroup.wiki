@@ -130,7 +130,6 @@ DSLs and modularity
  * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
 
 Software engineering and empirical studies
- * something on Delta debugging, preferably one of the follow up papers
  * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
  * A Degree-of-Knowledge Model to Capture Source Code Familiarity (Fritz, Ou, Murphy, Murphy-Hill)
  * Hipikat: Recommending Pertinent Software Development Artifacts (Cubranic, Murphy)
