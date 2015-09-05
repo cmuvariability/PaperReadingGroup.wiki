@@ -102,6 +102,10 @@ Leticia Montalvillo and Oscar Díaz. [Tuning Github for SPL Development: Branchi
 ### August 18 2015
 Richard Demillo, Richard Lipton, and Frederick Sayward. [Hints on Test Data Selection: Help for the Practicing Programmer](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1646911&tag=1). Computer, Vol.11, no.4: 34-41 (1978).  **Moderator: Christian**
 
+### September 11 2015
+Martin Georgiev, Subodh Iyengar, Suman Jana, Rishita Anubhai, Dan Boneh, and Vitaly Shmatikov. [The Most Dangerous Code in the World: Validating SSL Certificates in Non-browser Software](http://dl.acm.org/citation.cfm?id=2382204). Proc. of CCS: 38-49 (2012). **Moderator: Gabriel**
+
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
