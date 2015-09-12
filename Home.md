@@ -105,6 +105,10 @@ Richard Demillo, Richard Lipton, and Frederick Sayward. [Hints on Test Data Sele
 ### September 11 2015
 Martin Georgiev, Subodh Iyengar, Suman Jana, Rishita Anubhai, Dan Boneh, and Vitaly Shmatikov. [The Most Dangerous Code in the World: Validating SSL Certificates in Non-browser Software](http://dl.acm.org/citation.cfm?id=2382204). Proc. of CCS: 38-49 (2012). **Moderator: Gabriel**
 
+### September 18 2015
+Tyler McDonnell, Baishakhi Ray, and Miryung Kim. [An Empirical Study of API Stability and Adoption in the Android Ecosystem](http://dl.acm.org/citation.cfm?id=2550557). Proc. of ICSM: 70-79 (2013). **Moderator: Waqar**
+
+
 
 ## Suggestions for future readings
 
