@@ -116,7 +116,6 @@ Bent Flyvbjerg. [Five Misunderstandings About Case-Study Research](http://qix.sa
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
 
 Methods and about research
- * Five Misunderstandings About Case-Study Research. Bent Flyvbjerg. Qualitative Inquiry 12(2): 219—245 (2006)
  * The Science of Scientific Writing (Gopen and Swan)
  * Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel)
 
@@ -129,7 +128,7 @@ Product lines (in the broadest sense)
  * Reverse Engineering Feature Models (She, Lotufo, Berger, Wasowski, Czarnecki)
  * Feature-Oriented Programming: A Fresh Look at Objects (Prehofer)
  * Delta-Oriented Programming of Software Product Lines (Schaefer, Bettini, Bono, Damiani, Tanzarella)
- * Evolution in software product lines: Two cases. (Svahnber, Bosch) ???
+ * Evolution in software product lines: Two cases. (Svahnber, Bosch)
 
 DSLs and modularity
  * Declaratively Programming the Mobile Web with Mobl (Hemmel, Visser)
@@ -144,7 +143,7 @@ Software engineering and empirical studies
  * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
  * A Degree-of-Knowledge Model to Capture Source Code Familiarity (Fritz, Ou, Murphy, Murphy-Hill)
  * Hipikat: Recommending Pertinent Software Development Artifacts (Cubranic, Murphy)
- * A large scale study of programming languages and code quality in github (Ray et al.)
+ * A Large-scale study of programming languages and code quality in GitHub (Ray et al.)
  * Lightweight control-flow instrumentation and postmortem analysis in support of debugging (P. Ohmann, B. Liblit)
  * An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time (Hanenberg)
  * Truth in Advertising: The Hidden Cost of Mobile Ads for Software Developers (Gui, Mcilroy, Nagappan, Halfond)
