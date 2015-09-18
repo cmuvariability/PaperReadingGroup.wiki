@@ -108,7 +108,8 @@ Martin Georgiev, Subodh Iyengar, Suman Jana, Rishita Anubhai, Dan Boneh, and Vit
 ### September 18 2015
 Tyler McDonnell, Baishakhi Ray, and Miryung Kim. [An Empirical Study of API Stability and Adoption in the Android Ecosystem](http://dl.acm.org/citation.cfm?id=2550557). Proc. of ICSM: 70-79 (2013). **Moderator: Waqar**
 
-
+### September 25 2015
+Bent Flyvbjerg. [Five Misunderstandings About Case-Study Research](http://qix.sagepub.com/content/12/2/219.short?rss=1&ssource=mfr). Qualitative Inquiry 12(2): 219—245 (2006) **Moderator: Chu-Pan**
 
 ## Suggestions for future readings
 
