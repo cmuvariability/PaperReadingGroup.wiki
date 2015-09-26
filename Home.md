@@ -111,6 +111,9 @@ Tyler McDonnell, Baishakhi Ray, and Miryung Kim. [An Empirical Study of API Stab
 ### September 25 2015
 Bent Flyvbjerg. [Five Misunderstandings About Case-Study Research](http://qix.sagepub.com/content/12/2/219.short?rss=1&ssource=mfr). Qualitative Inquiry 12(2): 219—245 (2006) **Moderator: Chu-Pan**
 
+### October 2 2015
+Krishna Narasimhan and Christoph Reichenbach. [Copy and Paste Redeemed](http://nebula.wsimg.com/a63708595140f3dc1e463f9fd60e1faf?AccessKeyId=D3F674A2CE54E713DDF8&disposition=0&alloworigin=1). Proc. of ASE (2015). **Moderator: Shurui**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
