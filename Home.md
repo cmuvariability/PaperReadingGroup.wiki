@@ -114,6 +114,9 @@ Bent Flyvbjerg. [Five Misunderstandings About Case-Study Research](http://qix.sa
 ### October 2 2015
 Krishna Narasimhan and Christoph Reichenbach. [Copy and Paste Redeemed](http://nebula.wsimg.com/a63708595140f3dc1e463f9fd60e1faf?AccessKeyId=D3F674A2CE54E713DDF8&disposition=0&alloworigin=1). Proc. of ASE (2015). **Moderator: Shurui**
 
+### October 9 2015
+Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. [Proactive Detection of Collaboration Conflicts](http://dl.acm.org/citation.cfm?id=2025139). Proc. of ESEC/FSE: 168-178 (2011). **Moderator: Ferdian**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
