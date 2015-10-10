@@ -109,13 +109,20 @@ Martin Georgiev, Subodh Iyengar, Suman Jana, Rishita Anubhai, Dan Boneh, and Vit
 Tyler McDonnell, Baishakhi Ray, and Miryung Kim. [An Empirical Study of API Stability and Adoption in the Android Ecosystem](http://dl.acm.org/citation.cfm?id=2550557). Proc. of ICSM: 70-79 (2013). **Moderator: Waqar**
 
 ### September 25 2015
-Bent Flyvbjerg. [Five Misunderstandings About Case-Study Research](http://qix.sagepub.com/content/12/2/219.short?rss=1&ssource=mfr). Qualitative Inquiry 12(2): 219—245 (2006) **Moderator: Chu-Pan**
+Bent Flyvbjerg. [Five Misunderstandings About Case-Study Research](http://qix.sagepub.com/content/12/2/219.short?rss=1&ssource=mfr). Qualitative Inquiry Vol 12(2): 219—245 (2006) **Moderator: Chu-Pan**
 
 ### October 2 2015
 Krishna Narasimhan and Christoph Reichenbach. [Copy and Paste Redeemed](http://nebula.wsimg.com/a63708595140f3dc1e463f9fd60e1faf?AccessKeyId=D3F674A2CE54E713DDF8&disposition=0&alloworigin=1). Proc. of ASE (2015). **Moderator: Shurui**
 
 ### October 9 2015
 Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. [Proactive Detection of Collaboration Conflicts](http://dl.acm.org/citation.cfm?id=2025139). Proc. of ESEC/FSE: 168-178 (2011). **Moderator: Ferdian**
+
+### October 16 2015
+Ann M. Link. [US and non-US Submissions: An Analysis of Reviewer
+Bias](http://www.sinfronterastucson.org/SCIENCE_files/US%20and%20non%20US%20submissions_1.pdf). JAMA, Vol 280(3): 246-247 (1998).
+
+Amber E. Buddenemail, Tom Tregenza, Lonnie W. Aarssen, Julia Koricheva, Roosa Leimu, Christopher J. Lortie. [Double-blind Review Favours Increased
+Representation of Female Authors](http://www.csz-scz.ca/documents/news/scientific_reviews.pdf). Trends in Ecology & Evolution, Vol 23(1): 4-6 (2008).  **Moderator: Christian**
 
 ## Suggestions for future readings
 
