@@ -124,6 +124,9 @@ Bias](http://www.sinfronterastucson.org/SCIENCE_files/US%20and%20non%20US%20subm
 Amber E. Buddenemail, Tom Tregenza, Lonnie W. Aarssen, Julia Koricheva, Roosa Leimu, Christopher J. Lortie. [Double-blind Review Favours Increased
 Representation of Female Authors](http://www.csz-scz.ca/documents/news/scientific_reviews.pdf). Trends in Ecology & Evolution, Vol 23(1): 4-6 (2008).  **Moderator: Christian**
 
+### October 23 2015
+Kalhed El Emam, Saïda Benlarbi, Nishith Goel, and Shesh N. Rai. [The Confounding Effect of Class Size on the Validity of Object-Oriented Metrics](http://ieeexplore.ieee.org/iel5/32/20257/00935855.pdf?arnumber=935855). IEEE TSE, Vol 27(7): 630-650 (2001). **Moderator: Gabriel**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
