@@ -130,6 +130,9 @@ Kalhed El Emam, Saïda Benlarbi, Nishith Goel, and Shesh N. Rai. [The Confoundin
 ### October 30 2015
 Hoang Duong Thien Nguyen, Dawei Qi, Abhik Roychoudhury, and Satish Chandra. [SemFix: Program Repair via Semantic Analysis](http://dl.acm.org/citation.cfm?id=2486788.2486890). Proc. of ICSE: 772-781 (2013). **Moderator: Chu-Pan**
 
+### November 6 2015
+Kim Miryung, Cai Dongxiang, and Kim Sunghun. [An Empirical Investigation into the Role of API-level Refactorings during Software Evolution](http://dl.acm.org/citation.cfm?id=1985815). Proc. of ICSE: 151-160. (2011).  **Moderator: Waqar**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
