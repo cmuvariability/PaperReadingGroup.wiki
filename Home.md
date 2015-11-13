@@ -133,6 +133,10 @@ Hoang Duong Thien Nguyen, Dawei Qi, Abhik Roychoudhury, and Satish Chandra. [Sem
 ### November 6 2015
 Kim Miryung, Cai Dongxiang, and Kim Sunghun. [An Empirical Investigation into the Role of API-level Refactorings during Software Evolution](http://dl.acm.org/citation.cfm?id=1985815). Proc. of ICSE: 151-160. (2011).  **Moderator: Waqar**
 
+### November 20 2015
+Mike Barnett, Christian Bird, João Brunet, and Shuvendu K. Lahiri. [Helping Developers Help Themselves: Automatic Decomposition of Code Review Changesets](http://dl.acm.org/citation.cfm?id=2818773). Proc. of ICSE: 134-144 (2015). **Moderator: Shurui**
+
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
