@@ -131,10 +131,13 @@ Kalhed El Emam, Saïda Benlarbi, Nishith Goel, and Shesh N. Rai. [The Confoundin
 Hoang Duong Thien Nguyen, Dawei Qi, Abhik Roychoudhury, and Satish Chandra. [SemFix: Program Repair via Semantic Analysis](http://dl.acm.org/citation.cfm?id=2486788.2486890). Proc. of ICSE: 772-781 (2013). **Moderator: Chu-Pan**
 
 ### November 6 2015
-Kim Miryung, Cai Dongxiang, and Kim Sunghun. [An Empirical Investigation into the Role of API-level Refactorings during Software Evolution](http://dl.acm.org/citation.cfm?id=1985815). Proc. of ICSE: 151-160. (2011).  **Moderator: Waqar**
+Kim Miryung, Cai Dongxiang, and Kim Sunghun. [An Empirical Investigation into the Role of API-level Refactorings during Software Evolution](http://dl.acm.org/citation.cfm?id=1985815). Proc. of ICSE: 151-160 (2011).  **Moderator: Waqar**
 
 ### November 20 2015
 Mike Barnett, Christian Bird, João Brunet, and Shuvendu K. Lahiri. [Helping Developers Help Themselves: Automatic Decomposition of Code Review Changesets](http://dl.acm.org/citation.cfm?id=2818773). Proc. of ICSE: 134-144 (2015). **Moderator: Shurui**
+
+### December 4 2015
+Markus Voelter, Arie van Deursen, Bernd Kolb, and Stephan Eberle. [Using C Language Extensions for Developing Embedded Software: A Case Study](http://dl.acm.org/citation.cfm?id=2814276). Proc.of OOPSLA: 655-674 (2015) **Moderator: Christian**
 
 
 ## Suggestions for future readings
