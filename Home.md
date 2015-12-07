@@ -137,7 +137,10 @@ Kim Miryung, Cai Dongxiang, and Kim Sunghun. [An Empirical Investigation into th
 Mike Barnett, Christian Bird, João Brunet, and Shuvendu K. Lahiri. [Helping Developers Help Themselves: Automatic Decomposition of Code Review Changesets](http://dl.acm.org/citation.cfm?id=2818773). Proc. of ICSE: 134-144 (2015). **Moderator: Shurui**
 
 ### December 4 2015
-Markus Voelter, Arie van Deursen, Bernd Kolb, and Stephan Eberle. [Using C Language Extensions for Developing Embedded Software: A Case Study](http://dl.acm.org/citation.cfm?id=2814276). Proc.of OOPSLA: 655-674 (2015) **Moderator: Christian**
+Markus Voelter, Arie van Deursen, Bernd Kolb, and Stephan Eberle. [Using C Language Extensions for Developing Embedded Software: A Case Study](http://dl.acm.org/citation.cfm?id=2814276). Proc. of OOPSLA: 655-674 (2015) **Moderator: Christian**
+
+### December 11 2015
+Jiaping Gui, Stuart Mcilroy, Meiyappan Nagappan, and William G. J. Halfond. [Truth in Advertising: The Hidden Cost of Mobile Ads for Software Developers](http://dl.acm.org/citation.cfm?id=2818769). Proc. of ICSE: (2015) **Moderator: Ferdian**
 
 
 ## Suggestions for future readings
