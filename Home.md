@@ -143,7 +143,7 @@ Markus Voelter, Arie van Deursen, Bernd Kolb, and Stephan Eberle. [Using C Langu
 Jiaping Gui, Stuart Mcilroy, Meiyappan Nagappan, and William G. J. Halfond. [Truth in Advertising: The Hidden Cost of Mobile Ads for Software Developers](http://dl.acm.org/citation.cfm?id=2818769). Proc. of ICSE: 100-110 (2015) **Moderator: Ferdian**
 
 ### December 18 2015
-[SOA in the Real World](https://msdn.microsoft.com/en-us/library/bb833022.aspx). MSDN Library. Servers and Enterprise Development. Architecture. Trends. Service-Oriented Architecture (SOA). **Moderator: Waqar**
+[SOA in the Real World](https://msdn.microsoft.com/en-us/library/bb833022.aspx). MSDN Library. Servers and Enterprise Development. Architecture. Trends. Chapter one: Service-Oriented Architecture (SOA). **Moderator: Waqar**
 
 ## Suggestions for future readings
 
