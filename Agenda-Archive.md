@@ -22,11 +22,9 @@ Hoang Duong Thien Nguyen, Dawei Qi, Abhik Roychoudhury, and Satish Chandra. [Sem
 Kalhed El Emam, Saïda Benlarbi, Nishith Goel, and Shesh N. Rai. [The Confounding Effect of Class Size on the Validity of Object-Oriented Metrics](http://ieeexplore.ieee.org/iel5/32/20257/00935855.pdf?arnumber=935855). IEEE TSE, Vol 27(7): 630-650 (2001). **Moderator: Gabriel**
 
 ### October 16 2015
-Representation of Female Authors](http://www.csz-scz.ca/documents/news/scientific_reviews.pdf). Trends in Ecology & Evolution, Vol 23(1): 4-6 (2008).  **Moderator: Christian**
-Amber E. Buddenemail, Tom Tregenza, Lonnie W. Aarssen, Julia Koricheva, Roosa Leimu, Christopher J. Lortie. [Double-blind Review Favours Increased
+Amber E. Buddenemail, Tom Tregenza, Lonnie W. Aarssen, Julia Koricheva, Roosa Leimu, Christopher J. Lortie. [Double-blind Review Favours Increased Representation of Female Authors](http://www.csz-scz.ca/documents/news/scientific_reviews.pdf). Trends in Ecology & Evolution, Vol 23(1): 4-6 (2008).  
 
-Bias](http://www.sinfronterastucson.org/SCIENCE_files/US%20and%20non%20US%20submissions_1.pdf). JAMA, Vol 280(3): 246-247 (1998).
-Ann M. Link. [US and non-US Submissions: An Analysis of Reviewer
+Ann M. Link. [US and non-US Submissions: An Analysis of Reviewer Bias](http://www.sinfronterastucson.org/SCIENCE_files/US%20and%20non%20US%20submissions_1.pdf). JAMA, Vol 280(3): 246-247 (1998).**Moderator: Christian**
 
 ### October 9 2015
 Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. [Proactive Detection of Collaboration Conflicts](http://dl.acm.org/citation.cfm?id=2025139). Proc. of ESEC/FSE: 168-178 (2011). **Moderator: Ferdian**
@@ -83,8 +81,7 @@ Caitlin Sadowski, Jeffrey van Gogh, Ciera Jaspan, Emma Soederberg, and Collin Wi
 Alexander von Rhein, Alexander Grebhahn, Sven Apel, Norbert Siegmund, Dirk Beyer, and Thorsten Berger. [Presence-Condition Simplification in Highly Configurable Systems](http://www.infosun.fim.uni-passau.de/publications/docs/RhGrAp+15.pdf). Proc. of ICSE (2015). **Moderator: Shurui**
 
 ### April 22 2015
-Lengauer. [Morpheus: Variability-Aware Refactoring in the Wild](http://www.infosun.fim.uni-passau.de/publications/docs/LiJaGa+15.pdf). Proc. of ICSE (2015) **Moderator: Christian**
-Jörg Liebig, Andreas Janker, Florian Garbe, Sven Apel, and Christian
+Jörg Liebig, Andreas Janker, Florian Garbe, Sven Apel, and Christian Lengauer. [Morpheus: Variability-Aware Refactoring in the Wild](http://www.infosun.fim.uni-passau.de/publications/docs/LiJaGa+15.pdf). Proc. of ICSE (2015) **Moderator: Christian**
 
 ### April 15 2015
 Kıvanç Muşlu, Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. [Speculative Analysis of Integrated Development Environment Recommendations](https://dl.acm.org/citation.cfm?id=2384665). Proc. of OOPSLA: 669-682 (2012) **Moderator: Chu-Pan**
@@ -124,4 +121,3 @@ Don Batory, Jacob Neal Sarvela, and Axel Rauschmayer. [Scaling Step-wise Refinem
 
 ### Jan 14 2015
 Xuejun Yang, Yang Chen, Eric Eide and John Regehr. [Finding and Understanding Bugs in C Compilers](http://www.cs.utah.edu/~regehr/papers/pldi11-preprint.pdf). Proc. of PLDI: 283—294 (2011) **Moderator: Christian**
-
