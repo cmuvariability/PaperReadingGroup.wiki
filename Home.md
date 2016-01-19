@@ -22,6 +22,9 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### Jan 26 2016
+Gousios, G., Zaidman, A., Storey, M.-A., & Deursen, A. van. [Work Practices and Challenges in Pull-Based Development: The Integrator’s Perspective](http://keg.cs.uvic.ca/pubs/gousios-ICSE2016.pdf). Proc. of ICSE (2016). **Moderator: Shurui**
+
 ## Suggestions for future readings
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
