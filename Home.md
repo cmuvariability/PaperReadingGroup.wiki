@@ -22,8 +22,11 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### February 2 2016
+Andreas Wolfl, Norbert Siegmund, Sven Apel, Harald Kosch, Johann Krautlager, Guillermo Weber-Urbina.  [Generating Qualifiable Avionics Software: An Experience Report](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7372061). Proc. of ASE: 726--736 (2015). **Moderator: Gabriel**
+
 ### January 26 2016
-Gousios, G., Zaidman, A., Storey, M.-A., & Deursen, A. van. [Work Practices and Challenges in Pull-Based Development: The Contributor's Perspective](http://keg.cs.uvic.ca/pubs/gousios-ICSE2016.pdf). Proc. of ICSE (2016). **Moderator: Shurui**
+Georgios Gousios, Margaret-Anne Storey, Alberto Bacchelli. [Work Practices and Challenges in Pull-Based Development: The Contributor's Perspective](http://keg.cs.uvic.ca/pubs/gousios-ICSE2016.pdf). Proc. of ICSE (2016). **Moderator: Shurui**
 
 ## Suggestions for future readings
 
