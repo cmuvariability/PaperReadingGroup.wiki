@@ -22,6 +22,21 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### March 8 2016
+TBA. **Moderator: Ferdian**
+
+### March 1 2016
+TBA. **Moderator: Chu-Pan**
+
+### February 23 2016
+TBA. **Moderator: Prasad**
+
+### February 16 2016
+TBA. **Moderator: Waqar**
+
+### February 9 2016
+TBA. **Moderator: Christian**
+
 ### February 2 2016
 Andreas Wolfl, Norbert Siegmund, Sven Apel, Harald Kosch, Johann Krautlager, Guillermo Weber-Urbina.  [Generating Qualifiable Avionics Software: An Experience Report](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7372061). Proc. of ASE: 726--736 (2015). **Moderator: Gabriel**
 
