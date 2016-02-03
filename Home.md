@@ -35,7 +35,7 @@ TBA. **Moderator: Prasad**
 TBA. **Moderator: Waqar**
 
 ### February 9 2016
-TBA. **Moderator: Christian**
+Chunqiang Tang, Thawan Kooburat, Pradeep Venkatachalam, Akshay Chander, Zhe Wen, Aravind Narayanan, Patrick Dowell, and Robert Karl. [Holistic Configuration Management at Facebook](https://dl.acm.org/citation.cfm?id=2815401). Proc. of SOSP: 328--343 (2015). **Moderator: Christian**
 
 ### February 2 2016
 Andreas Wolfl, Norbert Siegmund, Sven Apel, Harald Kosch, Johann Krautlager, Guillermo Weber-Urbina.  [Generating Qualifiable Avionics Software: An Experience Report](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7372061). Proc. of ASE: 726--736 (2015). **Moderator: Gabriel**
