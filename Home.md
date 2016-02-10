@@ -22,6 +22,15 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### March 29 2016
+TBA. **Moderator: Christian**
+
+### March 22 2016
+TBA. **Moderator: Gabriel**
+
+### March 15 2016
+TBA. **Moderator: Shurui**
+
 ### March 8 2016
 TBA. **Moderator: Ferdian**
 
@@ -32,7 +41,7 @@ TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Prasad**
 
 ### February 16 2016
-TBA. **Moderator: Waqar**
+Laura Dabbish, Colleen Stuart, Jason Tsay, and Jim Herbsleb. [Social Coding in GitHub: Transparency and Collaboration in an Open Software Repository](http://dl.acm.org/citation.cfm?id=2145396). Proc. of CSCW: 1277--1286 (2012). **Moderator: Waqar**
 
 ### February 9 2016
 Chunqiang Tang, Thawan Kooburat, Pradeep Venkatachalam, Akshay Chander, Zhe Wen, Aravind Narayanan, Patrick Dowell, and Robert Karl. [Holistic Configuration Management at Facebook](https://dl.acm.org/citation.cfm?id=2815401). Proc. of SOSP: 328--343 (2015). **Moderator: Christian**
