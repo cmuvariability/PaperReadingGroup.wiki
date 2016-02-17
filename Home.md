@@ -38,7 +38,7 @@ TBA. **Moderator: Ferdian**
 TBA. **Moderator: Chu-Pan**
 
 ### February 23 2016
-TBA. **Moderator: Prasad**
+Henry Hoffmann, Stelios Sidiroglou, Michael Carbin, Sasa Misailovic, Anant Agarwal, and Martin Rinard. [Dynamic Knobs for Responsive Power-aware Computing](http://dl.acm.org/citation.cfm?id=1950390). Proc. of ASPLOS: 199--212 (2011). **Moderator: Prasad**
 
 ### February 16 2016
 Laura Dabbish, Colleen Stuart, Jason Tsay, and Jim Herbsleb. [Social Coding in GitHub: Transparency and Collaboration in an Open Software Repository](http://dl.acm.org/citation.cfm?id=2145396). Proc. of CSCW: 1277--1286 (2012). **Moderator: Waqar**
