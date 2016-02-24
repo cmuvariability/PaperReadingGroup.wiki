@@ -26,16 +26,16 @@ The archive of discussed papers can be found [[here|Agenda Archive]].
 TBA. **Moderator: Christian**
 
 ### March 22 2016
-TBA. **Moderator: Gabriel**
-
-### March 15 2016
 TBA. **Moderator: Shurui**
 
-### March 8 2016
+### March 15 2016
 TBA. **Moderator: Ferdian**
 
-### March 1 2016
+### March 8 2016
 TBA. **Moderator: Chu-Pan**
+
+### March 1 2016
+Andrew L. King , Lu Feng, Sam Procter, Sanjian Chen, Oleg Sokolsky, John Hatcliff, Insup Lee. [Towards Assurance for Plug & Play Medical Systems](http://link.springer.com/chapter/10.1007%2F978-3-319-24255-2_17). Proc. of SAFECOMP, LNCS 9337: 228--242 (2015) **Moderator: Gabriel**
 
 ### February 23 2016
 Henry Hoffmann, Stelios Sidiroglou, Michael Carbin, Sasa Misailovic, Anant Agarwal, and Martin Rinard. [Dynamic Knobs for Responsive Power-aware Computing](http://dl.acm.org/citation.cfm?id=1950390). Proc. of ASPLOS: 199--212 (2011). **Moderator: Prasad**
