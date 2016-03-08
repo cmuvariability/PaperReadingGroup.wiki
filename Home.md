@@ -22,6 +22,9 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### April 26 2016
+TBA. **Moderator: Shurui**
+
 ### April 19 2016
 TBA. **Moderator: Gabriel**
 
@@ -38,7 +41,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Ferdian**
 
 ### March 15 2016
-TBA. **Moderator: Chu-Pan**
+Jonathan Bell and Gail Kaiser. [Phosphor: Illuminating Dynamic Data Flow in Commodity JVMs](http://dl.acm.org/citation.cfm?id=2660212). Proc. of OOPSLA: 83--101 (2014). **Moderator: Chu-Pan**
 
 ### March 8 2016 
 Laura Moreno, Gabriele Bavota, Massimiliano Di Penta, Rocco Oliveto, Andrian Marcus. [How can I use this method?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7194634&tag=1). Proc. of ICSE: 880--890 (2015). **Moderator: Shurui**
