@@ -22,23 +22,29 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
-### April 26 2016
+### May 10 2016
+TBA. **Moderator: Chu-Pan**
+
+### May 3 2016
 TBA. **Moderator: Shurui**
 
-### April 19 2016
+### April 26 2016
 TBA. **Moderator: Gabriel**
 
-### April 12 2016
+### April 19 2016
 TBA. **Moderator: Prasad**
 
-### April 5 2016
+### April 12 2016
 TBA. **Moderator: Waqar**
 
-### March 29 2016
+### April 5 2016
 TBA. **Moderator: Christian**
 
-### March 22 2016
+### March 29 2016
 TBA. **Moderator: Ferdian**
+
+### March 22 2016
+Bogdan Vasilescu, Daryl Posnett, Baishakhi Ray, Mark G.J. van den Brand, Alexander Serebrenik, Premkumar Devanbu, and Vladimir Filkov. [Gender and Tenure Diversity in GitHub Teams](http://dl.acm.org/citation.cfm?id=2702549). Proc. of CHI: 3789-3798 (2015). **Moderator: Stefan**
 
 ### March 15 2016
 Jonathan Bell and Gail Kaiser. [Phosphor: Illuminating Dynamic Data Flow in Commodity JVMs](http://dl.acm.org/citation.cfm?id=2660212). Proc. of OOPSLA: 83--101 (2014). **Moderator: Chu-Pan**
