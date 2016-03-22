@@ -38,10 +38,10 @@ TBA. **Moderator: Prasad**
 TBA. **Moderator: Waqar**
 
 ### April 5 2016
-TBA. **Moderator: Christian**
+TBA. **Moderator: Ferdian**
 
 ### March 29 2016
-TBA. **Moderator: Ferdian**
+Jianzhou Zhao, Santosh Nagarakatte, Milo M.K. Martin, and Steve Zdancewic. [Formal Verification of SSA-based Optimizations for LLVM](http://dl.acm.org/citation.cfm?id=2462164). Proc. of PLDI: 175-186 (2013). **Moderator: Christian**
 
 ### March 22 2016
 Bogdan Vasilescu, Daryl Posnett, Baishakhi Ray, Mark G.J. van den Brand, Alexander Serebrenik, Premkumar Devanbu, and Vladimir Filkov. [Gender and Tenure Diversity in GitHub Teams](http://dl.acm.org/citation.cfm?id=2702549). Proc. of CHI: 3789-3798 (2015). **Moderator: Stefan**
