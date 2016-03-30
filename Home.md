@@ -38,7 +38,7 @@ TBA. **Moderator: Prasad**
 TBA. **Moderator: Waqar**
 
 ### April 5 2016
-TBA. **Moderator: Ferdian**
+Aditya Desai, Sumit Gulwani, Vineet Hingorani, Nidhi Jain, Amey Karkare, Mark Marron, Sailesh Ramayanam and Subhajit Roy. [Program Synthesis using Natural Language](http://research.microsoft.com/en-us/um/people/sumitg/pubs/icse16.pdf). Proc of ICSE (2016). **Moderator: Ferdian**
 
 ### March 29 2016
 Jianzhou Zhao, Santosh Nagarakatte, Milo M.K. Martin, and Steve Zdancewic. [Formal Verification of SSA-based Optimizations for LLVM](http://dl.acm.org/citation.cfm?id=2462164). Proc. of PLDI: 175-186 (2013). **Moderator: Christian**
