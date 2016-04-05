@@ -38,7 +38,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Prasad**
 
 ### April 12 2016
-Konstantin Rubinov, Lucia Rosculete, Tulika Mitra, Abhik Roychoudhury. [Automated Partitioning of Android Applications for Trusted Execution Environments](http://www.comp.nus.edu.sg/~tulika/ICSE16.pdf). Proc. of ICSE (2016). **Moderator: Waqar**
+Konstantin Rubinov, Lucia Rosculete, Tulika Mitra, and Abhik Roychoudhury. [Automated Partitioning of Android Applications for Trusted Execution Environments](http://www.comp.nus.edu.sg/~tulika/ICSE16.pdf). Proc. of ICSE (2016). **Moderator: Waqar**
 
 ### April 5 2016
 Aditya Desai, Sumit Gulwani, Vineet Hingorani, Nidhi Jain, Amey Karkare, Mark Marron, Sailesh Ramayanam and Subhajit Roy. [Program Synthesis using Natural Language](http://research.microsoft.com/en-us/um/people/sumitg/pubs/icse16.pdf). Proc of ICSE (2016). **Moderator: Ferdian**
