@@ -22,22 +22,19 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
-### March 17 2016
-TBA. **Moderator: Stefan**
-
-### May 10 2016
+### May 17 2016
 TBA. **Moderator: Chu-Pan**
 
-### May 3 2016
+### May 10 2016
 TBA. **Moderator: Shurui**
 
-### April 26 2016
+### May 3 2016
 TBA. **Moderator: Gabriel**
 
-### April 19 2016
-TBA. **Moderator: Prasad**
+### April 26 2016
+Ahmed Elkhodary, Naeem Esfahani, and Sam Malek. [FUSION: A Framework for Engineering Self-tuning Self-adaptive Software Systems](http://dl.acm.org/citation.cfm?id=1882296). Proc. of FSE: 7-16 (2010). **Moderator: Prasad**
 
-### April 12 2016
+### April 19 2016
 Konstantin Rubinov, Lucia Rosculete, Tulika Mitra, and Abhik Roychoudhury. [Automated Partitioning of Android Applications for Trusted Execution Environments](http://www.comp.nus.edu.sg/~tulika/ICSE16.pdf). Proc. of ICSE (2016). **Moderator: Waqar**
 
 ### April 5 2016
