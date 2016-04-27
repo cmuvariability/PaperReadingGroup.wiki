@@ -29,7 +29,7 @@ TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Shurui**
 
 ### May 3 2016
-Jim Hearn. [Does the Common Criteria Paradigm Have a Future?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1264857). Proc. of IEEE Security and Privacy 2, 1: 64-65 (2004).
+Jim Hearn. [Does the Common Criteria Paradigm Have a Future?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1264857). IEEE Security and Privacy 2, 1: 64-65 (2004).
 
 Martyn Thomas. [Unsafe Standardization](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4385269). Computer 40, 11: 109-111 (2007).  **Moderator: Gabriel**
 
