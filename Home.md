@@ -29,7 +29,9 @@ TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Shurui**
 
 ### May 3 2016
-TBA. **Moderator: Gabriel**
+Jim Hearn. [Does the Common Criteria Paradigm Have a Future?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1264857). Proc. of IEEE Security and Privacy 2, 1: 64-65 (2004).
+
+Martyn Thomas. [Unsafe Standardization](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4385269). Computer 40, 11: 109-111 (2007).  **Moderator: Gabriel**
 
 ### April 26 2016
 Ahmed Elkhodary, Naeem Esfahani, and Sam Malek. [FUSION: A Framework for Engineering Self-tuning Self-adaptive Software Systems](http://dl.acm.org/citation.cfm?id=1882296). Proc. of FSE: 7-16 (2010). **Moderator: Prasad**
