@@ -25,8 +25,8 @@ The archive of discussed papers can be found [[here|Agenda Archive]].
 ### May 17 2016
 TBA. **Moderator: Chu-Pan**
 
-### May 10 2016
-TBA. **Moderator: Shurui**
+### June 6 2016
+Julia Rubin, Martin Rinard. The Challenges of Staying Together While Moving Fast: An Exploratory Study. 38th International Conference on Software Engineering (ICSE), 2016 **Moderator: Christian**
 
 ### May 3 2016
 Jim Hearn. [Does the Common Criteria Paradigm Have a Future?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1264857). IEEE Security and Privacy 2, 1: 64-65 (2004).
