@@ -22,9 +22,6 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
-### May 17 2016
-TBA. **Moderator: Chu-Pan**
-
 ### June 6 2016
 Julia Rubin, Martin Rinard. The Challenges of Staying Together While Moving Fast: An Exploratory Study. 38th International Conference on Software Engineering (ICSE), 2016 **Moderator: Christian**
 
