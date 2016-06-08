@@ -22,8 +22,12 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+
+### June 14 2016
+Ina Schaefer, Lorenzo Bettini, Ferruccio Damiani, and Nico Tanzarella. [Delta-oriented Programming of Software Product Lines](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.221.4371&rep=rep1&type=pdf). Proc. of SPLC: 77-91 (2010). **Moderator: Stefan Muhlbauer**
+
 ### June 6 2016
-Julia Rubin, Martin Rinard. The Challenges of Staying Together While Moving Fast: An Exploratory Study. 38th International Conference on Software Engineering (ICSE), 2016 **Moderator: Christian**
+Julia Rubin, Martin Rinard. [The Challenges of Staying Together While Moving Fast: An Exploratory Study](http://dl.acm.org/citation.cfm?id=2884871). Proc. of ICSE, 2016 **Moderator: Christian**
 
 ### May 3 2016
 Jim Hearn. [Does the Common Criteria Paradigm Have a Future?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1264857). IEEE Security and Privacy 2, 1: 64-65 (2004).
