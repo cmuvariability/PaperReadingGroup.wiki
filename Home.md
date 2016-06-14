@@ -91,8 +91,7 @@ Product lines (in the broadest sense)
  * The Choice Calculus
  * Reverse Engineering Feature Models (She, Lotufo, Berger, Wasowski, Czarnecki)
  * Feature-Oriented Programming: A Fresh Look at Objects (Prehofer)
- * Delta-Oriented Programming of Software Product Lines (Schaefer, Bettini, Bono, Damiani, Tanzarella)
- * Evolution in software product lines: Two cases. (Svahnber, Bosch)
+ * Evolution in Software Product Lines: Two Cases. (Svahnber, Bosch)
 
 DSLs and modularity
  * Declaratively Programming the Mobile Web with Mobl (Hemmel, Visser)
