@@ -22,6 +22,9 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### June 28 2016
+Leonardo Passos, Jianmei Guo, Leopoldo Teixeira, Krzysztof Czarnecki, Andrzej Wąsowski, and Paulo Borba. [Coevolution of Variability Models and Related Artifacts: A Case Study from the Linux Kernel](http://dl.acm.org/citation.cfm?doid=2491627.2491628). Proc. of SPLC: 91-100 (2013). **Moderator: Kyle**
+
 ### June 21 2016
 Sebastian C. Müller and Thomas Fritz. [Using (Bio)metrics to Predict Code Quality Online](http://dl.acm.org/citation.cfm?id=2884803). Proc. of ICSE: 452-463 (2016). **Moderator: Stefan Stanciulescu**
 
