@@ -22,6 +22,9 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### July 5 2016
+Chakkrit Tantithamthavorn, Shane McIntosh, Ahmed E. Hassan, and Kenichi Matsumoto. [Automated Parameter Optimization of Classification Techniques for Defect Prediction Models](http://dl.acm.org/citation.cfm?id=2884857). Proc. of ICSE: 321-332 (2016). **Moderator: Prasad**
+
 ### June 28 2016
 Leonardo Passos, Jianmei Guo, Leopoldo Teixeira, Krzysztof Czarnecki, Andrzej Wąsowski, and Paulo Borba. [Coevolution of Variability Models and Related Artifacts: A Case Study from the Linux Kernel](http://dl.acm.org/citation.cfm?doid=2491627.2491628). Proc. of SPLC: 91-100 (2013). **Moderator: Kyle**
 
