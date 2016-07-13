@@ -22,9 +22,14 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### July 26 2016
+Andy Georges, Dries Buytaert, and Lieven Eeckhout. [Statistically Rigorous Java Performance Evaluation(http://dl.acm.org/citation.cfm?id=1297033). Proc. of OOPSLA: 57-76 (2007). **Moderator: Xia Xiao**
+
+### July 19 2016
+Felix Schwägerl, Thomas Buchmann, and Bernhard Westfechtel. [SuperMod — A Model-Driven Tool that Combines Version Control and Software Product Line Engineering](http://www.scitepress.org/DigitalLibrary/PublicationsDetail.aspx?ID=vsn45WA9ZC8%3d). Proc. of ICSOFT-PT: 5-18 (2015). **Moderator: Stefan Stanciulescu**
+
 ### July 12 2016
 Cleidson R. B. de Souza and David F. Redmiles. [An Empirical Study of Software Developers' Management of Dependencies and Changes](http://dl.acm.org/citation.cfm?id=1368122). Proc. of ICSE: 241-250 (2008). **Moderator: Gabriel**
-
 
 ### July 5 2016
 Chakkrit Tantithamthavorn, Shane McIntosh, Ahmed E. Hassan, and Kenichi Matsumoto. [Automated Parameter Optimization of Classification Techniques for Defect Prediction Models](http://dl.acm.org/citation.cfm?id=2884857). Proc. of ICSE: 321-332 (2016). **Moderator: Prasad**
