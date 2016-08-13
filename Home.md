@@ -22,6 +22,9 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### August 16 2016
+John Hatcliff, Alan Wassyng, Tim Kelly, Cyrille Comar, and Paul Jones. [Certifiably Safe Software-dependent Systems: Challenges and Directions](http://dl.acm.org/citation.cfm?id=2593895). Proc. of FOSE: 182-200 (2014). **Moderator: Gabriel**
+
 ### July 26 2016
 Andy Georges, Dries Buytaert, and Lieven Eeckhout. [Statistically Rigorous Java Performance Evaluation](http://dl.acm.org/citation.cfm?id=1297033). Proc. of OOPSLA: 57-76 (2007). **Moderator: Xia Xiao**
 
