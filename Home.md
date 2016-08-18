@@ -22,6 +22,27 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### October 4 2016
+TBA. **Moderator: Gabriel**
+
+### September 27 2016
+TBA. **Moderator: Shurui**
+
+### September 20 2016
+TBA. **Moderator: Stefan Stanciulescu**
+
+### September 13 2016
+TBA. **Moderator: Jens**
+
+### September 6 2016
+TBA. **Moderator: Stefan Muhlbauer**
+
+### August 30 2016
+Michael Eichberg, Ben Hermann, Mira Mezini, and Leonid Glanz. 2015. [Hidden Truths in Dead Software Paths](http://dl.acm.org/citation.cfm?id=2786865). Proc. of ESEC/FSE: 474-484 (2015). **Moderator: Christian**
+
+### August 23 2016
+Casey Klein, John Clements, Christos Dimoulas, Carl Eastlund, Matthias Felleisen, Matthew Flatt, Jay A. McCarthy, Jon Rafkind, Sam Tobin-Hochstadt, and Robert Bruce Findler. [Run your Research: On the Effectiveness of Lightweight Mechanization](http://dl.acm.org/citation.cfm?id=2103691). Proc. of POPL: 285-296 (2012). **Moderator: Chu-Pan**
+
 ### August 16 2016
 John Hatcliff, Alan Wassyng, Tim Kelly, Cyrille Comar, and Paul Jones. [Certifiably Safe Software-dependent Systems: Challenges and Directions](http://dl.acm.org/citation.cfm?id=2593895). Proc. of FOSE: 182-200 (2014). **Moderator: Gabriel**
 
