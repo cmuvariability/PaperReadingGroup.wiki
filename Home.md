@@ -22,20 +22,26 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
+### October 18 2016
+TBA. **Moderator: Christian**
+
+### October 11 2016
+TBA. **Moderator: Chu-Pan**
+
 ### October 4 2016
 TBA. **Moderator: Gabriel**
 
 ### September 27 2016
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Jens**
 
 ### September 20 2016
 TBA. **Moderator: Stefan Stanciulescu**
 
 ### September 13 2016
-TBA. **Moderator: Jens**
+TBA. **Moderator: Stefan Muhlbauer**
 
 ### September 6 2016
-TBA. **Moderator: Stefan Muhlbauer**
+Yi Li, Chenguang Zhu, Julia Rubin, and Marsha Chechik. [Precise Semantic History Slicing through Dynamic Delta Refinement](http://dl.acm.org/citation.cfm?id=2970336). Proc. of ASE: 495-506 (2016). **Moderator: Shurui**
 
 ### August 30 2016
 Michael Eichberg, Ben Hermann, Mira Mezini, and Leonid Glanz. 2015. [Hidden Truths in Dead Software Paths](http://dl.acm.org/citation.cfm?id=2786865). Proc. of ESEC/FSE: 474-484 (2015). **Moderator: Christian**
