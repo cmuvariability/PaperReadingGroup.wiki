@@ -38,7 +38,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Stefan Stanciulescu**
 
 ### September 13 2016
-TBA. **Moderator: Stefan Muhlbauer**
+Yasuhiko Minamide. [Static Approximation of Dynamically Generated Web Pages](http://dl.acm.org/citation.cfm?id=1060809). Proc. of WWW: 432-441 (2005). **Moderator: Stefan Muhlbauer**
 
 ### September 6 2016
 Yi Li, Chenguang Zhu, Julia Rubin, and Marsha Chechik. [Precise Semantic History Slicing through Dynamic Delta Refinement](http://dl.acm.org/citation.cfm?id=2970336). Proc. of ASE: 495-506 (2016). **Moderator: Shurui**
