@@ -22,20 +22,29 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Agenda Archive]].
 
-### October 18 2016
+### November 8 2016
+TBA. **Moderator: Shurui**
+
+### November 1 2016
 TBA. **Moderator: Christian**
 
-### October 11 2016
+### October 25 2016
 TBA. **Moderator: Chu-Pan**
 
-### October 4 2016
+### October 18 2016
 TBA. **Moderator: Gabriel**
 
-### September 27 2016
+### October 11 2016
 TBA. **Moderator: Jens**
 
+### October 4 2016
+H. Christian Estler, Martin Nordio, Carlo A. Furia, and Bertrand Meyer. [Unifying Configuration Management with Merge Conflict Detection and Awareness Systems](http://se.inf.ethz.ch/people/nordio/papers/aswec13.pdf). Proc. of ASWEC: 201-210 (2013). **Moderator: Stefan Stanciulescu**
+
+### September 27 2016
+Norbert Siegmund, Alexander von Rhein, and Sven Apel. [Family-based Performance Measurement](https://dl.acm.org/citation.cfm?id=2517209). Proc. of GPCE: 95-104 (2013). **Moderator: Miguel**
+
 ### September 20 2016
-TBA. **Moderator: Stefan Stanciulescu**
+Zuoning Yin, Ding Yuan, Yuanyuan Zhou, Shankar Pasupathy, and Lakshmi Bairavasundaram. [How Do Fixes Become Bugs?](http://dl.acm.org/citation.cfm?id=2025121). Proc. of ESEC/FSE: 26-36 (2011). **Moderator: Jean**
 
 ### September 13 2016
 Yasuhiko Minamide. [Static Approximation of Dynamically Generated Web Pages](http://dl.acm.org/citation.cfm?id=1060809). Proc. of WWW: 432-441 (2005). **Moderator: Stefan Muhlbauer**
