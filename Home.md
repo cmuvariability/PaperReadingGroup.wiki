@@ -38,7 +38,7 @@ H. Christian Estler, Martin Nordio, Carlo A. Furia, and Bertrand Meyer. [Unifyin
 TBA. **Moderator: Gabriel**
 
 ### October 4 2016
-TBA. **Moderator: Jens**
+Lili Wei, Yepang Liu, and Shing-Chi Cheung. [Taming Android Fragmentation: Characterizing and Detecting Compatibility Issues for Android Apps](http://dl.acm.org/citation.cfm?id=2970312). Proc. of ASE: 226-237 (2016). **Moderator: Jens**
 
 ### September 27 2016
 Norbert Siegmund, Alexander von Rhein, and Sven Apel. [Family-based Performance Measurement](https://dl.acm.org/citation.cfm?id=2517209). Proc. of GPCE: 95-104 (2013). **Moderator: Miguel**
