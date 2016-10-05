@@ -20,7 +20,7 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 ## Agenda 
 
-The archive of discussed papers can be found [[here|Agenda Archive]].
+The archive of discussed papers can be found [[here|Archive]].
 
 ### November 8 2016
 TBA. **Moderator: Shurui**
