@@ -35,7 +35,7 @@ TBA. **Moderator: Chu-Pan**
 H. Christian Estler, Martin Nordio, Carlo A. Furia, and Bertrand Meyer. [Unifying Configuration Management with Merge Conflict Detection and Awareness Systems](http://se.inf.ethz.ch/people/nordio/papers/aswec13.pdf). Proc. of ASWEC: 201-210 (2013). **Moderator: Stefan Stanciulescu**
 
 ### October 11 2016
-TBA. **Moderator: Gabriel**
+Pieter Agten, Steven Van Acker, Yoran Brondsema, Phu H. Phung, Lieven Desmet, and Frank Piessens. [JSand: Complete Client-side Sandboxing of Third-party JavaScript without Browser Modifications](http://dl.acm.org/citation.cfm?id=2420952). Proc. of ACSAC: 1-10 (2012). **Moderator: Gabriel**
 
 ### October 4 2016
 Lili Wei, Yepang Liu, and Shing-Chi Cheung. [Taming Android Fragmentation: Characterizing and Detecting Compatibility Issues for Android Apps](http://dl.acm.org/citation.cfm?id=2970312). Proc. of ASE: 226-237 (2016). **Moderator: Jens**
