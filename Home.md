@@ -22,6 +22,21 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### December 13 2016
+TBA. **Moderator: Stefan Stanciulescu**
+
+### December 6 2016
+TBA. **Moderator: Gabriel**
+
+### November 29 2016
+TBA. **Moderator: Jens**
+
+### November 22 2016
+TBA. **Moderator: Miguel**
+
+### November 15 2016
+TBA. **Moderator: Jean**
+
 ### November 8 2016
 TBA. **Moderator: Shurui**
 
