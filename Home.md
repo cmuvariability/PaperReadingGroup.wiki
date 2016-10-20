@@ -44,7 +44,7 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Christian**
 
 ### October 25 2016
-TBA. **Moderator: Chu-Pan**
+Thanhvu Nguyen, Ugur Koc, Javran Cheng, Jeffrey S. Foster and Adam A. Porter. [iGen: Dynamic Interaction Inference for Configurable Software](https://cse.unl.edu/~tnguyen/Pub/config-fse16.pdf). Proc. of FSE (2016) . **Moderator: Chu-Pan**
 
 ### October 18 2016
 H. Christian Estler, Martin Nordio, Carlo A. Furia, and Bertrand Meyer. [Unifying Configuration Management with Merge Conflict Detection and Awareness Systems](http://se.inf.ethz.ch/people/nordio/papers/aswec13.pdf). Proc. of ASWEC: 201-210 (2013). **Moderator: Stefan Stanciulescu**
