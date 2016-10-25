@@ -41,7 +41,7 @@ TBA. **Moderator: Jean**
 TBA. **Moderator: Shurui**
 
 ### November 1 2016
-TBA. **Moderator: Christian**
+Jonathan Wareham, Paul B. Fox, Josep Lluís Cano Giner. [Technology Ecosystem Governance](http://pubsonline.informs.org/doi/pdf/10.1287/orsc.2014.0895). Organization Science 25(4): 1195-1215 (2014). **Moderator: Christian**
 
 ### October 25 2016
 Thanhvu Nguyen, Ugur Koc, Javran Cheng, Jeffrey S. Foster and Adam A. Porter. [iGen: Dynamic Interaction Inference for Configurable Software](https://cse.unl.edu/~tnguyen/Pub/config-fse16.pdf). Proc. of FSE (2016) . **Moderator: Chu-Pan**
