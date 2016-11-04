@@ -38,7 +38,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Jean**
 
 ### November 8 2016
-TBA. **Moderator: Shurui**
+Thorsten Berger, Markus Völter, Hans Peter Jensen, Taweesap Dangprasert, and Janet Siegmund. [Efficiency of Projectional Editing: A Controlled Experiment](http://dl.acm.org/citation.cfm?doid=2950290.2950315). Proc. of FSE: 763-774 (2016). **Moderator: Shurui**
 
 ### November 1 2016
 Jonathan Wareham, Paul B. Fox, Josep Lluís Cano Giner. [Technology Ecosystem Governance](http://pubsonline.informs.org/doi/pdf/10.1287/orsc.2014.0895). Organization Science 25(4): 1195-1215 (2014). **Moderator: Christian**
