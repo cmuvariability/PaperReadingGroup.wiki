@@ -35,7 +35,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Miguel**
 
 ### November 15 2016
-TBA. **Moderator: Jean**
+Larissa Braz, Rohit Gheyi, Melina Mongiovi, Márcio Ribeiro, Flávio Medeiros, and Leopoldo Teixeira. [A Change-centric Approach to Compile Configurable Systems with #ifdefs](http://dl.acm.org/citation.cfm?id=2993250). Proc. of GPCE: 109-119 (2016). **Moderator: Jean**
 
 ### November 8 2016
 Thorsten Berger, Markus Völter, Hans Peter Jensen, Taweesap Dangprasert, and Janet Siegmund. [Efficiency of Projectional Editing: A Controlled Experiment](http://dl.acm.org/citation.cfm?doid=2950290.2950315). Proc. of FSE: 763-774 (2016). **Moderator: Shurui**
