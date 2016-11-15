@@ -32,7 +32,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Jens**
 
 ### November 22 2016
-TBA. **Moderator: Miguel**
+Fabrice Anon, Vijith Navarathinarasah, Minh Hoang, and Chung-Horng Lung. [Building a Framework for Internet of Things and Cloud Computing](http://ieeexplore.ieee.org/document/7059653/). Proc. of ITHINGS: 132-139 (2014). **Moderator: Miguel**
 
 ### November 15 2016
 Larissa Braz, Rohit Gheyi, Melina Mongiovi, Márcio Ribeiro, Flávio Medeiros, and Leopoldo Teixeira. [A Change-centric Approach to Compile Configurable Systems with #ifdefs](http://dl.acm.org/citation.cfm?id=2993250). Proc. of GPCE: 109-119 (2016). **Moderator: Jean**
