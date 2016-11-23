@@ -29,7 +29,7 @@ TBA. **Moderator: Stefan Stanciulescu**
 TBA. **Moderator: Gabriel**
 
 ### November 29 2016
-TBA. **Moderator: Jens**
+Mark Weiser. [Program Slicing](http://dl.acm.org/citation.cfm?id=802557). Proc. of ICSE: 439-449 (1981). **Moderator: Jens**
 
 ### November 22 2016
 Fabrice Anon, Vijith Navarathinarasah, Minh Hoang, and Chung-Horng Lung. [Building a Framework for Internet of Things and Cloud Computing](http://ieeexplore.ieee.org/document/7059653/). Proc. of ITHINGS: 132-139 (2014). **Moderator: Miguel**
