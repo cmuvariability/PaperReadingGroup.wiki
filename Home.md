@@ -26,7 +26,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Chu-Pan**
 
 ### December 6 2016
-Ferdian Thung, Le Dinh Xuan Bach, David Lo and Julia Lawall. [Recommending Code Changes for Automatic Backporting of Linux Device Drivers](https://hal.inria.fr/hal-01355859/document). Proc. of ICSE (2016). **Moderator: Stefan Stanciulescu**
+Ferdian Thung, Le Dinh Xuan Bach, David Lo and Julia Lawall. [Recommending Code Changes for Automatic Backporting of Linux Device Drivers](https://hal.inria.fr/hal-01355859/document). Proc. of ICSME (2016). **Moderator: Stefan Stanciulescu**
 
 ### November 29 2016
 Mark Weiser. [Program Slicing](http://dl.acm.org/citation.cfm?id=802557). Proc. of ICSE: 439-449 (1981). **Moderator: Jens**
