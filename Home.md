@@ -32,6 +32,7 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
 Methods and about research
  * The Science of Scientific Writing (Gopen and Swan)
  * Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel)
+ * Grounded Theory in Software Engineering Research: A Critical Review and Guidelines (Stol, Ralph, Fitzgerald)
 
 Product lines (in the broadest sense)
  * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
