@@ -23,7 +23,7 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### January 10 2017
-TBA. **Moderator: Chu-Pan**
+Marcel Böhme, Bruno C. d. S. Oliveira, and Abhik Roychoudhur. [Regression Tests to Expose Change Interaction Errors](http://dl.acm.org/citation.cfm?id=2491430). Proc. of ESEC/FSE: 334-344 (2013). **Moderator: Christian**
 
 ## Suggestions for future readings
 
