@@ -41,7 +41,7 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Pooyan**
 
 ### January 17 2017
-Fei Lv, Hongyu Zhang, Jian-guang Lou, Shaowei Wang, Dongmei Zhang, and Jianjun Zhao. [CodeHow: Effective Code Search Based on API Understanding and Extended Boolean Model](). Proc. OF ASE: 260-270 (2015).  **Moderator: Stefan**
+Fei Lv, Hongyu Zhang, Jian-guang Lou, Shaowei Wang, Dongmei Zhang, and Jianjun Zhao. [CodeHow: Effective Code Search Based on API Understanding and Extended Boolean Model](http://ieeexplore.ieee.org/document/7372014/). Proc. OF ASE: 260-270 (2015).  **Moderator: Stefan**
 
 ### January 10 2017
 Marcel Böhme, Bruno C. d. S. Oliveira, and Abhik Roychoudhur. [Regression Tests to Expose Change Interaction Errors](http://dl.acm.org/citation.cfm?id=2491430). Proc. of ESEC/FSE: 334-344 (2013). **Moderator: Christian**
