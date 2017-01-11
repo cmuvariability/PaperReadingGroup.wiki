@@ -22,6 +22,27 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### February 28 2017
+TBA. **Moderator: Jens**
+
+### February 21 2017
+TBA. **Moderator: Jean**
+
+### February 14 2017
+TBA. **Moderator: Miguel**
+
+### February 7 2017
+TBA. **Moderator: Gabriel**
+
+### January 31 2017
+TBA. **Moderator: Shurui**
+
+### January 24 2017
+TBA. **Moderator: Pooyan**
+
+### January 17 2017
+Fei Lv, Hongyu Zhang, Jian-guang Lou, Shaowei Wang, Dongmei Zhang, and Jianjun Zhao. [CodeHow: Effective Code Search Based on API Understanding and Extended Boolean Model](). Proc. OF ASE: 260-270 (2015).  **Moderator: Stefan**
+
 ### January 10 2017
 Marcel Böhme, Bruno C. d. S. Oliveira, and Abhik Roychoudhur. [Regression Tests to Expose Change Interaction Errors](http://dl.acm.org/citation.cfm?id=2491430). Proc. of ESEC/FSE: 334-344 (2013). **Moderator: Christian**
 
