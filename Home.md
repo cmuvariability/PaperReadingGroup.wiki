@@ -38,7 +38,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Shurui**
 
 ### January 24 2017
-TBA. **Moderator: Pooyan**
+Atri Sarkar, Jianmei Guo, Norbert Siegmund, Sven Apel, and Krzysztof Czarnecki. [Cost-Efficient Sampling for Performance Prediction of Configurable Systems](http://ieeexplore.ieee.org/document/7372023/). Proc. of  ASE: 342-352 (2015).  **Moderator: Pooyan**
 
 ### January 17 2017
 Fei Lv, Hongyu Zhang, Jian-guang Lou, Shaowei Wang, Dongmei Zhang, and Jianjun Zhao. [CodeHow: Effective Code Search Based on API Understanding and Extended Boolean Model](http://ieeexplore.ieee.org/document/7372014/). Proc. OF ASE: 260-270 (2015).  **Moderator: Stefan**
