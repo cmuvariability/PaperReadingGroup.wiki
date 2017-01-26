@@ -35,7 +35,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Shurui**
 
 ### January 31 2017
-George D. Gopen and Judith A. Swan. [The Science of Scientific Writing](). American Scientist, Vol 78(6): 550-58 (1990). **Moderator: Gabriel**
+George D. Gopen and Judith A. Swan. [The Science of Scientific Writing](https://www.jstor.org/stable/29774235). American Scientist, Vol 78(6): 550-58 (1990). **Moderator: Gabriel**
 
 ### January 24 2017
 Atri Sarkar, Jianmei Guo, Norbert Siegmund, Sven Apel, and Krzysztof Czarnecki. [Cost-Efficient Sampling for Performance Prediction of Configurable Systems](http://ieeexplore.ieee.org/document/7372023/). Proc. of  ASE: 342-352 (2015).  **Moderator: Pooyan**
