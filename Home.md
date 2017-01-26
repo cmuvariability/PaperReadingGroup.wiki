@@ -32,10 +32,10 @@ TBA. **Moderator: Jean**
 TBA. **Moderator: Miguel**
 
 ### February 7 2017
-TBA. **Moderator: Gabriel**
+TBA. **Moderator: Shurui**
 
 ### January 31 2017
-TBA. **Moderator: Shurui**
+George D. Gopen and Judith A. Swan. [The Science of Scientific Writing](). American Scientist, Vol 78(6): 550-58 (1990). **Moderator: Gabriel**
 
 ### January 24 2017
 Atri Sarkar, Jianmei Guo, Norbert Siegmund, Sven Apel, and Krzysztof Czarnecki. [Cost-Efficient Sampling for Performance Prediction of Configurable Systems](http://ieeexplore.ieee.org/document/7372023/). Proc. of  ASE: 342-352 (2015).  **Moderator: Pooyan**
@@ -51,7 +51,6 @@ Marcel Böhme, Bruno C. d. S. Oliveira, and Abhik Roychoudhur. [Regression Tests
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
 
 Methods and about research
- * The Science of Scientific Writing (Gopen and Swan)
  * Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel)
  * Grounded Theory in Software Engineering Research: A Critical Review and Guidelines (Stol, Ralph, Fitzgerald)
 
