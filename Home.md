@@ -22,6 +22,18 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### March 28 2017
+TBA. **Moderator: Gabriel**
+
+### March 21 2017
+TBA. **Moderator: Pooyan**
+
+### March 14 2017
+TBA. **Moderator: Stefan**
+
+### March 7 2017
+TBA. **Moderator: Christian**
+
 ### February 28 2017
 TBA. **Moderator: Jens**
 
@@ -32,7 +44,7 @@ TBA. **Moderator: Jean**
 TBA. **Moderator: Miguel**
 
 ### February 7 2017
-TBA. **Moderator: Shurui**
+Eunsuk Kang, Aleksandar Milicevic, and Daniel Jackson. [Multi-representational Security Analysis](http://dl.acm.org/citation.cfm?id=2950356). Proc. of FSE: 181-192 (2016). **Moderator: Shurui**
 
 ### January 31 2017
 George D. Gopen and Judith A. Swan. [The Science of Scientific Writing](https://www.jstor.org/stable/29774235). American Scientist, Vol 78(6): 550-58 (1990). **Moderator: Gabriel**
