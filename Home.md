@@ -41,7 +41,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Miguel**
 
 ### February 14 2017
-Nadia Polikarpova, Ivan Kuraj, and Armando Solar-Lezama. [Program Synthesis from Polymorphic Refinement Types](http://dl.acm.org/citation.cfm?id=2908093). Proc. of PLDI: 522-538 (2016) **Moderator: Jean**
+Nadia Polikarpova, Ivan Kuraj, and Armando Solar-Lezama. [Program Synthesis from Polymorphic Refinement Types](http://dl.acm.org/citation.cfm?id=2908093). Proc. of PLDI: 522-538 (2016). **Moderator: Jean**
 
 ### February 7 2017
 Eunsuk Kang, Aleksandar Milicevic, and Daniel Jackson. [Multi-representational Security Analysis](http://dl.acm.org/citation.cfm?id=2950356). Proc. of FSE: 181-192 (2016). **Moderator: Shurui**
