@@ -38,7 +38,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Jens**
 
 ### February 21 2017
-TBA. **Moderator: Miguel**
+Monika Dhok, Murali Krishna Ramanathan, and Nishant Sinha. [Type-aware Concolic Testing of JavaScript Programs](http://dl.acm.org/citation.cfm?id=2884859). Proc. of ICSE: 168-179 (2016). **Moderator: Miguel**
 
 ### February 14 2017
 Nadia Polikarpova, Jean Yang, Shachar Itzhaky, and Armando Solar-Lezama. [Type-Driven Repair for Information Flow Security](https://arxiv.org/abs/1607.03445). CoRR abs/1607.03445 (2016). **Moderator: Jean**
