@@ -41,13 +41,13 @@ TBA. **Moderator: Stefan**
 TBA. **Moderator: Christian**
 
 ### February 28 2017
-Vivek Nair, Tim Menzies, Norbert Siegmund, and Sven Apel. [Using Bad Learners to Find Good Configurations](https://arxiv.org/abs/1702.05701). arXiv:1702.05701 \[cs.SE\] (2017) **Moderator: Pooyan**
+Vivek Nair, Tim Menzies, Norbert Siegmund, and Sven Apel. [Using Bad Learners to Find Good Configurations](https://arxiv.org/abs/1702.05701). arXiv:1702.05701 (2017) **Moderator: Pooyan**
 
 ### February 21 2017
 Monika Dhok, Murali Krishna Ramanathan, and Nishant Sinha. [Type-aware Concolic Testing of JavaScript Programs](http://dl.acm.org/citation.cfm?id=2884859). Proc. of ICSE: 168-179 (2016). **Moderator: Miguel**
 
 ### February 14 2017
-Nadia Polikarpova, Jean Yang, Shachar Itzhaky, and Armando Solar-Lezama. [Type-Driven Repair for Information Flow Security](https://arxiv.org/abs/1607.03445). arXiv:1607.03445 \[cs.PL\] (2016). **Moderator: Jean**
+Nadia Polikarpova, Jean Yang, Shachar Itzhaky, and Armando Solar-Lezama. [Type-Driven Repair for Information Flow Security](https://arxiv.org/abs/1607.03445). arXiv:1607.03445 (2016). **Moderator: Jean**
 
 ### February 7 2017
 Eunsuk Kang, Aleksandar Milicevic, and Daniel Jackson. [Multi-representational Security Analysis](http://dl.acm.org/citation.cfm?id=2950356). Proc. of FSE: 181-192 (2016). **Moderator: Shurui**
