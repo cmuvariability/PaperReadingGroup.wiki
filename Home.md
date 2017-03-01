@@ -38,7 +38,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Stefan**
 
 ### March 7 2017
-TBA. **Moderator: Christian**
+Santiago Perez De Rosso and Daniel Jackson. [Purposes, Concepts, Misfits, and a Redesign of Git](http://dl.acm.org/citation.cfm?id=2984018). Proc. of OOPSLA: 292-310 (2016). **Moderator: Christian**
 
 ### February 28 2017
 Vivek Nair, Tim Menzies, Norbert Siegmund, and Sven Apel. [Using Bad Learners to Find Good Configurations](https://arxiv.org/abs/1702.05701). arXiv:1702.05701 (2017) **Moderator: Pooyan**
