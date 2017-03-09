@@ -22,19 +22,25 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### April 11 2017
+### May 2 2017
+TBA. **Moderator: Christian**
+
+### April 25 2017
+TBA. **Moderator: Pooyan**
+
+### April 18 2017
 TBA. **Moderator: Miguel**
 
-### April 4 2017
+### April 11 2017
 TBA. **Moderator: Shurui**
 
-### March 28 2017
+### March 4 2017
 TBA. **Moderator: Gabriel**
 
-### March 21 2017
+### March 28 2017
 TBA. **Moderator: Jens**
 
-### March 14 2017
+### March 21 2017
 TBA. **Moderator: Stefan**
 
 ### March 7 2017
