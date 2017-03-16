@@ -34,7 +34,7 @@ TBA. **Moderator: Miguel**
 ### April 11 2017
 TBA. **Moderator: Shurui**
 
-### March 4 2017
+### April 4 2017
 TBA. **Moderator: Gabriel**
 
 ### March 28 2017
