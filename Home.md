@@ -41,7 +41,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Jens**
 
 ### March 21 2017
-TBA. **Moderator: Stefan**
+Patanamon Thongtanunam, Shane McIntosh, Ahmed E. Hassan, and Hajimu Iida. [Revisiting Code Ownership and its Relationship with Software Quality in the Scope of Modern Code Review](http://dl.acm.org/citation.cfm?id=2884852). Proc. of ICSE: 1039-1050 (2016). **Moderator: Stefan**
 
 ### March 7 2017
 Santiago Perez De Rosso and Daniel Jackson. [Purposes, Concepts, Misfits, and a Redesign of Git](http://dl.acm.org/citation.cfm?id=2984018). Proc. of OOPSLA: 292-310 (2016). **Moderator: Christian**
