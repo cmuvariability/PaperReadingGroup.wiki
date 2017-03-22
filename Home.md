@@ -22,6 +22,9 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### May 9 2017
+TBA. **Moderator: Stefan**
+
 ### May 2 2017
 TBA. **Moderator: Christian**
 
@@ -38,7 +41,7 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Gabriel**
 
 ### March 28 2017
-TBA. **Moderator: Jens**
+Valentin Rothberg, Christian Dietrich, Andreas Ziegler, and Daniel Lohmann. [Towards Scalable Configuration Testing in Variable Software](http://dl.acm.org/citation.cfm?id=2993252). Proc. of GPCE: 156-167 (2016). **Moderator: Jens**
 
 ### March 21 2017
 Patanamon Thongtanunam, Shane McIntosh, Ahmed E. Hassan, and Hajimu Iida. [Revisiting Code Ownership and its Relationship with Software Quality in the Scope of Modern Code Review](http://dl.acm.org/citation.cfm?id=2884852). Proc. of ICSE: 1039-1050 (2016). **Moderator: Stefan**
