@@ -38,7 +38,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Gabriel**
 
 ### April 4 2017
-Jonah Lehrer. [The Truth Wears Off: Is There Something Wrong with the Scientific Method?](http://www.newyorker.com/magazine/2010/12/13/the-truth-wears-off). The New Yorker: Annals of Science, December 13 2010 Issue (2010) **Moderator: Shurui**
+Jonah Lehrer. [The Truth Wears Off: Is There Something Wrong with the Scientific Method?](http://www.newyorker.com/magazine/2010/12/13/the-truth-wears-off). The New Yorker: Annals of Science (December 13 2010 Issue). **Moderator: Shurui**
 
 ### March 28 2017
 Valentin Rothberg, Christian Dietrich, Andreas Ziegler, and Daniel Lohmann. [Towards Scalable Configuration Testing in Variable Software](http://dl.acm.org/citation.cfm?id=2993252). Proc. of GPCE: 156-167 (2016). **Moderator: Jens**
