@@ -35,7 +35,7 @@ TBA. **Moderator: Pooyan**
 TBA. **Moderator: Miguel**
 
 ### April 11 2017
-TBA. **Moderator: Gabriel**
+Ahme Buyukkayhan and Kaan Onarlioglu and William K. Robertson and Engin Kirda. [CrossFire: An Analysis of Firefox Extension-Reuse Vulnerabilities](http://www.internetsociety.org/sites/default/files/blogs-media/crossfire-analysis-firefox-extension-reuse-vulnerabilities.pdf). Proc. of NDSS: 21-24 (2016)  **Moderator: Gabriel**
 
 ### April 4 2017
 Jonah Lehrer. [The Truth Wears Off: Is There Something Wrong with the Scientific Method?](http://www.newyorker.com/magazine/2010/12/13/the-truth-wears-off). The New Yorker: Annals of Science (December 13 2010 Issue). **Moderator: Shurui**
