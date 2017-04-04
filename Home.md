@@ -80,6 +80,7 @@ Additional suggestions are welcome. Software engineering and PL papers are in sc
 Methods and about research
  * Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel)
  * Grounded Theory in Software Engineering Research: A Critical Review and Guidelines (Stol, Ralph, Fitzgerald)
+ * False-positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant. (Simmons, Nelson, Simonsohn)
 
 Product lines (in the broadest sense)
  * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
