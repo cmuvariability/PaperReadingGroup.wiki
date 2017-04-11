@@ -22,6 +22,12 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### May 23 2017
+TBA. **Moderator: Shurui**
+
+### May 16 2017
+TBA. **Moderator: Jens**
+
 ### May 9 2017
 TBA. **Moderator: Stefan**
 
