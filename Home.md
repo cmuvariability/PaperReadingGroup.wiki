@@ -38,7 +38,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Pooyan**
 
 ### April 18 2017
-Mustafa Al-Hajjaji, Sebastian Krieter, Thomas Thüm, Malte Lochau, and Gunter Saake. 2016. [IncLing: Efficient Product-Line Testing using Incremental Pairwise Sampling](http://dl.acm.org/citation.cfm?id=2993253). Proc. of GPC: 144-155 (2016). **Moderator: Miguel**
+Mustafa Al-Hajjaji, Sebastian Krieter, Thomas Thüm, Malte Lochau, and Gunter Saake. 2016. [IncLing: Efficient Product-Line Testing using Incremental Pairwise Sampling](http://dl.acm.org/citation.cfm?id=2993253). Proc. of GPCE: 144-155 (2016). **Moderator: Miguel**
 
 ### April 11 2017
 Ahme Buyukkayha, Kaan Onarlioglu, William K. Robertson, and Engin Kirda. [CrossFire: An Analysis of Firefox Extension-Reuse Vulnerabilities](http://www.internetsociety.org/sites/default/files/blogs-media/crossfire-analysis-firefox-extension-reuse-vulnerabilities.pdf). Proc. of NDSS: 21-24 (2016).  **Moderator: Gabriel**
