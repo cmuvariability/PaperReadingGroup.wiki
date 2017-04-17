@@ -35,7 +35,7 @@ TBA. **Moderator: Stefan**
 TBA. **Moderator: Christian**
 
 ### April 25 2017
-TBA. **Moderator: Pooyan**
+Tianyin Xu, Xinxin Jin, Peng Huang, Yuanyuan Zhou, Shan Lu, Long Jin, and Shankar Pasupathy. [Early Detection of Configuration Errors to Reduce Failure Damage](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/xu). Proc. of OSDI: 619-634 (2016). **Moderator: Pooyan**
 
 ### April 18 2017
 Mustafa Al-Hajjaji, Sebastian Krieter, Thomas Thüm, Malte Lochau, and Gunter Saake. 2016. [IncLing: Efficient Product-Line Testing using Incremental Pairwise Sampling](http://dl.acm.org/citation.cfm?id=2993253). Proc. of GPCE: 144-155 (2016). **Moderator: Miguel**
