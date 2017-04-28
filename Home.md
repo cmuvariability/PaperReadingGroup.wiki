@@ -32,7 +32,8 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Stefan**
 
 ### May 2 2017
-TBA. **Moderator: Christian**
+Pamela Zave. [Modularity in Distributed Feature Composition](http://www.research.att.com/people/Zave_Pamela/custom/moddfc.pdf). Software
+Requirements and Design: The Work of Michael Jackson: 267-290 (2009). **Moderator: Christian**
 
 ### April 25 2017
 Tianyin Xu, Xinxin Jin, Peng Huang, Yuanyuan Zhou, Shan Lu, Long Jin, and Shankar Pasupathy. [Early Detection of Configuration Errors to Reduce Failure Damage](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/xu). Proc. of OSDI: 619-634 (2016). **Moderator: Pooyan**
