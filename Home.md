@@ -32,7 +32,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Stefan**
 
 ### May 2 2017
-Pamela Zave. [Modularity in Distributed Feature Composition](http://www.research.att.com/people/Zave_Pamela/custom/moddfc.pdf). Software
+Pamela Zave. [Modularity in Distributed Feature Composition](http://web2.research.att.com/export/sites/att_labs/people/Zave_Pamela/library/publications/modDFC.pdf). Software
 Requirements and Design: The Work of Michael Jackson: 267-290 (2009). **Moderator: Christian**
 
 ### April 25 2017
