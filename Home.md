@@ -29,7 +29,7 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Jens**
 
 ### May 9 2017
-TBA. **Moderator: Stefan**
+Yutian Tang and Hareton Leung. [StiCProb: A Novel Feature Mining Approach using Conditional Probability](http://ieeexplore.ieee.org/document/7884608/). Proc. of SANER: 45-55 (2017). **Moderator: Stefan**
 
 ### May 2 2017
 Pamela Zave. [Modularity in Distributed Feature Composition](http://web2.research.att.com/export/sites/att_labs/people/Zave_Pamela/library/publications/modDFC.pdf). Software
