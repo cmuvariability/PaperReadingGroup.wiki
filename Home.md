@@ -26,7 +26,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Shurui**
 
 ### May 16 2017
-TBA. **Moderator: Jens**
+Armstrong Nhlabatsi, Robin Laney, and Bashar Nuseibeh. [Feature Interaction: The Security Threat from within Software Systems](https://www.nii.ac.jp/pi/n5/5_75.pdf). Progress in Informatics, (5):75-89 (2008). **Moderator: Jens**
 
 ### May 9 2017
 Yutian Tang and Hareton Leung. [StiCProb: A Novel Feature Mining Approach using Conditional Probability](http://ieeexplore.ieee.org/document/7884608/). Proc. of SANER: 45-55 (2017). **Moderator: Stefan**
