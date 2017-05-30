@@ -44,10 +44,10 @@ TBA. **Moderator: Larissa**
 TBA. **Moderator: Miguel**
 
 ### June 13 2017
-TBA. **Moderator: Shurui**
+Todd Sedano, Paul Ralph, and Cécile Péraire. [Software Development Waste](http://dl.acm.org/citation.cfm?id=3097385). Proc. of ICSE: 130-140 (2017). **Moderator: Shurui**
 
 ### June 6 2017
-TBA. **Moderator: Chu-Pan**
+Sabrina Souto, Marcelo d'Amorim, and Rohit Gheyi. [Balancing Soundness and Efficiency for Practical Testing of Configurable Systems](http://dl.acm.org/citation.cfm?id=3097444). Proc. of ICSE: 632-642 (2017). **Moderator: Chu-Pan**
 
 ### May 16 2017
 Armstrong Nhlabatsi, Robin Laney, and Bashar Nuseibeh. [Feature Interaction: The Security Threat from within Software Systems](https://www.nii.ac.jp/pi/n5/5_75.pdf). Progress in Informatics, (5):75-89 (2008). **Moderator: Jens**
