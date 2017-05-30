@@ -22,8 +22,32 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### May 23 2017
+### August 1 2017
+TBA. **Moderator: Stefan**
+
+### July 25 2017
+TBA. **Moderator: Eduardo**
+
+### July 18 2017
+TBA. **Moderator: Jens**
+
+### July 11 2017
+TBA. **Moderator: Gabriel**
+
+### July 4 2017
+TBA. **Moderator: Christian**
+
+### June 27 2017
+TBA. **Moderator: Larissa**
+
+### June 20 2017
+TBA. **Moderator: Miguel**
+
+### June 13 2017
 TBA. **Moderator: Shurui**
+
+### June 6 2017
+TBA. **Moderator: Chu-Pan**
 
 ### May 16 2017
 Armstrong Nhlabatsi, Robin Laney, and Bashar Nuseibeh. [Feature Interaction: The Security Threat from within Software Systems](https://www.nii.ac.jp/pi/n5/5_75.pdf). Progress in Informatics, (5):75-89 (2008). **Moderator: Jens**
