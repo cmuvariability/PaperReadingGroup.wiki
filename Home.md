@@ -22,29 +22,35 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### August 1 2017
+### August 15 2017
 TBA. **Moderator: Stefan**
 
-### July 25 2017
+### August 8 2017
 TBA. **Moderator: Eduardo**
 
-### July 18 2017
+### August 1 2017
 TBA. **Moderator: Jens**
 
-### July 11 2017
+### July 25 2017
 TBA. **Moderator: Gabriel**
 
-### July 4 2017
+### July 18 2017
 TBA. **Moderator: Christian**
 
-### June 27 2017
+### July 11 2017
 TBA. **Moderator: Larissa**
 
-### June 20 2017
+### July 4 2017
+TBA. **Moderator: Pooyan**
+
+### June 27 2017
 TBA. **Moderator: Miguel**
 
-### June 13 2017
+### June 20 2017
 Todd Sedano, Paul Ralph, and Cécile Péraire. [Software Development Waste](http://dl.acm.org/citation.cfm?id=3097385). Proc. of ICSE: 130-140 (2017). **Moderator: Shurui**
+
+### June 13 2017
+Andrew Tomkins, Min Zhang, and William D. Heavlin. [Single versus Double Blind Reviewing at WSDM 2017](https://arxiv.org/abs/1702.00502). arXiv preprint arXiv:1702.00502 (2017). **Moderator: Bogdan**
 
 ### June 6 2017
 Sabrina Souto, Marcelo d'Amorim, and Rohit Gheyi. [Balancing Soundness and Efficiency for Practical Testing of Configurable Systems](http://dl.acm.org/citation.cfm?id=3097444). Proc. of ICSE: 632-642 (2017). **Moderator: Chu-Pan**
@@ -81,13 +87,13 @@ Patanamon Thongtanunam, Shane McIntosh, Ahmed E. Hassan, and Hajimu Iida. [Revis
 Santiago Perez De Rosso and Daniel Jackson. [Purposes, Concepts, Misfits, and a Redesign of Git](http://dl.acm.org/citation.cfm?id=2984018). Proc. of OOPSLA: 292-310 (2016). **Moderator: Christian**
 
 ### February 28 2017
-Vivek Nair, Tim Menzies, Norbert Siegmund, and Sven Apel. [Using Bad Learners to Find Good Configurations](https://arxiv.org/abs/1702.05701). arXiv:1702.05701 (2017) **Moderator: Pooyan**
+Vivek Nair, Tim Menzies, Norbert Siegmund, and Sven Apel. [Using Bad Learners to Find Good Configurations](https://arxiv.org/abs/1702.05701). arXiv preprint arXiv:1702.05701 (2017) **Moderator: Pooyan**
 
 ### February 21 2017
 Monika Dhok, Murali Krishna Ramanathan, and Nishant Sinha. [Type-aware Concolic Testing of JavaScript Programs](http://dl.acm.org/citation.cfm?id=2884859). Proc. of ICSE: 168-179 (2016). **Moderator: Miguel**
 
 ### February 14 2017
-Nadia Polikarpova, Jean Yang, Shachar Itzhaky, and Armando Solar-Lezama. [Type-Driven Repair for Information Flow Security](https://arxiv.org/abs/1607.03445). arXiv:1607.03445 (2016). **Moderator: Jean**
+Nadia Polikarpova, Jean Yang, Shachar Itzhaky, and Armando Solar-Lezama. [Type-Driven Repair for Information Flow Security](https://arxiv.org/abs/1607.03445). arXiv preprint arXiv:1607.03445 (2016). **Moderator: Jean**
 
 ### February 7 2017
 Eunsuk Kang, Aleksandar Milicevic, and Daniel Jackson. [Multi-representational Security Analysis](http://dl.acm.org/citation.cfm?id=2950356). Proc. of FSE: 181-192 (2016). **Moderator: Shurui**
