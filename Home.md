@@ -22,29 +22,32 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### August 15 2017
-TBA. **Moderator: Stefan**
-
-### August 8 2017
-TBA. **Moderator: Eduardo**
-
-### August 1 2017
-TBA. **Moderator: Jens**
-
-### July 25 2017
+### August 22 2017
 TBA. **Moderator: Gabriel**
 
-### July 18 2017
-TBA. **Moderator: Christian**
+### August 15 2017
+TBA. **Moderator: Eduardo**
 
-### July 11 2017
-TBA. **Moderator: Larissa**
-
-### July 4 2017
+### August 8 2017
 TBA. **Moderator: Pooyan**
 
-### June 27 2017
+### August 1 2017
+TBA. **Moderator: Changming**
+
+### July 25 2017
+TBA. **Moderator: Stefan**
+
+### July 18 2017
+TBA. **Moderator: Lukas**
+
+### July 11 2017
 TBA. **Moderator: Miguel**
+
+### July 4 2017
+TBA. **Moderator: Asher**
+
+### June 27 2017
+TBA. **Moderator: Hannah**
 
 ### June 20 2017
 Todd Sedano, Paul Ralph, and Cécile Péraire. [Software Development Waste](http://dl.acm.org/citation.cfm?id=3097385). Proc. of ICSE: 130-140 (2017). **Moderator: Shurui**
