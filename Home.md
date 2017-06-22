@@ -47,7 +47,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Asher**
 
 ### June 27 2017
-TBA. **Moderator: Hannah**
+André Hora, Romain Robbes, Nicolas Anquetil, Anne Etien, Stéphane Ducasse, and Marco Tulio Valente. [How Do Developers React to API Evolution? The Pharo Ecosystem Case](http://ieeexplore.ieee.org/abstract/document/7332471/authors) Proc. of ICSME: 251-260 (2015). **Moderator: Hannah**
 
 ### June 20 2017
 Todd Sedano, Paul Ralph, and Cécile Péraire. [Software Development Waste](http://dl.acm.org/citation.cfm?id=3097385). Proc. of ICSE: 130-140 (2017). **Moderator: Shurui**
