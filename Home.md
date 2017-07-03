@@ -22,17 +22,20 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### August 22 2017
+### August 29 2017
 TBA. **Moderator: Gabriel**
+
+### August 22 2017
+TBA. **Moderator: Pooyan**
 
 ### August 15 2017
 TBA. **Moderator: Eduardo**
 
 ### August 8 2017
-TBA. **Moderator: Pooyan**
+TBA. **Moderator: Miguel**
 
 ### August 1 2017
-TBA. **Moderator: Changming**
+TBA. **Moderator: Asher**
 
 ### July 25 2017
 TBA. **Moderator: Stefan**
@@ -41,10 +44,7 @@ TBA. **Moderator: Stefan**
 TBA. **Moderator: Lukas**
 
 ### July 11 2017
-TBA. **Moderator: Miguel**
-
-### July 4 2017
-TBA. **Moderator: Asher**
+Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. ["Why Should I Trust You?": Explaining the Predictions of Any Classifier](http://dl.acm.org/citation.cfm?id=2939672.2939778). Proc. of KDD: 1135-1144 (2016). **Moderator: Changming**
 
 ### June 27 2017
 André Hora, Romain Robbes, Nicolas Anquetil, Anne Etien, Stéphane Ducasse, and Marco Tulio Valente. [How Do Developers React to API Evolution? The Pharo Ecosystem Case](http://ieeexplore.ieee.org/abstract/document/7332471/authors). Proc. of ICSME: 251-260 (2015). **Moderator: Hannah**
