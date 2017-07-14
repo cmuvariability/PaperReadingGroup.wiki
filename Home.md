@@ -41,7 +41,7 @@ TBA. **Moderator: Asher**
 TBA. **Moderator: Stefan**
 
 ### July 18 2017
-TBA. **Moderator: Lukas**
+Adrian Sampson, Werner Dietl, Emily Fortuna, Danushen Gnanapragasam, Luis Ceze, and Dan Grossman. [EnerJ: Approximate Data Types for Safe and General Low-Power Computation](http://dl.acm.org/citation.cfm?id=1993518). Proc. of PLDI: 164-174 (2011). **Moderator: Lukas**
 
 ### July 11 2017
 Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. ["Why Should I Trust You?": Explaining the Predictions of Any Classifier](http://dl.acm.org/citation.cfm?id=2939672.2939778). Proc. of KDD: 1135-1144 (2016). **Moderator: Changming**
