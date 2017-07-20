@@ -38,7 +38,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Asher**
 
 ### July 25 2017
-TBA. **Moderator: Stefan**
+Frank DeRemer and Hans Kron. [Programming-in-the large versus Programming-in-the-small](http://dl.acm.org/citation.cfm?id=808431). Proc. of ICRS: 114-121 (1975). **Moderator: Stefan**
 
 ### July 18 2017
 Adrian Sampson, Werner Dietl, Emily Fortuna, Danushen Gnanapragasam, Luis Ceze, and Dan Grossman. [EnerJ: Approximate Data Types for Safe and General Low-Power Computation](http://dl.acm.org/citation.cfm?id=1993518). Proc. of PLDI: 164-174 (2011). **Moderator: Lukas**
