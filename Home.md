@@ -35,7 +35,7 @@ TBA. **Moderator: Eduardo**
 TBA. **Moderator: Miguel**
 
 ### August 1 2017
-TBA. **Moderator: Asher**
+Rabe Abdalkareem, Olivier Nourry, Sultan Wehaibi, Suhaib Mujahid, and Emad Shihab. [Why Do Developers Use Trivial Packages? An Empirical Case Study on npm](http://das.encs.concordia.ca/uploads/2017/07/Abdalkareem_FSE2017.pdf). Proc. of FSE (2017). **Moderator: Asher**
 
 ### July 25 2017
 Frank DeRemer and Hans Kron. [Programming-in-the large versus Programming-in-the-small](http://dl.acm.org/citation.cfm?id=808431). Proc. of ICRS: 114-121 (1975). **Moderator: Stefan**
