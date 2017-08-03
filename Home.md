@@ -32,7 +32,7 @@ TBA. **Moderator: Pooyan**
 TBA. **Moderator: Eduardo**
 
 ### August 8 2017
-TBA. **Moderator: Miguel**
+Alexander Tarvo and Steven P. Reiss. [Automated Analysis of Multithreaded Programs for Performance Modeling](). Proc. of ASE: 7-18. (2014). **Moderator: Miguel**
 
 ### August 1 2017
 Rabe Abdalkareem, Olivier Nourry, Sultan Wehaibi, Suhaib Mujahid, and Emad Shihab. [Why Do Developers Use Trivial Packages? An Empirical Case Study on npm](http://das.encs.concordia.ca/uploads/2017/07/Abdalkareem_FSE2017.pdf). Proc. of FSE (2017). **Moderator: Asher**
