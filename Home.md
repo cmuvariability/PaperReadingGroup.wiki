@@ -22,14 +22,31 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+The archive of discussed papers can be found [[here|Archive]].
+
+### October 3 2017
+**Moderator: Jens**
+
+### September 26 2017
+**Moderator: Shurui**
+
+### September 19 2017
+**Moderator: Gabriel**
+
+### September 12 2017
+TBA. **Moderator: Chu-Pan**
+
+### September 5 2017
+TBA. **Moderator: Christian**
+
 ### August 29 2017
-TBA. **Moderator: Gabriel**
+TBA. **Moderator: Eduardo**
 
 ### August 22 2017
 TBA. **Moderator: Pooyan**
 
 ### August 15 2017
-TBA. **Moderator: Eduardo**
+TBA. **Moderator: Larissa**
 
 ### August 8 2017
 Alexander Tarvo and Steven P. Reiss. [Automated Analysis of Multithreaded Programs for Performance Modeling](http://dl.acm.org/citation.cfm?id=2642979). Proc. of ASE: 7-18. (2014). **Moderator: Miguel**
