@@ -46,7 +46,7 @@ TBA. **Moderator: Eduardo**
 TBA. **Moderator: Pooyan**
 
 ### August 15 2017
-TBA. **Moderator: Larissa**
+Christoph Luckeneder, Michael Rathmair, and Hermann Kaindl. [Investigating and Coordinating Safety-critical Feature Interactions in Automotive Systems Using Simulation](http://scholarspace.manoa.hawaii.edu/handle/10125/41907). Proc. of HICSS (2017) **Moderator: Larissa**
 
 ### August 8 2017
 Alexander Tarvo and Steven P. Reiss. [Automated Analysis of Multithreaded Programs for Performance Modeling](http://dl.acm.org/citation.cfm?id=2642979). Proc. of ASE: 7-18. (2014). **Moderator: Miguel**
