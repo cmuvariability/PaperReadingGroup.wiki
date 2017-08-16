@@ -37,13 +37,14 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Chu-Pan**
 
 ### September 5 2017
-TBA. **Moderator: Christian**
+TBA. **Moderator: Pooyan**
 
 ### August 29 2017
 TBA. **Moderator: Eduardo**
 
 ### August 22 2017
-TBA. **Moderator: Pooyan**
+Simon Price and Peter A. Flach. [Computational Support for Academic Peer Review: A Perspective from Artificial Intelligence](https://cacm.acm.org/magazines/2017/3/213825-computational-support-for-academic-peer-review/fulltext). 
+Communications of the ACM, Vol. 60 No. 3: 70-79 (2017). **Moderator: Christian**
 
 ### August 15 2017
 Christoph Luckeneder, Michael Rathmair, and Hermann Kaindl. [Investigating and Coordinating Safety-critical Feature Interactions in Automotive Systems Using Simulation](http://scholarspace.manoa.hawaii.edu/handle/10125/41907). Proc. of HICSS (2017) **Moderator: Larissa**
