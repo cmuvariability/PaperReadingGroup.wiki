@@ -40,7 +40,7 @@ TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Eduardo**
 
 ### August 29 2017
-Philip J. Fleming and John J. Wallace. How not to lie with statistics: the correct way to summarize benchmark results. Communications of the ACM, 29(3): 218-221 (1986). **Moderator: Pooyan**
+Philip J. Fleming and John J. Wallace. [How Not to Lie with Statistics: The Correct Way to Summarize Benchmark Results](http://dl.acm.org/citation.cfm?id=5673). Communications of the ACM, 29(3): 218-221 (1986). **Moderator: Pooyan**
 
 ### August 22 2017
 Simon Price and Peter A. Flach. [Computational Support for Academic Peer Review: A Perspective from Artificial Intelligence](https://cacm.acm.org/magazines/2017/3/213825-computational-support-for-academic-peer-review/fulltext). 
