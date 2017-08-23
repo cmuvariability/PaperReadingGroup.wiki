@@ -37,10 +37,10 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Chu-Pan**
 
 ### September 5 2017
-TBA. **Moderator: Pooyan**
+TBA. **Moderator: Eduardo**
 
 ### August 29 2017
-TBA. **Moderator: Eduardo**
+Philip J. Fleming and John J. Wallace. How not to lie with statistics: the correct way to summarize benchmark results. Communications of the ACM, 29(3): 218-221 (1986). **Moderator: Pooyan**
 
 ### August 22 2017
 Simon Price and Peter A. Flach. [Computational Support for Academic Peer Review: A Perspective from Artificial Intelligence](https://cacm.acm.org/magazines/2017/3/213825-computational-support-for-academic-peer-review/fulltext). 
