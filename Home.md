@@ -22,8 +22,6 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-The archive of discussed papers can be found [[here|Archive]].
-
 ### October 3 2017
 **Moderator: Jens**
 
