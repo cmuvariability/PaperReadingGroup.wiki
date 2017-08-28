@@ -78,7 +78,7 @@ Julia Rubin, Martin Rinard. [The Challenges of Staying Together While Moving Fas
 ### May 3 2016
 Jim Hearn. [Does the Common Criteria Paradigm Have a Future?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1264857). IEEE Security and Privacy 2, 1: 64-65 (2004).
 
-Martyn Thomas. [Unsafe Standardization](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4385269). Computer Vol 40(11): 109-111 (2007).  **Moderator: Gabriel**
+Martyn Thomas. [Unsafe Standardization](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4385269). Computer, 40(11): 109-111 (2007).  **Moderator: Gabriel**
 
 ### April 26 2016
 Ahmed Elkhodary, Naeem Esfahani, and Sam Malek. [FUSION: A Framework for Engineering Self-tuning Self-adaptive Software Systems](http://dl.acm.org/citation.cfm?id=1882296). Proc. of FSE: 7-16 (2010). **Moderator: Prasad**
@@ -140,12 +140,12 @@ Kim Miryung, Cai Dongxiang, and Kim Sunghun. [An Empirical Investigation into th
 Hoang Duong Thien Nguyen, Dawei Qi, Abhik Roychoudhury, and Satish Chandra. [SemFix: Program Repair via Semantic Analysis](http://dl.acm.org/citation.cfm?id=2486788.2486890). Proc. of ICSE: 772-781 (2013). **Moderator: Chu-Pan**
 
 ### October 23 2015
-Kalhed El Emam, Saïda Benlarbi, Nishith Goel, and Shesh N. Rai. [The Confounding Effect of Class Size on the Validity of Object-Oriented Metrics](http://ieeexplore.ieee.org/iel5/32/20257/00935855.pdf?arnumber=935855). IEEE TSE, Vol 27(7): 630-650 (2001). **Moderator: Gabriel**
+Kalhed El Emam, Saïda Benlarbi, Nishith Goel, and Shesh N. Rai. [The Confounding Effect of Class Size on the Validity of Object-Oriented Metrics](http://ieeexplore.ieee.org/iel5/32/20257/00935855.pdf?arnumber=935855). IEEE TSE, 27(7): 630-650 (2001). **Moderator: Gabriel**
 
 ### October 16 2015
-Amber E. Buddenemail, Tom Tregenza, Lonnie W. Aarssen, Julia Koricheva, Roosa Leimu, Christopher J. Lortie. [Double-blind Review Favours Increased Representation of Female Authors](http://www.csz-scz.ca/documents/news/scientific_reviews.pdf). Trends in Ecology & Evolution, Vol 23(1): 4-6 (2008).  
+Amber E. Buddenemail, Tom Tregenza, Lonnie W. Aarssen, Julia Koricheva, Roosa Leimu, Christopher J. Lortie. [Double-blind Review Favours Increased Representation of Female Authors](http://www.csz-scz.ca/documents/news/scientific_reviews.pdf). Trends in Ecology & Evolution, 23(1): 4-6 (2008).  
 
-Ann M. Link. [US and non-US Submissions: An Analysis of Reviewer Bias](http://www.sinfronterastucson.org/SCIENCE_files/US%20and%20non%20US%20submissions_1.pdf). JAMA, Vol 280(3): 246-247 (1998).**Moderator: Christian**
+Ann M. Link. [US and non-US Submissions: An Analysis of Reviewer Bias](http://www.sinfronterastucson.org/SCIENCE_files/US%20and%20non%20US%20submissions_1.pdf). JAMA, 280(3): 246-247 (1998).**Moderator: Christian**
 
 ### October 9 2015
 Yuriy Brun, Reid Holmes, Michael D. Ernst, and David Notkin. [Proactive Detection of Collaboration Conflicts](http://dl.acm.org/citation.cfm?id=2025139). Proc. of ESEC/FSE: 168-178 (2011). **Moderator: Ferdian**
