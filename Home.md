@@ -35,7 +35,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Chu-Pan**
 
 ### September 5 2017
-Andreas Zeller, Thomas Zimmermann, and Christian Bird. Failure is a Four-Letter Word: A Parody in Empirical Research. Proc. of PROMISE, Article 5: 1-7 (2011). **Moderator: Eduardo**
+Andreas Zeller, Thomas Zimmermann, and Christian Bird. [Failure is a Four-Letter Word: A Parody in Empirical Research](http://dl.acm.org/citation.cfm?id=2020395). Proc. of PROMISE, Article 5: 1-7 (2011). **Moderator: Eduardo**
 
 ### August 29 2017
 Philip J. Fleming and John J. Wallace. [How Not to Lie with Statistics: The Correct Way to Summarize Benchmark Results](http://dl.acm.org/citation.cfm?id=5673). Communications of the ACM, 29(3): 218-221 (1986). **Moderator: Pooyan**
