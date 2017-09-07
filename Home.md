@@ -47,7 +47,7 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Gabriel**
 
 ### September 13 2017
-Bo Wang, Yingfei Xiong, Yangqingwei Shi, Lu Zhang, and Dan Hao. 2017. [Faster Mutation Analysis via Equivalence Modulo States](http://dl.acm.org/citation.cfm?id=3092714). Proc. of ISSTA: 295-306 (2017). **Moderator: Chu-Pan**
+Bo Wang, Yingfei Xiong, Yangqingwei Shi, Lu Zhang, and Dan Hao. [Faster Mutation Analysis via Equivalence Modulo States](http://dl.acm.org/citation.cfm?id=3092714). Proc. of ISSTA: 295-306 (2017). **Moderator: Chu-Pan**
 
 ### September 5 2017
 Andreas Zeller, Thomas Zimmermann, and Christian Bird. [Failure is a Four-Letter Word: A Parody in Empirical Research](http://dl.acm.org/citation.cfm?id=2020395). Proc. of PROMISE, Article 5: 1-7 (2011). **Moderator: Eduardo**
