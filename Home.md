@@ -23,28 +23,28 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### November 8 2017
-**Moderator: Eduardo**
+TBA. **Moderator: Eduardo**
 
 ### November 1 2017
-**Moderator: Pooyan**
+TBA. **Moderator: Pooyan**
 
 ### October 25 2017
-**Moderator: Christian**
+TBA. **Moderator: Christian**
 
 ### October 18 2017
-**Moderator: Larissa**
+TBA. **Moderator: Larissa**
 
 ### October 11 2017
-**Moderator: Miguel**
+TBA. **Moderator: Miguel**
 
 ### October 4 2017
-**Moderator: Jens**
+TBA. **Moderator: Jens**
 
 ### September 27 2017
-**Moderator: Shurui**
+TBA. **Moderator: Shurui**
 
 ### September 20 2017
-**Moderator: Gabriel**
+TBA. **Moderator: Gabriel**
 
 ### September 13 2017
 Bo Wang, Yingfei Xiong, Yangqingwei Shi, Lu Zhang, and Dan Hao. 2017. [Faster Mutation Analysis via Equivalence Modulo States](http://dl.acm.org/citation.cfm?id=3092714). Proc. of ISSTA: 295-306 (2017). **Moderator: Chu-Pan**
