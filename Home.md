@@ -22,17 +22,32 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### October 3 2017
+### November 8 2017
+**Moderator: Eduardo**
+
+### November 1 2017
+**Moderator: Pooyan**
+
+### October 25 2017
+**Moderator: Christian**
+
+### October 18 2017
+**Moderator: Larissa**
+
+### October 11 2017
+**Moderator: Miguel**
+
+### October 4 2017
 **Moderator: Jens**
 
-### September 26 2017
+### September 27 2017
 **Moderator: Shurui**
 
-### September 19 2017
+### September 20 2017
 **Moderator: Gabriel**
 
-### September 12 2017
-TBA. **Moderator: Chu-Pan**
+### September 13 2017
+Bo Wang, Yingfei Xiong, Yangqingwei Shi, Lu Zhang, and Dan Hao. 2017. [Faster Mutation Analysis via Equivalence Modulo States](http://dl.acm.org/citation.cfm?id=3092714). Proc. of ISSTA: 295-306 (2017). **Moderator: Chu-Pan**
 
 ### September 5 2017
 Andreas Zeller, Thomas Zimmermann, and Christian Bird. [Failure is a Four-Letter Word: A Parody in Empirical Research](http://dl.acm.org/citation.cfm?id=2020395). Proc. of PROMISE, Article 5: 1-7 (2011). **Moderator: Eduardo**
