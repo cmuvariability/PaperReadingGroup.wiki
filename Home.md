@@ -44,7 +44,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Shurui**
 
 ### September 20 2017
-TBA. **Moderator: Gabriel**
+Petar Tsankov, Marco Pistoia, Omer Tripp, Martin Vechev, and Pietro Ferrara. [FASE: Functionality-aware Security Enforcement](http://dl.acm.org/citation.cfm?id=2991116). Proc. of ACSAC: 471-483 (2016). **Moderator: Gabriel**
 
 ### September 13 2017
 Bo Wang, Yingfei Xiong, Yangqingwei Shi, Lu Zhang, and Dan Hao. [Faster Mutation Analysis via Equivalence Modulo States](http://dl.acm.org/citation.cfm?id=3092714). Proc. of ISSTA: 295-306 (2017). **Moderator: Chu-Pan**
