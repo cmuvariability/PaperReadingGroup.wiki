@@ -22,26 +22,32 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### November 22 2017
+TBA. **Moderator: Gabriel**
+
+### November 15 2017
+TBA (NSH 4513). **Moderator: Chu-Pan**
+
 ### November 8 2017
-TBA. **Moderator: Eduardo**
+TBA. **Moderator: Shurui**
 
 ### November 1 2017
-TBA. **Moderator: Pooyan**
+TBA. **Moderator: Eduardo**
 
 ### October 25 2017
-TBA. **Moderator: Christian**
+TBA. **Moderator: Pooyan**
 
 ### October 18 2017
-TBA. **Moderator: Larissa**
+TBA (NSH 4513). **Moderator: Christian**
 
 ### October 11 2017
-TBA. **Moderator: Miguel**
+TBA. **Moderator: Larissa**
 
 ### October 4 2017
-TBA. **Moderator: Jens**
+TBA. **Moderator: Miguel**
 
 ### September 27 2017
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Jens**
 
 ### September 20 2017
 Petar Tsankov, Marco Pistoia, Omer Tripp, Martin Vechev, and Pietro Ferrara. [FASE: Functionality-aware Security Enforcement](http://dl.acm.org/citation.cfm?id=2991116). Proc. of ACSAC: 471-483 (2016). **Moderator: Gabriel**
