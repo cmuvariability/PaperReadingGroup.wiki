@@ -47,7 +47,7 @@ TBA. **Moderator: Larissa**
 TBA. **Moderator: Miguel**
 
 ### September 27 2017
-TBA. **Moderator: Jens**
+William N. Sumner and Xiangyu Zhang. [Comparative Causality: Explaining the Differences between Executions](http://dl.acm.org/citation.cfm?id=2486825). Proc. of ICSE: 272-281 (2013). **Moderator: Jens**
 
 ### September 20 2017
 Petar Tsankov, Marco Pistoia, Omer Tripp, Martin Vechev, and Pietro Ferrara. [FASE: Functionality-aware Security Enforcement](http://dl.acm.org/citation.cfm?id=2991116). Proc. of ACSAC: 471-483 (2016). **Moderator: Gabriel**
