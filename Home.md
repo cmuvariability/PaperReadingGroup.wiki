@@ -44,7 +44,7 @@ TBA (NSH 4513). **Moderator: Christian**
 TBA. **Moderator: Larissa**
 
 ### October 4 2017
-TBA. **Moderator: Miguel**
+Jeho Oh, Don Batory, Margaret Myers, and Norbert Siegmund. [Finding Near-optimal Configurations in Product Lines by Random Sampling](https://dl.acm.org/citation.cfm?id=3106273). Proc. of ESEC/FSE: 61-71 (2017). **Moderator: Miguel**
 
 ### September 27 2017
 William N. Sumner and Xiangyu Zhang. [Comparative Causality: Explaining the Differences between Executions](http://dl.acm.org/citation.cfm?id=2486825). Proc. of ICSE: 272-281 (2013). **Moderator: Jens**
