@@ -22,6 +22,12 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### December 6 2017
+TBA. **Moderator: Miguel**
+
+### November 29 2017
+TBA. **Moderator: Jens**
+
 ### November 22 2017
 TBA. **Moderator: Gabriel**
 
@@ -29,19 +35,19 @@ TBA. **Moderator: Gabriel**
 TBA (NSH 4513). **Moderator: Chu-Pan**
 
 ### November 8 2017
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Larissa**
 
 ### November 1 2017
-TBA. **Moderator: Eduardo**
+TBA. **Moderator: Shurui**
 
 ### October 25 2017
-TBA. **Moderator: Pooyan**
+TBA. **Moderator: Eduardo**
 
 ### October 18 2017
-TBA (NSH 4513). **Moderator: Christian**
+TBA (NSH 4513). **Moderator: Pooyan**
 
 ### October 11 2017
-TBA. **Moderator: Larissa**
+TBA. **Moderator: Christian**
 
 ### October 4 2017
 Jeho Oh, Don Batory, Margaret Myers, and Norbert Siegmund. [Finding Near-optimal Configurations in Product Lines by Random Sampling](https://dl.acm.org/citation.cfm?id=3106273). Proc. of ESEC/FSE: 61-71 (2017). **Moderator: Miguel**
