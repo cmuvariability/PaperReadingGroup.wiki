@@ -44,10 +44,10 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Eduardo**
 
 ### October 18 2017
-TBA (NSH 4513). **Moderator: Pooyan**
+TBA (NSH 4513). **Moderator: Christian**
 
 ### October 11 2017
-TBA. **Moderator: Christian**
+Baishakhi Ray, Vincent Hellendoorn, Saheel Godhane, Zhaopeng Tu, Alberto Bacchelli, and Premkumar Devanbu. [On the "Naturalness" of Buggy Code](https://dl.acm.org/citation.cfm?id=2884848). Proc. of ICSE: 428-439 (2016).  **Moderator: Pooyan**
 
 ### October 4 2017
 Jeho Oh, Don Batory, Margaret Myers, and Norbert Siegmund. [Finding Near-optimal Configurations in Product Lines by Random Sampling](https://dl.acm.org/citation.cfm?id=3106273). Proc. of ESEC/FSE: 61-71 (2017). **Moderator: Miguel**
