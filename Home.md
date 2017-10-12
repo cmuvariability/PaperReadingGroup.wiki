@@ -32,16 +32,16 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Gabriel**
 
 ### November 15 2017
-TBA (NSH 4513). **Moderator: Chu-Pan**
+TBA (NSH 4513). **Moderator: Larissa**
 
 ### November 8 2017
-TBA. **Moderator: Larissa**
+TBA. **Moderator: Chu-Pan**
 
 ### November 1 2017
-TBA. **Moderator: Christian**
+TBA. **Moderator: Eduardo**
 
 ### October 25 2017
-TBA. **Moderator: Eduardo**
+TBA. **Moderator: Christian**
 
 ### October 18 2017
 Jailton Coelho and Marco Tulio Valente. [Why Modern Open Source Projects Fail](https://arxiv.org/pdf/1707.02327.pdf). Proc. of FSE (2017). **Moderator: Shurui** (NSH 4513)
