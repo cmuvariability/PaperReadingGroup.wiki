@@ -38,13 +38,13 @@ TBA (NSH 4513). **Moderator: Chu-Pan**
 TBA. **Moderator: Larissa**
 
 ### November 1 2017
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Christian**
 
 ### October 25 2017
 TBA. **Moderator: Eduardo**
 
 ### October 18 2017
-TBA (NSH 4513). **Moderator: Christian**
+Jailton Coelho and Marco Tulio Valente. [Why Modern Open Source Projects Fail](https://arxiv.org/pdf/1707.02327.pdf). Proc. of FSE (2017). **Moderator: Shurui** (NSH 4513)
 
 ### October 11 2017
 Baishakhi Ray, Vincent Hellendoorn, Saheel Godhane, Zhaopeng Tu, Alberto Bacchelli, and Premkumar Devanbu. [On the "Naturalness" of Buggy Code](https://dl.acm.org/citation.cfm?id=2884848). Proc. of ICSE: 428-439 (2016).  **Moderator: Pooyan**
