@@ -41,7 +41,7 @@ TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Eduardo**
 
 ### October 25 2017
-Arvind Narayanan and Shannon Vallor. [Why Software Engineering Courses Should Include Ethics Coverage](https://dl.acm.org/citation.cfm?doid=2566590.2566966). Communications of the ACM 57, 3: 23-25 (2014). **Moderator: Christian**
+Arvind Narayanan and Shannon Vallor. [Why Software Engineering Courses Should Include Ethics Coverage](https://dl.acm.org/citation.cfm?doid=2566590.2566966). Communications of the ACM 57(3): 23-25 (2014). **Moderator: Christian**
 
 ### October 18 2017
 Jailton Coelho and Marco Tulio Valente. [Why Modern Open Source Projects Fail](https://arxiv.org/pdf/1707.02327.pdf). Proc. of FSE (2017). **Moderator: Shurui** (NSH 4513)
