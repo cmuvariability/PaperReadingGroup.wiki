@@ -22,22 +22,22 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### December 6 2017
+### December 13 2017
 TBA. **Moderator: Miguel**
 
-### November 29 2017
+### December 6 2017
 TBA. **Moderator: Jens**
 
-### November 22 2017
+### November 29 2017
 TBA. **Moderator: Gabriel**
 
+### November 22 2017
+TBA **Moderator: Larissa**
+
 ### November 15 2017
-TBA (NSH 4513). **Moderator: Larissa**
+TBA  (NSH 4513). **Moderator: Chu-Pan**
 
 ### November 8 2017
-TBA. **Moderator: Chu-Pan**
-
-### November 1 2017
 TBA. **Moderator: Eduardo**
 
 ### October 25 2017
