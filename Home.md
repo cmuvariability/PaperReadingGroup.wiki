@@ -38,7 +38,7 @@ TBA **Moderator: Larissa**
 TBA  (NSH 4513). **Moderator: Chu-Pan**
 
 ### November 8 2017
-TBA. **Moderator: Eduardo**
+Brittany Johnson, Yoonki Song, Emerson Murphy-Hill, and Robert Bowdidge. [Why Don't Software Developers Use Static Analysis Tools to Find Bugs?](https://dl.acm.org/citation.cfm?id=2486877). Proc. of ICSE: 672-681 (2013). **Moderator: Eduardo**
 
 ### October 25 2017
 Arvind Narayanan and Shannon Vallor. [Why Software Engineering Courses Should Include Ethics Coverage](https://dl.acm.org/citation.cfm?doid=2566590.2566966). Communications of the ACM 57(3): 23-25 (2014). **Moderator: Christian**
