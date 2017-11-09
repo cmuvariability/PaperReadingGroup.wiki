@@ -22,20 +22,23 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### December 20 2017
+TBA. **Moderator: Pooyan**
+
 ### December 13 2017
 TBA. **Moderator: Miguel**
 
 ### December 6 2017
-TBA. **Moderator: Jens**
-
-### November 29 2017
 TBA. **Moderator: Gabriel**
 
+### November 29 2017
+TBA. **Moderator: Jens**
+
 ### November 22 2017
-TBA **Moderator: Larissa**
+TBA. **Moderator: Chu-Pan**
 
 ### November 15 2017
-TBA  (NSH 4513). **Moderator: Chu-Pan**
+TBA (NSH 4513). **Moderator: Larissa**
 
 ### November 8 2017
 Brittany Johnson, Yoonki Song, Emerson Murphy-Hill, and Robert Bowdidge. [Why Don't Software Developers Use Static Analysis Tools to Find Bugs?](https://dl.acm.org/citation.cfm?id=2486877). Proc. of ICSE: 672-681 (2013). **Moderator: Eduardo**
