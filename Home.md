@@ -38,7 +38,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Chu-Pan**
 
 ### November 15 2017
-TBA (NSH 4513). **Moderator: Larissa**
+Simone Scalabrino, Gabriele Bavota, Christopher Vendome, Mario Linares-Vásquez, Denys Poshyvanyk, and Rocco Oliveto. [Automatically Assessing Code Understandability: How Far Are We?](https://dibt.unimol.it/staff/sscalabrino/home/files/2017/aseUnderstandabilityPaper.pdf). Proc. of ASE (2017). **Moderator: Larissa**
 
 ### November 8 2017
 Brittany Johnson, Yoonki Song, Emerson Murphy-Hill, and Robert Bowdidge. [Why Don't Software Developers Use Static Analysis Tools to Find Bugs?](https://dl.acm.org/citation.cfm?id=2486877). Proc. of ICSE: 672-681 (2013). **Moderator: Eduardo**
