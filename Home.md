@@ -35,7 +35,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Jens**
 
 ### November 22 2017
-Prem Devanbu, Thomas Zimmermann, and Christian Bird. [Belief & Evidence in Empirical Software Engineering](). Proc. of ICSE: 108-119 (2016). **Moderator: Chu-Pan**
+Prem Devanbu, Thomas Zimmermann, and Christian Bird. [Belief & Evidence in Empirical Software Engineering](https://dl.acm.org/citation.cfm?id=2884812). Proc. of ICSE: 108-119 (2016). **Moderator: Chu-Pan**
 
 ### November 15 2017
 Simone Scalabrino, Gabriele Bavota, Christopher Vendome, Mario Linares-Vásquez, Denys Poshyvanyk, and Rocco Oliveto. [Automatically Assessing Code Understandability: How Far Are We?](https://dibt.unimol.it/staff/sscalabrino/home/files/2017/aseUnderstandabilityPaper.pdf). Proc. of ASE (2017). **Moderator: Larissa**
