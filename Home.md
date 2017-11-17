@@ -35,7 +35,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Jens**
 
 ### November 22 2017
-TBA. **Moderator: Chu-Pan**
+Prem Devanbu, Thomas Zimmermann, and Christian Bird. [Belief & Evidence in Empirical Software Engineering](). Proc. of ICSE: 108-119 (2016). **Moderator: Chu-Pan**
 
 ### November 15 2017
 Simone Scalabrino, Gabriele Bavota, Christopher Vendome, Mario Linares-Vásquez, Denys Poshyvanyk, and Rocco Oliveto. [Automatically Assessing Code Understandability: How Far Are We?](https://dibt.unimol.it/staff/sscalabrino/home/files/2017/aseUnderstandabilityPaper.pdf). Proc. of ASE (2017). **Moderator: Larissa**
@@ -168,7 +168,6 @@ Methods and about research
  * Grounded Theory in Software Engineering Research: A Critical Review and Guidelines (Stol, Ralph, Fitzgerald)
  * False-positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant. (Simmons, Nelson, Simonsohn)
  * Single versus Double Blind Reviewing at WSDM 2017 (Tomkins, Zhang, Heavlin)
- * Belief & Evidence in Empirical Software Engineering at ICSE 2016 (Devanbu, Zimmermann, Bird)
 
 Product lines (in the broadest sense)
  * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
