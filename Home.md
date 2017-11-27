@@ -32,7 +32,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Gabriel**
 
 ### November 29 2017
-TBA. **Moderator: Jens**
+Martin Hentschel, Reiner Hähnle and Richard Bubel. [An Empirical Evaluation of Two User Interfaces of an Interactive Program Verifier](http://ieeexplore.ieee.org/abstract/document/7582776/). Proc. of ASE: 403-413 (2016). **Moderator: Jens**
 
 ### November 22 2017
 Prem Devanbu, Thomas Zimmermann, and Christian Bird. [Belief & Evidence in Empirical Software Engineering](https://dl.acm.org/citation.cfm?id=2884812). Proc. of ICSE: 108-119 (2016). **Moderator: Chu-Pan**
