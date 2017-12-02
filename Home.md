@@ -29,7 +29,7 @@ TBA. **Moderator: Pooyan**
 TBA. **Moderator: Miguel**
 
 ### December 6 2017
-TBA. **Moderator: Gabriel**
+Fabio Mancinelli, Jaap Boender, Roberto di Cosmo, Jerome Vouillon, Berke Durak, Xavier Leroy, and Ralf Treinen. [Managing the Complexity of Large Free and Open Source Package-Based Software Distributions](http://ieeexplore.ieee.org/document/4019575/). Proc. of ASE: 199-208 (2006). **Moderator: Gabriel**
 
 ### November 29 2017
 Martin Hentschel, Reiner Hähnle and Richard Bubel. [An Empirical Evaluation of Two User Interfaces of an Interactive Program Verifier](http://ieeexplore.ieee.org/abstract/document/7582776/). Proc. of ASE: 403-413 (2016). **Moderator: Jens**
