@@ -22,11 +22,11 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### December 20 2017
-TBA. **Moderator: Pooyan**
+### Jan 10 2018
+TBA. **Moderator: Miguel**
 
 ### December 13 2017
-TBA. **Moderator: Miguel**
+TBA. **Moderator: Pooyan**
 
 ### December 6 2017
 Fabio Mancinelli, Jaap Boender, Roberto di Cosmo, Jerome Vouillon, Berke Durak, Xavier Leroy, and Ralf Treinen. [Managing the Complexity of Large Free and Open Source Package-Based Software Distributions](http://ieeexplore.ieee.org/document/4019575/). Proc. of ASE: 199-208 (2006). **Moderator: Gabriel**
