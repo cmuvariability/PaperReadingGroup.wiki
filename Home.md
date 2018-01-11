@@ -23,7 +23,7 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Mar 06 2018
-TBA.  **Moderator: Eduardo**
+TBA.  **Moderator: Eduardo** (NSH 3001)
 
 ### Feb 27 2018
 TBA.  **Moderator: Pooyan**
@@ -44,7 +44,7 @@ TBA.  **Moderator: Larissa**
 TBA.  **Moderator: Chu-Pan**
 
 ### Jan 16 2018
-Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. [Grounded Theory in Software Engineering Research: A Critical Review and Guidelines](http://ieeexplore.ieee.org/document/7886897/). Proc. of ICSE: 120-131 (2016) **Moderator: Christian**
+Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. [Grounded Theory in Software Engineering Research: A Critical Review and Guidelines](http://ieeexplore.ieee.org/document/7886897/). Proc. of ICSE: 120-131 (2016). **Moderator: Christian**
 
 ## Suggestions for future readings
 
