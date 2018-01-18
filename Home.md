@@ -35,7 +35,7 @@ TBA.  **Moderator: Pooyan**
 TBA.  **Moderator: Gabriel**
 
 ### Feb 06 2018
-TBA.  **Moderator: Shurui **
+TBA.  **Moderator: Shurui**
 
 ### Jan 30 2018
 TBA.  **Moderator: Larissa**
