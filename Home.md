@@ -26,22 +26,22 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA.  **Moderator: Eduardo** (NSH 3001)
 
 ### Feb 27 2018
-TBA.  **Moderator: Pooyan**
+TBA.  **Moderator: Chu-Pan**
 
 ### Feb 20 2018
-TBA.  **Moderator: Gabriel**
+TBA.  **Moderator: Pooyan**
 
 ### Feb 13 2018
-TBA.  **Moderator: Shurui**
+TBA.  **Moderator: Gabriel**
 
 ### Feb 06 2018
-TBA.  **Moderator: Jens**
+TBA.  **Moderator: Shurui **
 
 ### Jan 30 2018
 TBA.  **Moderator: Larissa**
 
 ### Jan 23 2018
-TBA.  **Moderator: Chu-Pan**
+Yonghwi Kwon, Dohyeong Kim, William Nick Sumner, Kyungtae Kim, Brendan Saltaformaggio, Xiangyu Zhang, and Dongyan Xu. 2016. [LDX: Causality Inference by Lightweight Dual Execution](https://dl.acm.org/citation.cfm?id=2872395). Proc. of ASPLOS: 503-515 (2016).  **Moderator: Jens**
 
 ### Jan 16 2018
 Klaas-Jan Stol, Paul Ralph and Brian Fitzgerald. [Grounded Theory in Software Engineering Research: A Critical Review and Guidelines](http://ieeexplore.ieee.org/document/7886897/). Proc. of ICSE: 120-131 (2016). **Moderator: Christian**
