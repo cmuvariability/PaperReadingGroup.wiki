@@ -38,7 +38,7 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Shurui**
 
 ### Jan 30 2018
-Leonardo Da Silva Sousa, Anderson Oliveira, Willian Oizumi, Simone Diniz Junqueira Barbosa, Alessandro Garcia, Jaejoon Lee, Marcos Kalinowski, Rafael de Mello, Baldoino Neto, Roberto Oliveira, Carlos Lucena, Rodrigo Paes. [Identifying Design Problems in the Source Code: A Grounded Theory](). Proc. of ICSE (2018)  **Moderator: Eduardo**
+Leonardo Da Silva Sousa, Anderson Oliveira, Willian Oizumi, Simone Diniz Junqueira Barbosa, Alessandro Garcia, Jaejoon Lee, Marcos Kalinowski, Rafael de Mello, Baldoino Neto, Roberto Oliveira, Carlos Lucena, Rodrigo Paes. [Identifying Design Problems in the Source Code: A Grounded Theory](). Proc. of ICSE (2018).  **Moderator: Eduardo**
 
 ### Jan 23 2018
 Yonghwi Kwon, Dohyeong Kim, William Nick Sumner, Kyungtae Kim, Brendan Saltaformaggio, Xiangyu Zhang, and Dongyan Xu. 2016. [LDX: Causality Inference by Lightweight Dual Execution](https://dl.acm.org/citation.cfm?id=2872395). Proc. of ASPLOS: 503-515 (2016).  **Moderator: Jens**
