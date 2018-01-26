@@ -23,7 +23,7 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Mar 06 2018
-TBA.  **Moderator: Eduardo** (NSH 3001)
+TBA.  **Moderator: Larissa** (NSH 3001)
 
 ### Feb 27 2018
 TBA.  **Moderator: Chu-Pan**
@@ -38,7 +38,7 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Shurui**
 
 ### Jan 30 2018
-TBA.  **Moderator: Larissa**
+TBA.  **Moderator: Eduardo**
 
 ### Jan 23 2018
 Yonghwi Kwon, Dohyeong Kim, William Nick Sumner, Kyungtae Kim, Brendan Saltaformaggio, Xiangyu Zhang, and Dongyan Xu. 2016. [LDX: Causality Inference by Lightweight Dual Execution](https://dl.acm.org/citation.cfm?id=2872395). Proc. of ASPLOS: 503-515 (2016).  **Moderator: Jens**
