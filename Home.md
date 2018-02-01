@@ -35,7 +35,7 @@ TBA.  **Moderator: Pooyan**
 TBA.  **Moderator: Gabriel**
 
 ### Feb 06 2018
-TBA.  **Moderator: Shurui**
+Igor Steinmacher, Gustavo Pinto, Igor Wiese, Marco Gerosa. [Almost There: A Study on Quasi-Contributors in Open-Source Software Projects](http://www.igor.pro.br/publica/papers/ICSE_2018b.pdf). Proc. of ICSE (2018).  **Moderator: Shurui**
 
 ### Jan 30 2018
 Leonardo Da Silva Sousa, Anderson Oliveira, Willian Oizumi, Simone Diniz Junqueira Barbosa, Alessandro Garcia, Jaejoon Lee, Marcos Kalinowski, Rafael de Mello, Baldoino Neto, Roberto Oliveira, Carlos Lucena, Rodrigo Paes. [Identifying Design Problems in the Source Code: A Grounded Theory](). Proc. of ICSE (2018).  **Moderator: Eduardo**
