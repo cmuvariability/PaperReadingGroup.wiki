@@ -22,6 +22,18 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Apr 3 2018
+TBA.  **Moderator: Shurui**
+
+### Mar 27 2018
+TBA.  **Moderator: Jens**
+
+### Mar 20 2018
+TBA.  **Moderator: Eduardo**
+
+### Mar 13 2018
+TBA.  **Moderator: Christian**
+
 ### Mar 06 2018
 TBA.  **Moderator: Larissa** (NSH 3001)
 
