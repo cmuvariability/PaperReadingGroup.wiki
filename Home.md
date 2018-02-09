@@ -44,7 +44,7 @@ TBA.  **Moderator: Chu-Pan**
 TBA.  **Moderator: Pooyan**
 
 ### Feb 13 2018
-TBA.  **Moderator: Gabriel**
+Erik Derr, Sven Bugiel, Sascha Fahl, Yasemin Acar, and Michael Backes. [Keep me Updated: An Empirical Study of Third-Party Library Updatability on Android](https://dl.acm.org/citation.cfm?id=3134059). Proc. of CCS: 2187-2200 (2017).  **Moderator: Gabriel**
 
 ### Feb 06 2018
 Igor Steinmacher, Gustavo Pinto, Igor Wiese, Marco Gerosa. [Almost There: A Study on Quasi-Contributors in Open-Source Software Projects](http://www.igor.pro.br/publica/papers/ICSE_2018b.pdf). Proc. of ICSE (2018).  **Moderator: Shurui**
