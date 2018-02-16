@@ -41,7 +41,7 @@ TBA.  **Moderator: Larissa** (NSH 3001)
 TBA.  **Moderator: Chu-Pan**
 
 ### Feb 20 2018
-TBA.  **Moderator: Pooyan**
+Mukund Raghothaman, Sulekha Kulkarni, Kihong Heo, and Mayur Naik. [Interactive Program Reasoning using Bayesian Inference](#). Unpublished draft.  **Moderator: Pooyan**
 
 ### Feb 13 2018
 Erik Derr, Sven Bugiel, Sascha Fahl, Yasemin Acar, and Michael Backes. [Keep me Updated: An Empirical Study of Third-Party Library Updatability on Android](https://dl.acm.org/citation.cfm?id=3134059). Proc. of CCS: 2187-2200 (2017).  **Moderator: Gabriel**
