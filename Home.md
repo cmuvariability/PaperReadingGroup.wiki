@@ -23,22 +23,22 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Apr 3 2018
-TBA.  **Moderator: Shurui**
+TBA.  **Moderator: Chu-Pan**
 
 ### Mar 27 2018
-TBA.  **Moderator: Jens**
+TBA.  **Moderator: Shurui**
 
 ### Mar 20 2018
-TBA.  **Moderator: Eduardo**
+TBA.  **Moderator: Jens**
 
 ### Mar 13 2018
-TBA.  **Moderator: Christian**
+TBA.  **Moderator: Eduardo**
 
 ### Mar 06 2018
-TBA.  **Moderator: Larissa** (NSH 3001)
+TBA.  **Moderator: Christian**(NSH 3001)
 
 ### Feb 27 2018
-TBA.  **Moderator: Chu-Pan**
+TBA.  **Moderator: Larissa** 
 
 ### Feb 20 2018
 Mukund Raghothaman, Sulekha Kulkarni, Kihong Heo, and Mayur Naik. [Interactive Program Reasoning using Bayesian Inference](#). Unpublished draft.  **Moderator: Pooyan**
