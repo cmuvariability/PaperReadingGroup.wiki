@@ -38,7 +38,7 @@ TBA.  **Moderator: Eduardo**
 TBA.  **Moderator: Christian**(NSH 3001)
 
 ### Feb 27 2018
-TBA.  **Moderator: Larissa** 
+Elena L. Glassman, Tianyi Zhangk, Björn Hartmann, and Miryung Kim. [Visualizing API Usage Examples at Scale](http://web.cs.ucla.edu/~tianyi.zhang/examplore.pdf). Proc. of CHI (2018). **Moderator: Larissa** 
 
 ### Feb 20 2018
 Mukund Raghothaman, Sulekha Kulkarni, Kihong Heo, and Mayur Naik. [Interactive Program Reasoning using Bayesian Inference](#). Unpublished draft.  **Moderator: Pooyan**
