@@ -48,7 +48,7 @@ TBA.  **Moderator: Jens**
 TBA.  **Moderator: Miguel**
 
 ### Mar 06 2018
-Heather Miller, Philipp Haller, Eugene Burmako, and Martin Odersky. [Instant Pickles: Generating Object-Oriented Pickler Combinators for Fast and Extensible Serialization](https://dl.acm.org/citation.cfm?id=2509547). Proc. of OOPSLA: 183-202 (2013) '13). **Moderator: Christian** 
+Heather Miller, Philipp Haller, Eugene Burmako, and Martin Odersky. [Instant Pickles: Generating Object-Oriented Pickler Combinators for Fast and Extensible Serialization](https://dl.acm.org/citation.cfm?id=2509547). Proc. of OOPSLA: 183-202 (2013). **Moderator: Christian** 
 
 ### Feb 27 2018
 Elena L. Glassman, Tianyi Zhangk, Björn Hartmann, and Miryung Kim. [Visualizing API Usage Examples at Scale](http://web.cs.ucla.edu/~tianyi.zhang/examplore.pdf). Proc. of CHI (2018). **Moderator: Larissa** 
