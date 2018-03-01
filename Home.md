@@ -45,10 +45,10 @@ TBA.  **Moderator: Eduardo**
 TBA.  **Moderator: Jens**
 
 ### Mar 13 2018
-TBA.  **Moderator: Miguel**
+TBA.  **Moderator: Christian**
 
 ### Mar 06 2018
-TBA.  **Moderator: Christian**(NSH 3001)
+TBA.  **Moderator: Miguel**(NSH 3001)
 
 ### Feb 27 2018
 Elena L. Glassman, Tianyi Zhangk, Björn Hartmann, and Miryung Kim. [Visualizing API Usage Examples at Scale](http://web.cs.ucla.edu/~tianyi.zhang/examplore.pdf). Proc. of CHI (2018). **Moderator: Larissa** 
