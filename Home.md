@@ -42,10 +42,10 @@ TBA.  **Moderator: Larissa**
 TBA.  **Moderator: Eduardo**
 
 ### Mar 20 2018
-TBA.  **Moderator: Jens**
+TBA.  **Moderator: Miguel**
 
 ### Mar 13 2018
-TBA.  **Moderator: Miguel**
+TBA.  **Moderator: Jens**
 
 ### Mar 06 2018
 Heather Miller, Philipp Haller, Eugene Burmako, and Martin Odersky. [Instant Pickles: Generating Object-Oriented Pickler Combinators for Fast and Extensible Serialization](https://dl.acm.org/citation.cfm?id=2509547). Proc. of OOPSLA: 183-202 (2013). **Moderator: Christian** 
