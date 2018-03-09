@@ -45,7 +45,7 @@ TBA.  **Moderator: Eduardo**
 TBA.  **Moderator: Miguel**
 
 ### Mar 13 2018
-TBA.  **Moderator: Jens**
+Peter Ohmann and Ben Liblit. [Lightweight Control-flow Instrumentation and Postmortem Analysis in Support of Debugging](http://ieeexplore.ieee.org/document/6693096/). Proc. of ASE: 378-388 (2013).  **Moderator: Jens**
 
 ### Mar 06 2018
 Heather Miller, Philipp Haller, Eugene Burmako, and Martin Odersky. [Instant Pickles: Generating Object-Oriented Pickler Combinators for Fast and Extensible Serialization](https://dl.acm.org/citation.cfm?id=2509547). Proc. of OOPSLA: 183-202 (2013). **Moderator: Christian** 
