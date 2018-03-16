@@ -42,7 +42,7 @@ TBA.  **Moderator: Larissa**
 TBA.  **Moderator: Eduardo**
 
 ### Mar 20 2018
-TBA.  **Moderator: Miguel**
+Xue Han and Tingting Yu. [An Empirical Study on Performance Bugs for Highly Configurable Software Systems](https://dl.acm.org/citation.cfm?id=2962602). Proc. of ESEM:23 (2016).  **Moderator: Miguel**
 
 ### Mar 13 2018
 Peter Ohmann and Ben Liblit. [Lightweight Control-flow Instrumentation and Postmortem Analysis in Support of Debugging](http://ieeexplore.ieee.org/document/6693096/). Proc. of ASE: 378-388 (2013).  **Moderator: Jens**
