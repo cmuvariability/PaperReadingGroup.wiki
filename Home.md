@@ -39,7 +39,7 @@ TBA.  **Moderator: Chu-Pan**
 TBA.  **Moderator: Larissa**
 
 ### Mar 27 2018
-TBA.  **Moderator: Eduardo**
+René Just, Darioush Jalali, Laura Inozemtseva, Michael D. Ernst, Reid Holmes, and Gordon Fraser. [Are Mutants a Valid Substitute for Real Faults in Software Testing?](https://dl.acm.org/citation.cfm?id=2635929). Proc. of FSE: 654-665 (2014).  **Moderator: Eduardo**
 
 ### Mar 20 2018
 Xue Han and Tingting Yu. [An Empirical Study on Performance Bugs for Highly Configurable Software Systems](https://dl.acm.org/citation.cfm?id=2962602). Proc. of ESEM: Article 23 (2016).  **Moderator: Miguel**
