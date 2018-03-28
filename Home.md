@@ -23,20 +23,26 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### May 15 2018
+TBA.  **Moderator: Jens**
+
+### May 8 2018
+TBA.  **Moderator: Miguel**
+
 ### May 1 2018
-TBA.  **Moderator: Pooyan**
+TBA.  **Moderator: Christian**
 
 ### Apr 24 2018
 TBA.  **Moderator: Gabriel**
 
 ### Apr 17 2018
-TBA.  **Moderator: Shurui**
+TBA.  **Moderator: Pooyan**
 
 ### Apr 10 2018
-TBA.  **Moderator: Chu-Pan**
+TBA.  **Moderator: Shurui**
 
 ### Apr 3 2018
-TBA.  **Moderator: Larissa**
+TBA.  **Moderator: Chu-Pan**
 
 ### Mar 27 2018
 René Just, Darioush Jalali, Laura Inozemtseva, Michael D. Ernst, Reid Holmes, and Gordon Fraser. [Are Mutants a Valid Substitute for Real Faults in Software Testing?](https://dl.acm.org/citation.cfm?id=2635929). Proc. of FSE: 654-665 (2014).  **Moderator: Eduardo**
