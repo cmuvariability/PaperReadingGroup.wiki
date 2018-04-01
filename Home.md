@@ -42,7 +42,7 @@ TBA.  **Moderator: Pooyan**
 TBA.  **Moderator: Shurui**
 
 ### Apr 3 2018
-TBA.  **Moderator: Chu-Pan**
+Iago Abal, Jean Melo, Ştefan Stănciulescu, Claus Brabrand, Márcio Ribeiro, and Andrzej Wąsowski. [Variability Bugs in Highly Configurable Systems: A Qualitative Analysis](https://dl.acm.org/citation.cfm?id=3149119). TOSEM, 26(3): Article 10 (2018).  **Moderator: Chu-Pan**
 
 ### Mar 27 2018
 René Just, Darioush Jalali, Laura Inozemtseva, Michael D. Ernst, Reid Holmes, and Gordon Fraser. [Are Mutants a Valid Substitute for Real Faults in Software Testing?](https://dl.acm.org/citation.cfm?id=2635929). Proc. of FSE: 654-665 (2014).  **Moderator: Eduardo**
