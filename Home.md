@@ -39,7 +39,7 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Pooyan**
 
 ### Apr 10 2018
-TBA.  **Moderator: Shurui**
+John Downs, Beryl Plimmer, and John G. Hosking. [Ambient Awareness of Build Status in Collocated Software Teams](https://dl.acm.org/citation.cfm?id=2337283). Proc. of ICSE: 507-517 (2012).  **Moderator: Shurui**
 
 ### Apr 3 2018
 Iago Abal, Jean Melo, Ştefan Stănciulescu, Claus Brabrand, Márcio Ribeiro, and Andrzej Wąsowski. [Variability Bugs in Highly Configurable Systems: A Qualitative Analysis](https://dl.acm.org/citation.cfm?id=3149119). TOSEM, 26(3): Article 10 (2018).  **Moderator: Chu-Pan**
