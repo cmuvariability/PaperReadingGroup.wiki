@@ -33,10 +33,11 @@ TBA.  **Moderator: Miguel**
 TBA.  **Moderator: Christian**
 
 ### Apr 24 2018
-TBA.  **Moderator: Gabriel**
+TBA.  **Moderator: Pooyan**
 
 ### Apr 17 2018
-TBA.  **Moderator: Pooyan**
+Adam Alami, Yvonne Ditrich, and Andrzej Wąsowski. [Influencers of Quality Assurance Practices in an
+Open Source Community](https://www.researchgate.net/profile/Yvonne_Dittrich/publication/324107209_Influencers_of_Quality_Assurance_Practices_in_an_Open_Source_Community/links/5abe0edd45851584fa7042f6/Influencers-of-Quality-Assurance-Practices-in-an-Open-Source-Community.pdf?origin=publication_list). Proc. of CHASE (2018).  **Moderator: Gabriel**
 
 ### Apr 10 2018
 John Downs, Beryl Plimmer, and John G. Hosking. [Ambient Awareness of Build Status in Collocated Software Teams](https://dl.acm.org/citation.cfm?id=2337283). Proc. of ICSE: 507-517 (2012).  **Moderator: Shurui**
