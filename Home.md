@@ -24,13 +24,13 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### May 29 2018
-TBA.  **Moderator: Chu-Pan**
+TBA.  **Moderator: Shurui**
 
 ### May 22 2018
 TBA.  **Moderator: Chu-Pan**
 
 ### May 15 2018
-TBA.  **Moderator: Jens**
+TBA.  **Moderator: Miguel**
 
 ### May 8 2018
 TBA.  **Moderator: Pooyan**
@@ -39,7 +39,7 @@ TBA.  **Moderator: Pooyan**
 TBA.  **Moderator: Christian**
 
 ### Apr 24 2018
-TBA.  **Moderator: Miguel**
+TBA.  **Moderator: Jens**
 
 ### Apr 17 2018
 Adam Alami, Yvonne Ditrich, and Andrzej Wąsowski. [Influencers of Quality Assurance Practices in an
