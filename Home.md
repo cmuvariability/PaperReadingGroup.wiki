@@ -30,7 +30,7 @@ TBA.  **Moderator: Shurui**
 TBA.  **Moderator: Chu-Pan**
 
 ### May 15 2018
-TBA.  **Moderator: Miguel**
+Andrew J. Ko and Brad A. Myers. [Debugging Reinvented: Asking and Answering Why and Why Not Questions About Program Behavior](https://dl.acm.org/citation.cfm?id=1368130). Proc. of ICSE: 301-310 (2008). **Moderator: Jens**
 
 ### May 8 2018
 TBA.  **Moderator: Pooyan**
@@ -39,7 +39,7 @@ TBA.  **Moderator: Pooyan**
 TBA.  **Moderator: Christian**
 
 ### Apr 24 2018
-Andrew J. Ko and Brad A. Myers. [Debugging Reinvented: Asking and Answering Why and Why Not Questions About Program Behavior](https://dl.acm.org/citation.cfm?id=1368130). Proc. of ICSE: 301-310 (2008). **Moderator: Jens**
+Shu Wang, Chi Li, Henry Hoffmann, Shan Lu, William Sentosa, and Achmad Imam Kistijantoro. [Understanding and Auto-Adjusting Performance-Sensitive Configurations](https://dl.acm.org/citation.cfm?id=3173206). Proc. of ASPLOS: 154-168 (2018). **Moderator: Miguel**
 
 ### Apr 17 2018
 Adam Alami, Yvonne Ditrich, and Andrzej Wąsowski. [Influencers of Quality Assurance Practices in an
