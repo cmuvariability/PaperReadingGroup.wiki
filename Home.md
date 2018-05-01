@@ -23,14 +23,20 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### June 12 2018
+TBA.  **Moderator: Shurui**
+
+### June 5 2018
+TBA.  **Moderator: Gabriel**
+
 ### May 29 2018
-TBA.  **Moderator: Pooyan**
+TBA.  **Moderator: Christian**
 
 ### May 22 2018
 TBA.  **Moderator: Chu-Pan**
 
 ### May 15 2018
-TBA.  **Moderator: Christian**
+Jonathan Kaldor, Jonathan Mace, Michał Bejda, Edison Gao, Wiktor Kuropatwa, Joe O'Neill, Kian Win Ong, Bill Schaller, Pingjia Shan, Brendan Viscomi, Vinod Venkataraman, Kaushik Veeraraghavan, and Yee Jiun Song. [Canopy: An End-to-End Performance Tracing And Analysis System](https://dl.acm.org/citation.cfm?id=3132749). Proc. of SOSP: 34-50 (2017).  **Moderator: Pooyan**
 
 ### May 8 2018
 Andrew J. Ko and Brad A. Myers. [Debugging Reinvented: Asking and Answering Why and Why Not Questions About Program Behavior](https://dl.acm.org/citation.cfm?id=1368130). Proc. of ICSE: 301-310 (2008). **Moderator: Jens**
