@@ -33,7 +33,7 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Christian**
 
 ### May 22 2018
-TBA.  **Moderator: Chu-Pan**
+Yue Jia and Mark Harman. [Higher Order Mutation Testing](https://www.sciencedirect.com/science/article/abs/pii/S0950584909000688). Information and Software Technology, 51(10): 1379-1393 (2009). **Moderator: Chu-Pan**
 
 ### May 15 2018
 Jonathan Kaldor, Jonathan Mace, Michał Bejda, Edison Gao, Wiktor Kuropatwa, Joe O'Neill, Kian Win Ong, Bill Schaller, Pingjia Shan, Brendan Viscomi, Vinod Venkataraman, Kaushik Veeraraghavan, and Yee Jiun Song. [Canopy: An End-to-End Performance Tracing And Analysis System](https://dl.acm.org/citation.cfm?id=3132749). Proc. of SOSP: 34-50 (2017).  **Moderator: Pooyan**
