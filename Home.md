@@ -15,7 +15,7 @@ The discussion is limited to one hour. The discussion is lead by a moderator, wh
 
 **Time and location: Tuesdays 11:00am in Wean 4220.**
 
-Organizer: Gabriel Ferreira.
+Organizer: Gabriel Ferreira (gferreir at cs dot cmu dot edu)
 
 Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list here: https://lists.andrew.cmu.edu/mailman/listinfo/feature-prg
 
