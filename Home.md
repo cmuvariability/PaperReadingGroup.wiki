@@ -23,14 +23,14 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### June 12 2018
+### June 17 2018
 TBA.  **Moderator: Shurui**
 
-### June 5 2018
-TBA.  **Moderator: Gabriel**
-
-### May 29 2018
+### June 12 2018
 TBA.  **Moderator: Christian**
+
+### June 5 2018
+Caitlin Sadowski, Edward Aftandilian, Alex Eagle, Liam Miller-Cushon, and Ciera Jaspan. [Lessons from Building Static Analysis Tools at Google](https://dl.acm.org/citation.cfm?id=3200906.3188720). Communications of the ACM, 61(4): 58-66 (2018).  **Moderator: Gabriel**
 
 ### May 22 2018
 Yue Jia and Mark Harman. [Higher Order Mutation Testing](https://www.sciencedirect.com/science/article/abs/pii/S0950584909000688). Information and Software Technology, 51(10): 1379-1393 (2009). **Moderator: Chu-Pan**
