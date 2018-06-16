@@ -24,10 +24,10 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### July 31 2018
-TBA.  **Moderator: Pooyan**
+TBA.  **Moderator: Luyao**
 
 ### July 24 2018
-TBA.  **Moderator: Luyao**
+TBA.  **Moderator: Shurui**
 
 ### July 17 2018
 TBA.  **Moderator: Gabriel**
@@ -36,13 +36,13 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Kallil**
 
 ### July 3 2018
-TBA.  **Moderator: Chu-Pan**
-
-### June 26 2018
 TBA.  **Moderator: Serena**
 
+### June 26 2018
+Guoliang Jin, Linhai Song, Xiaoming Shi, Joel Scherpelz, and Shan Lu. [Understanding and Detecting Real-world Performance Bugs](https://dl.acm.org/citation.cfm?id=2254075). Proc. of PLDI: 77-88 (2012).  **Moderator: Pooyan**
+
 ### June 19 2018
-TBA.  **Moderator: Shurui**
+Xavier Devroey, Gilles Perrouin, Mike Papadakis, Axel Legay, Pierre-Yves Schobbens, and Patrick Heymans. [Featured model-based Mutation Analysis](https://dl.acm.org/citation.cfm?doid=2884781.2884821). Proc. of ICSE: 655-6662 (2016).  **Moderator: Chu-Pan**
 
 ### June 12 2018
 Caitlin Sadowski, Edward Aftandilian, Alex Eagle, Liam Miller-Cushon, and Ciera Jaspan. [Lessons from Building Static Analysis Tools at Google](https://dl.acm.org/citation.cfm?id=3200906.3188720). Communications of the ACM, 61(4): 58-66 (2018).  **Moderator: Christian**
