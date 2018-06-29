@@ -30,13 +30,13 @@ TBA.  **Moderator: Luyao**
 TBA.  **Moderator: Shurui**
 
 ### July 17 2018
-TBA.  **Moderator: Gabriel**
+TBA.  **Moderator: Serena**
 
 ### July 10 2018
 TBA.  **Moderator: Kallil**
 
 ### July 3 2018
-TBA.  **Moderator: Serena**
+Alexandre Decan, Tom Mens, and Eleni Constantinou. [On the Impact of Security Vulnerabilities in the NPM Package Dependency Network](http://applications.umons.ac.be/docnum/c7b423fd-d183-486c-9cec-966066b9b364/C9345D51-B92C-4551-BF50-1FA8CF0A6691/paper.pdf). Proc. of MSR (2018).  **Moderator: Gabriel**
 
 ### June 26 2018
 Guoliang Jin, Linhai Song, Xiaoming Shi, Joel Scherpelz, and Shan Lu. [Understanding and Detecting Real-world Performance Bugs](https://dl.acm.org/citation.cfm?id=2254075). Proc. of PLDI: 77-88 (2012).  **Moderator: Pooyan**
