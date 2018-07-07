@@ -45,7 +45,7 @@ TBA.  **Moderator: Kallil**
 TBA.  **Moderator: Serena**
 
 ### July 10 2018
-TBA.  **Moderator: Shurui**
+Jailton Coelho, Marco Tulio Valente, Luciana Silva, and Andre Hora. [Why We Engage in FLOSS: Answers from Core Developers](https://arxiv.org/pdf/1803.05741). Proc. of CHASE (2018).  **Moderator: Shurui**
 
 ### July 3 2018
 Alexandre Decan, Tom Mens, and Eleni Constantinou. [On the Impact of Security Vulnerabilities in the NPM Package Dependency Network](http://applications.umons.ac.be/docnum/c7b423fd-d183-486c-9cec-966066b9b364/C9345D51-B92C-4551-BF50-1FA8CF0A6691/paper.pdf). Proc. of MSR (2018).  **Moderator: Gabriel**
