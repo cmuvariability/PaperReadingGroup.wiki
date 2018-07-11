@@ -42,7 +42,7 @@ TBA.  **Moderator: Hannah**
 TBA.  **Moderator: Kallil**
 
 ### July 17 2018
-TBA.  **Moderator: Serena**
+Thomas Laurent, Mike Papadakis, Marinos Kintis, Christopher Henard, Yves L. Traon and Antonhy Ventresque. [Assessing and Improving the Mutation Testing Practice of PIT](https://ieeexplore.ieee.org/document/7927997/). Proc. of ICST: 430-435 (2017).  **Moderator: Serena**
 
 ### July 10 2018
 Jailton Coelho, Marco Tulio Valente, Luciana Silva, and Andre Hora. [Why We Engage in FLOSS: Answers from Core Developers](https://arxiv.org/pdf/1803.05741). Proc. of CHASE (2018).  **Moderator: Shurui**
