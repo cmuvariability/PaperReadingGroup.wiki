@@ -39,7 +39,7 @@ TBA.  **Moderator: Jens**
 TBA.  **Moderator: Hannah**
 
 ### July 24 2018
-TBA.  **Moderator: Kallil**
+Samim Mirhosseini and Chris Parnin. [Can Automated Pull Requests Encourage Software Developers to Upgrade Out-of-date Dependencies?](https://dl.acm.org/citation.cfm?id=3155577). Proc. of ASE: 84-94 (2017). **Moderator: Kallil**
 
 ### July 17 2018
 Thomas Laurent, Mike Papadakis, Marinos Kintis, Christopher Henard, Yves L. Traon and Antonhy Ventresque. [Assessing and Improving the Mutation Testing Practice of PIT](https://ieeexplore.ieee.org/document/7927997/). Proc. of ICST: 430-435 (2017).  **Moderator: Serena**
