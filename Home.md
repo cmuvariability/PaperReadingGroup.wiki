@@ -36,7 +36,7 @@ TBA.  **Moderator: Christian**
 TBA.  **Moderator: Jens**
 
 ### July 31 2018
-TBA.  **Moderator: Hannah**
+Erik Wittern, Philippe Suter, and Shriram Rajagopalan. [A Look at the Dynamics of the JavaScript Package Ecosystem](). Proc. of MSR: 351-361 (2016).  **Moderator: Hannah**
 
 ### July 24 2018
 Samim Mirhosseini and Chris Parnin. [Can Automated Pull Requests Encourage Software Developers to Upgrade Out-of-date Dependencies?](https://dl.acm.org/citation.cfm?id=3155577). Proc. of ASE: 84-94 (2017). **Moderator: Kallil**
