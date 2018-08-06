@@ -33,7 +33,7 @@ TBA.  **Moderator: Chu-Pan**
 TBA.  **Moderator: Christian**
 
 ### August 7 2018
-TBA.  **Moderator: Jens**
+Byron DeVries and Betty H. C. Cheng. [Run-time Monitoring of Self-adaptive Systems to Detect N-way Feature Interactions and their Causes.](https://dl.acm.org/citation.cfm?id=3194141) Proc. of SEAMS: 94-100 (2018). **Moderator: Jens**
 
 ### July 31 2018
 Erik Wittern, Philippe Suter, and Shriram Rajagopalan. [A Look at the Dynamics of the JavaScript Package Ecosystem](https://dl.acm.org/citation.cfm?id=2901743). Proc. of MSR: 351-361 (2016).  **Moderator: Hannah**
