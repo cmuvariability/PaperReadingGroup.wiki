@@ -23,14 +23,26 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### August 28 2018
+### September 4 2018
+TBA.  **Moderator: Jens**
+
+### September 4 2018
+TBA.  **Moderator: Shurui**
+
+### September 4 2018
+TBA.  **Moderator: Miguel**
+
+### September 4 2018
 TBA.  **Moderator: Gabriel**
+
+### August 29 2018
+TBA.  **Moderator: Christian**
 
 ### August 21 2018
 TBA.  **Moderator: Chu-Pan**
 
 ### August 14 2018
-TBA.  **Moderator: Christian**
+Xin Zhang, Yang Chen, Yongfeng Gu, Weiqin Zou, Xiaoyuan Xie, Xiangyang Jia and Jifeng Xuan. [How do Multiple Pull Requests Change the Same Code: A Study of Competing Pull Requests in GitHub](http://jifeng-xuan.com/page/paper/icsme_18.pdf). Proc. of ICSME (2018).  **Moderator: Luyao**
 
 ### August 7 2018
 Byron DeVries and Betty H. C. Cheng. [Run-time Monitoring of Self-adaptive Systems to Detect N-way Feature Interactions and their Causes.](https://dl.acm.org/citation.cfm?id=3194141) Proc. of SEAMS: 94-100 (2018). **Moderator: Jens**
