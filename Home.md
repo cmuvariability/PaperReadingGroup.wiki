@@ -39,7 +39,7 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Christian**
 
 ### August 21 2018
-TBA.  **Moderator: Chu-Pan**
+Xiangyu Zhang, Sriraman Tallam, Neelam Gupta, and Rajiv Gupta. [Towards Locating Execution Omission Errors](https://dl.acm.org/citation.cfm?doid=1250734.1250782). Proc. of PLDI: 415-424 (2007).  **Moderator: Chu-Pan**
 
 ### August 14 2018
 Xin Zhang, Yang Chen, Yongfeng Gu, Weiqin Zou, Xiaoyuan Xie, Xiangyang Jia and Jifeng Xuan. [How do Multiple Pull Requests Change the Same Code: A Study of Competing Pull Requests in GitHub](http://jifeng-xuan.com/page/paper/icsme_18.pdf). Proc. of ICSME (2018).  **Moderator: Luyao**
