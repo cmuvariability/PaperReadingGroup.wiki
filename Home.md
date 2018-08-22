@@ -36,7 +36,7 @@ TBA.  **Moderator: Miguel**
 TBA.  **Moderator: Gabriel**
 
 ### August 29 2018
-TBA.  **Moderator: Christian**
+Valeria Borsotti. [Barriers to Gender Diversity in Software Development Education: Actionable Insights from a Danish Case Study](https://dl.acm.org/citation.cfm?id=3183390). Proc. of ICSE-SEET: 146-152 (2018).  **Moderator: Christian**
 
 ### August 21 2018
 Xiangyu Zhang, Sriraman Tallam, Neelam Gupta, and Rajiv Gupta. [Towards Locating Execution Omission Errors](https://dl.acm.org/citation.cfm?doid=1250734.1250782). Proc. of PLDI: 415-424 (2007).  **Moderator: Chu-Pan**
