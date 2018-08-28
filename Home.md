@@ -23,13 +23,13 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### September 4 2018
+### September 25 2018
 TBA.  **Moderator: Jens**
 
-### September 4 2018
+### September 18 2018
 TBA.  **Moderator: Shurui**
 
-### September 4 2018
+### September 11 2018
 TBA.  **Moderator: Miguel**
 
 ### September 4 2018
