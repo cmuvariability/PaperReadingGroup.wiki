@@ -33,7 +33,7 @@ TBA.  **Moderator: Shurui**
 TBA.  **Moderator: Gabriel**
 
 ### September 4 2018
-TBA.  **Moderator: Miguel**
+Lisa Nguyen Quang Do, Karim Ali, Benjamin Livshits, Eric Bodden, Justin Smith, and Emerson Murphy-Hill. [Just-in-time Static Analysis](https://dl.acm.org/citation.cfm?doid=3092703.3092705). Proc. of ISSTA: 307-317 (2017).  **Moderator: Miguel**
 
 ### August 29 2018
 Valeria Borsotti. [Barriers to Gender Diversity in Software Development Education: Actionable Insights from a Danish Case Study](https://dl.acm.org/citation.cfm?id=3183390). Proc. of ICSE-SEET: 146-152 (2018).  **Moderator: Christian**
