@@ -23,16 +23,16 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### September 25 2018
+### October 2 2018
 TBA.  **Moderator: Jens**
 
-### September 18 2018
+### September 25 2018
 TBA.  **Moderator: Shurui**
 
-### September 11 2018
+### September 18 2018
 TBA.  **Moderator: Gabriel**
 
-### September 4 2018
+### September 11 2018
 Lisa Nguyen Quang Do, Karim Ali, Benjamin Livshits, Eric Bodden, Justin Smith, and Emerson Murphy-Hill. [Just-in-time Static Analysis](https://dl.acm.org/citation.cfm?doid=3092703.3092705). Proc. of ISSTA: 307-317 (2017).  **Moderator: Miguel**
 
 ### August 29 2018
