@@ -33,7 +33,7 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Chu-Pan**
 
 ### October 9 2018
-TBA.  **Moderator: Christian**
+Mikaela Cashman, Myra B. Cohen, Priya Ranjan, and Robert W. Cottingham. [Navigating the Maze: The Impact of Configurability in Bioinformatics Software](https://dl.acm.org/citation.cfm?id=3240466). Proc. of ASE: 757-767 (2018). **Moderator: Christian**
 
 ### October 2 2018
 TBA.  **Moderator: Jens**
