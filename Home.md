@@ -42,7 +42,7 @@ TBA.  **Moderator: Jens**
 Lisa Nguyen Quang Do, Karim Ali, Benjamin Livshits, Eric Bodden, Justin Smith, and Emerson Murphy-Hill. [Just-in-time Static Analysis](https://dl.acm.org/citation.cfm?doid=3092703.3092705). Proc. of ISSTA: 307-317 (2017).  **Moderator: Miguel**
 
 ### September 18 2018
-John Businge, Openja Moses, Sarah Nadi, Engineer Bainomugisha, and Thorsten Berger. [Clone-Based Variability Management in the Android Ecosystem](http://www.cse.chalmers.se/~bergert/paper/2018-icsme-appfamilies.pdf). Proc. of ICSME (Industry Track). 2018.
+John Businge, Openja Moses, Sarah Nadi, Engineer Bainomugisha, and Thorsten Berger. [Clone-Based Variability Management in the Android Ecosystem](http://www.cse.chalmers.se/~bergert/paper/2018-icsme-appfamilies.pdf). Proc. of ICSME, Industry Track (2018).
 
 ### September 11 2018
 Mengtao Sun and Gang Tan. [NativeGuard: Protecting Android Applications from Third-party Native Libraries](https://dl.acm.org/citation.cfm?id=2627396). Proc. of WiSec: 165-176 (2014).  **Moderator: Gabriel**
