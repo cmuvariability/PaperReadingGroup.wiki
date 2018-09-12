@@ -23,14 +23,26 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### October 30 2018
+TBA.  **Moderator: Shurui**
+
+### October 23 2018
+TBA.  **Moderator: Gabriel**
+
+### October 16 2018
+TBA.  **Moderator: Chu-Pan**
+
+### October 9 2018
+TBA.  **Moderator: Christian**
+
 ### October 2 2018
 TBA.  **Moderator: Jens**
 
 ### September 25 2018
-TBA.  **Moderator: Shurui**
+Lisa Nguyen Quang Do, Karim Ali, Benjamin Livshits, Eric Bodden, Justin Smith, and Emerson Murphy-Hill. [Just-in-time Static Analysis](https://dl.acm.org/citation.cfm?doid=3092703.3092705). Proc. of ISSTA: 307-317 (2017).  **Moderator: Miguel**
 
 ### September 18 2018
-Lisa Nguyen Quang Do, Karim Ali, Benjamin Livshits, Eric Bodden, Justin Smith, and Emerson Murphy-Hill. [Just-in-time Static Analysis](https://dl.acm.org/citation.cfm?doid=3092703.3092705). Proc. of ISSTA: 307-317 (2017).  **Moderator: Miguel**
+John Businge, Openja Moses, Sarah Nadi, Engineer Bainomugisha, and Thorsten Berger. [Clone-Based Variability Management in the Android Ecosystem](http://www.cse.chalmers.se/~bergert/paper/2018-icsme-appfamilies.pdf). Proc. of ICSME (Industry Track). 2018.
 
 ### September 11 2018
 Mengtao Sun and Gang Tan. [NativeGuard: Protecting Android Applications from Third-party Native Libraries](https://dl.acm.org/citation.cfm?id=2627396). Proc. of WiSec: 165-176 (2014).  **Moderator: Gabriel**
@@ -42,7 +54,7 @@ Valeria Borsotti. [Barriers to Gender Diversity in Software Development Educatio
 Xiangyu Zhang, Sriraman Tallam, Neelam Gupta, and Rajiv Gupta. [Towards Locating Execution Omission Errors](https://dl.acm.org/citation.cfm?doid=1250734.1250782). Proc. of PLDI: 415-424 (2007).  **Moderator: Chu-Pan**
 
 ### August 14 2018
-Xin Zhang, Yang Chen, Yongfeng Gu, Weiqin Zou, Xiaoyuan Xie, Xiangyang Jia and Jifeng Xuan. [How do Multiple Pull Requests Change the Same Code: A Study of Competing Pull Requests in GitHub](http://jifeng-xuan.com/page/paper/icsme_18.pdf). Proc. of ICSME (2018).  **Moderator: Luyao**
+Xin Zhang, Yang Chen, Yongfeng Gu, Weiqin Zou, Xiaoyuan Xie, Xiangyang Jia, and Jifeng Xuan. [How do Multiple Pull Requests Change the Same Code: A Study of Competing Pull Requests in GitHub](http://jifeng-xuan.com/page/paper/icsme_18.pdf). Proc. of ICSME (2018).  **Moderator: Luyao**
 
 ### August 7 2018
 Byron DeVries and Betty H. C. Cheng. [Run-time Monitoring of Self-adaptive Systems to Detect N-way Feature Interactions and their Causes.](https://dl.acm.org/citation.cfm?id=3194141) Proc. of SEAMS: 94-100 (2018). **Moderator: Jens**
