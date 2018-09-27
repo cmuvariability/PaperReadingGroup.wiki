@@ -33,10 +33,10 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Chu-Pan**
 
 ### October 9 2018
-Mikaela Cashman, Myra B. Cohen, Priya Ranjan, and Robert W. Cottingham. [Navigating the Maze: The Impact of Configurability in Bioinformatics Software](https://dl.acm.org/citation.cfm?id=3240466). Proc. of ASE: 757-767 (2018). **Moderator: Christian**
+TBA.  **Moderator: Jens**
 
 ### October 2 2018
-TBA.  **Moderator: Jens**
+Mikaela Cashman, Myra B. Cohen, Priya Ranjan, and Robert W. Cottingham. [Navigating the Maze: The Impact of Configurability in Bioinformatics Software](https://dl.acm.org/citation.cfm?id=3240466). Proc. of ASE: 757-767 (2018). **Moderator: Christian**
 
 ### September 25 2018
 Lisa Nguyen Quang Do, Karim Ali, Benjamin Livshits, Eric Bodden, Justin Smith, and Emerson Murphy-Hill. [Just-in-time Static Analysis](https://dl.acm.org/citation.cfm?doid=3092703.3092705). Proc. of ISSTA: 307-317 (2017).  **Moderator: Miguel**
