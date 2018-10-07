@@ -30,10 +30,10 @@ TBA.  **Moderator: Shurui**
 TBA.  **Moderator: Gabriel**
 
 ### October 16 2018
-TBA.  **Moderator: Chu-Pan**
+TBA.  **Moderator: Jens**
 
 ### October 9 2018
-TBA.  **Moderator: Jens**
+Sai Zhang and Michel D. Ernst. [Automated Diagnosis of Software Configuration Errors](https://ieeexplore.ieee.org/document/6606577). Proc. of ICSE: 312-321 (2013).  **Moderator: Chu-Pan**
 
 ### October 2 2018
 Mikaela Cashman, Myra B. Cohen, Priya Ranjan, and Robert W. Cottingham. [Navigating the Maze: The Impact of Configurability in Bioinformatics Software](https://dl.acm.org/citation.cfm?id=3240466). Proc. of ASE: 757-767 (2018). **Moderator: Christian**
