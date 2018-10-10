@@ -23,14 +23,35 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### December 18 2018
+TBA.  **Moderator: TBD**
+
+### December 11 2018
+TBA.  **Moderator: TBD**
+
+### December 4 2018
+TBA.  **Moderator: TBD**
+
+### November 27 2018
+TBA.  **Moderator: TBD**
+
+### November 20 2018
+TBA.  **Moderator: Chu-Pan**
+
+### November 13 2018
+TBA.  **Moderator: Christian**
+
+### November 6 2018
+TBA.  **Moderator: Miguel**
+
 ### October 30 2018
 TBA.  **Moderator: Shurui**
 
 ### October 23 2018
-TBA.  **Moderator: Gabriel**
+TBA.  **Moderator: Jens**
 
 ### October 16 2018
-TBA.  **Moderator: Jens**
+TBA.  **Moderator: Gabriel**
 
 ### October 9 2018
 Sai Zhang and Michel D. Ernst. [Automated Diagnosis of Software Configuration Errors](https://ieeexplore.ieee.org/document/6606577). Proc. of ICSE: 312-321 (2013).  **Moderator: Chu-Pan**
@@ -42,7 +63,7 @@ Mikaela Cashman, Myra B. Cohen, Priya Ranjan, and Robert W. Cottingham. [Navigat
 Lisa Nguyen Quang Do, Karim Ali, Benjamin Livshits, Eric Bodden, Justin Smith, and Emerson Murphy-Hill. [Just-in-time Static Analysis](https://dl.acm.org/citation.cfm?doid=3092703.3092705). Proc. of ISSTA: 307-317 (2017).  **Moderator: Miguel**
 
 ### September 18 2018
-John Businge, Openja Moses, Sarah Nadi, Engineer Bainomugisha, and Thorsten Berger. [Clone-Based Variability Management in the Android Ecosystem](http://www.cse.chalmers.se/~bergert/paper/2018-icsme-appfamilies.pdf). Proc. of ICSME, Industry Track (2018).
+John Businge, Openja Moses, Sarah Nadi, Engineer Bainomugisha, and Thorsten Berger. [Clone-Based Variability Management in the Android Ecosystem](http://www.cse.chalmers.se/~bergert/paper/2018-icsme-appfamilies.pdf). Proc. of ICSME, Industry Track (2018). **Moderator: Shurui**
 
 ### September 11 2018
 Mengtao Sun and Gang Tan. [NativeGuard: Protecting Android Applications from Third-party Native Libraries](https://dl.acm.org/citation.cfm?id=2627396). Proc. of WiSec: 165-176 (2014).  **Moderator: Gabriel**
