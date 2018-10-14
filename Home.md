@@ -51,7 +51,7 @@ TBA.  **Moderator: Shurui**
 TBA.  **Moderator: Jens**
 
 ### October 16 2018
-TBA.  **Moderator: Gabriel**
+Kami Vaniea and Yasmeen Rashidi. [Tales of Software Updates: The Process of Updating Software](https://dl.acm.org/citation.cfm?id=2858303). Proc. of CHI: 3215-3226 (2016).  **Moderator: Gabriel**
 
 ### October 9 2018
 Sai Zhang and Michel D. Ernst. [Automated Diagnosis of Software Configuration Errors](https://ieeexplore.ieee.org/document/6606577). Proc. of ICSE: 312-321 (2013).  **Moderator: Chu-Pan**
