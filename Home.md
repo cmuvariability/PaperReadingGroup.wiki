@@ -48,7 +48,7 @@ TBA.  **Moderator: Miguel**
 TBA.  **Moderator: Shurui**
 
 ### October 23 2018
-TBA.  **Moderator: Jens**
+Mukelabai Mukelabai, Damir Nešić, Salome Maro, Thorsten Berger, and Jan-Philipp Steghöfer. [Tackling Combinatorial Explosion: A Study of Industrial Needs and Practices for Analyzing Highly-Configurable Systems](https://dl.acm.org/citation.cfm?id=3238201). Proc. of ASE: 155-166 (2018).  **Moderator: Jens**
 
 ### October 16 2018
 Kami Vaniea and Yasmeen Rashidi. [Tales of Software Updates: The Process of Updating Software](https://dl.acm.org/citation.cfm?id=2858303). Proc. of CHI: 3215-3226 (2016).  **Moderator: Gabriel**
