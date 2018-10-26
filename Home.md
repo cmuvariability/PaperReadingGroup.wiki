@@ -45,7 +45,8 @@ TBA.  **Moderator: Christian**
 TBA.  **Moderator: Miguel**
 
 ### October 30 2018
-TBA.  **Moderator: Shurui**
+
+Ann Barcomb, Andreas Kaufmann, Dirk Riehle, Klaas-Jan Stol, Brian Fitzgerald. [Uncovering the Periphery: A Qualitative Survey of Episodic Volunteering in Free/Libre and Open Source Software Communities](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8477174&isnumber=4359463). IEEE Transactions on Software Engineering (2018).   **Moderator: Shurui**
 
 ### October 23 2018
 Mukelabai Mukelabai, Damir Nešić, Salome Maro, Thorsten Berger, and Jan-Philipp Steghöfer. [Tackling Combinatorial Explosion: A Study of Industrial Needs and Practices for Analyzing Highly-Configurable Systems](https://dl.acm.org/citation.cfm?id=3238201). Proc. of ASE: 155-166 (2018).  **Moderator: Jens**
