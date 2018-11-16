@@ -36,7 +36,7 @@ TBA.  **Moderator: Chu-Pan**
 TBA.  **Moderator: Shurui**
 
 ### November 20 2018
-TBA.  **Moderator: Miguel**
+Adrian Nistor, Linhai Song, Darko Marinov, and Shan Lu. [Toddler: Detecting Performance Problems via Similar Memory-Access Patterns](https://dl.acm.org/citation.cfm?id=2486862). Proc. of ICSE: 562-571 (2013).  **Moderator: Miguel**
 
 ### October 30 2018
 
