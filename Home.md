@@ -24,24 +24,18 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### December 18 2018
-TBA.  **Moderator: TBD**
-
-### December 11 2018
-TBA.  **Moderator: TBD**
-
-### December 4 2018
-TBA.  **Moderator: TBD**
-
-### November 27 2018
-TBA.  **Moderator: TBD**
-
-### November 20 2018
-TBA.  **Moderator: Chu-Pan**
-
-### November 13 2018
 TBA.  **Moderator: Christian**
 
-### November 6 2018
+### December 11 2018
+TBA.  **Moderator: Gabriel**
+
+### December 4 2018
+TBA.  **Moderator: Chu-Pan**
+
+### November 27 2018
+TBA.  **Moderator: Shurui**
+
+### November 20 2018
 TBA.  **Moderator: Miguel**
 
 ### October 30 2018
