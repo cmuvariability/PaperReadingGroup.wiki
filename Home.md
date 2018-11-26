@@ -33,7 +33,7 @@ TBA.  **Moderator: Gabriel**
 TBA.  **Moderator: Chu-Pan**
 
 ### November 27 2018
-TBA.  **Moderator: Shurui**
+Maryi Arciniegas-Mendez, Alexey Zagalsky, Margaret-Anne Storey, and Allyson Fiona Hadwin. [Using the Model of Regulation to Understand Software Development Collaboration Practices and Tool Support](https://dl.acm.org/citation.cfm?id=2998181.2998360). Proc. of CSCW: 1049-1065 (2017).  **Moderator: Shurui**
 
 ### November 20 2018
 Adrian Nistor, Linhai Song, Darko Marinov, and Shan Lu. [Toddler: Detecting Performance Problems via Similar Memory-Access Patterns](https://dl.acm.org/citation.cfm?id=2486862). Proc. of ICSE: 562-571 (2013).  **Moderator: Miguel**
