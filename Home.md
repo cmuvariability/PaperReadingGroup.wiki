@@ -36,7 +36,7 @@ TBA.  **Moderator: Chu-Pan**
 TBA.  **Moderator: Shurui**
 
 ### December 4 2018
-Yuqing Zhu, Jianxun Liu, Mengying Guo, Yungang Bao, Wenlong Ma, Zhuoyue Liu, Kunpeng Song, and Yingchun Yang. [BestConfig: Tapping the Performance Potential of Systems via Automatic Configuration Tuning](). Proc. of SoCC: 338-350 (2017). **Moderator: Miguel**
+Yuqing Zhu, Jianxun Liu, Mengying Guo, Yungang Bao, Wenlong Ma, Zhuoyue Liu, Kunpeng Song, and Yingchun Yang. [BestConfig: Tapping the Performance Potential of Systems via Automatic Configuration Tuning](https://dl.acm.org/citation.cfm?id=3128605). Proc. of SoCC: 338-350 (2017). **Moderator: Miguel**
 
 ### November 27 2018
 Maryi Arciniegas-Mendez, Alexey Zagalsky, Margaret-Anne Storey, and Allyson Fiona Hadwin. [Using the Model of Regulation to Understand Software Development Collaboration Practices and Tool Support](https://dl.acm.org/citation.cfm?id=2998181.2998360). Proc. of CSCW: 1049-1065 (2017).  **Moderator: Shurui**
