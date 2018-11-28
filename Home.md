@@ -23,14 +23,20 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### January ?? 2019
+**Moderator: Gabriel**
+
+### January ?? 2019
+**Moderator: Christian**
+
 ### December 18 2018
-TBA.  **Moderator: Christian**
+TBA.  **Moderator: Chu-Pan**
 
 ### December 11 2018
-TBA.  **Moderator: Gabriel**
+TBA.  **Moderator: Shurui**
 
 ### December 4 2018
-TBA.  **Moderator: Chu-Pan**
+Yuqing Zhu, Jianxun Liu, Mengying Guo, Yungang Bao, Wenlong Ma, Zhuoyue Liu, Kunpeng Song, and Yingchun Yang. [BestConfig: Tapping the Performance Potential of Systems via Automatic Configuration Tuning](). Proc. of SoCC: 338-350 (2017). **Moderator: Miguel**
 
 ### November 27 2018
 Maryi Arciniegas-Mendez, Alexey Zagalsky, Margaret-Anne Storey, and Allyson Fiona Hadwin. [Using the Model of Regulation to Understand Software Development Collaboration Practices and Tool Support](https://dl.acm.org/citation.cfm?id=2998181.2998360). Proc. of CSCW: 1049-1065 (2017).  **Moderator: Shurui**
