@@ -33,7 +33,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA.  **Moderator: Chu-Pan**
 
 ### December 11 2018
-TBA.  **Moderator: Shurui**
+Miltiadis Allamanis, Earl T. Barr, Premkumar Devanbu, and Charles Sutton. [A Survey of Machine Learning for Big Code and Naturalness](https://dl.acm.org/citation.cfm?id=3212695). CSUR, 51(4): Article 81 (2018).  **Moderator: Shurui**
 
 ### December 4 2018
 Yuqing Zhu, Jianxun Liu, Mengying Guo, Yungang Bao, Wenlong Ma, Zhuoyue Liu, Kunpeng Song, and Yingchun Yang. [BestConfig: Tapping the Performance Potential of Systems via Automatic Configuration Tuning](https://dl.acm.org/citation.cfm?id=3128605). Proc. of SoCC: 338-350 (2017). **Moderator: Miguel**
@@ -155,7 +155,7 @@ Erik Derr, Sven Bugiel, Sascha Fahl, Yasemin Acar, and Michael Backes. [Keep me 
 Igor Steinmacher, Gustavo Pinto, Igor Wiese, Marco Gerosa. [Almost There: A Study on Quasi-Contributors in Open-Source Software Projects](http://www.igor.pro.br/publica/papers/ICSE_2018b.pdf). Proc. of ICSE (2018).  **Moderator: Shurui**
 
 ### Jan 30 2018
-Leonardo Da Silva Sousa, Anderson Oliveira, Willian Oizumi, Simone Diniz Junqueira Barbosa, Alessandro Garcia, Jaejoon Lee, Marcos Kalinowski, Rafael de Mello, Baldoino Neto, Roberto Oliveira, Carlos Lucena, Rodrigo Paes. [Identifying Design Problems in the Source Code: A Grounded Theory](). Proc. of ICSE (2018).  **Moderator: Eduardo**
+Leonardo Da Silva Sousa, Anderson Oliveira, Willian Oizumi, Simone Diniz Junqueira Barbosa, Alessandro Garcia, Jaejoon Lee, Marcos Kalinowski, Rafael de Mello, Baldoino Neto, Roberto Oliveira, Carlos Lucena, Rodrigo Paes. [Identifying Design Problems in the Source Code: A Grounded Theory](https://dl.acm.org/citation.cfm?id=3180239). Proc. of ICSE (2018).  **Moderator: Eduardo**
 
 ### Jan 23 2018
 Yonghwi Kwon, Dohyeong Kim, William Nick Sumner, Kyungtae Kim, Brendan Saltaformaggio, Xiangyu Zhang, and Dongyan Xu. 2016. [LDX: Causality Inference by Lightweight Dual Execution](https://dl.acm.org/citation.cfm?id=2872395). Proc. of ASPLOS: 503-515 (2016).  **Moderator: Jens**
