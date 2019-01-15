@@ -23,14 +23,14 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### January ?? 2019
+### January 30 2019
 TBA. **Moderator: Miguel**
 
-### January ?? 2019
-TBA. **Moderator: Christian**
+### January 23 2019
+TBA. **Moderator: Chu-Pan**
 
-### January ?? 2019
-TBA.  **Moderator: Chu-Pan**
+### January 16 2019
+D. Sculley, Gary Holt, Daniel Golovin, Eugene Davydov, Todd Phillips, Dietmar Ebner, Vinay Chaudhary, Michael Young, Jean-François Crespo, Dan Dennison. [Hidden Technical Debt in Machine Learning Systems](http://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf). Proc. of NIPS (2015).  **Moderator: Christian**
 
 ## Suggestions for future readings
 
