@@ -24,10 +24,10 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### January 30 2019
-TBA. **Moderator: Miguel**
+TBA. **Moderator: Chu-Pan**
 
 ### January 23 2019
-TBA. **Moderator: Chu-Pan**
+Xue Han, Tingting Yu, and David Lo. [PerfLearner: Learning from Bug Reports to Understand and Generate Performance Test Frames](https://dl.acm.org/citation.cfm?id=3238204). Proc. of ASE: 17-28 (2018). **Moderator: Miguel**
 
 ### January 16 2019
 D. Sculley, Gary Holt, Daniel Golovin, Eugene Davydov, Todd Phillips, Dietmar Ebner, Vinay Chaudhary, Michael Young, Jean-François Crespo, Dan Dennison. [Hidden Technical Debt in Machine Learning Systems](http://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems.pdf). Proc. of NIPS (2015).  **Moderator: Christian**
