@@ -23,8 +23,23 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### March 06 2019
+**Moderator: Miguel**
+
+### Febuary 27 2019
+**Moderator: Christian**
+
+### Febuary 20 2019
+**Moderator: Kattiana**
+
+### Febuary 13 2019
+**Moderator: Shurui**
+
+### Febuary 06 2019
+**Moderator: Chu-Pan**
+
 ### January 30 2019
-TBA. **Moderator: Chu-Pan**
+Elkana Pariwono, Daiki Chiba, Mitsuaki Akiyama, and Tatsuya Mori. [Don't Throw Me Away: Threats Caused by the Abandoned Internet Resources Used by Android Apps](https://dl.acm.org/citation.cfm?doid=3196494.3196554). Proc. of ASIACCS: 147-158 (2018). **Moderator: Gabriel**
 
 ### January 23 2019
 Xue Han, Tingting Yu, and David Lo. [PerfLearner: Learning from Bug Reports to Understand and Generate Performance Test Frames](https://dl.acm.org/citation.cfm?id=3238204). Proc. of ASE: 17-28 (2018). **Moderator: Miguel**
