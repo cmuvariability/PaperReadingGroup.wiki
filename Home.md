@@ -36,7 +36,7 @@ The archive of discussed papers can be found [[here|Archive]].
 **Moderator: Shurui**
 
 ### Febuary 06 2019
-**Moderator: Chu-Pan**
+James Bornholt and Emina Torlak. [Finding Code that Explodes Under Symbolic Evaluation](https://dl.acm.org/citation.cfm?id=3276519). PACMPL, 2(OOPSLA): Article 149. (2018). **Moderator: Chu-Pan**
 
 ### January 30 2019
 Elkana Pariwono, Daiki Chiba, Mitsuaki Akiyama, and Tatsuya Mori. [Don't Throw Me Away: Threats Caused by the Abandoned Internet Resources Used by Android Apps](https://dl.acm.org/citation.cfm?doid=3196494.3196554). Proc. of ASIACCS: 147-158 (2018). **Moderator: Gabriel**
