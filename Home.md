@@ -23,17 +23,20 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### March 13 2019
+TBA. **Moderator: Miguel**
+
 ### March 06 2019
-**Moderator: Miguel**
+TBA. **Moderator: Miguel**
 
 ### Febuary 27 2019
-**Moderator: Christian**
+TBA. **Moderator: Christian**
 
 ### Febuary 20 2019
-**Moderator: Kattiana**
+TBA. **Moderator: Shurui**
 
 ### Febuary 13 2019
-**Moderator: Shurui**
+Shiqing Ma, Yingqi Liu, Wen-Chuan Lee, Xiangyu Zhang, and Ananth Grama. [MODE: Automated Neural Network Model Debugging via State Differential Analysis and Input Selection](https://dl.acm.org/citation.cfm?id=3236082). Proc. of ESEC/FSE: 175-186 (2018).  **Moderator: Jens**
 
 ### Febuary 06 2019
 James Bornholt and Emina Torlak. [Finding Code that Explodes Under Symbolic Evaluation](https://dl.acm.org/citation.cfm?id=3276519). PACMPL, 2(OOPSLA): Article 149. (2018). **Moderator: Chu-Pan**
