@@ -24,16 +24,16 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### March 13 2019
-TBA. **Moderator: Miguel**
+TBA. **Moderator: Gabriel**
 
 ### March 06 2019
-TBA. **Moderator: Miguel**
+TBA. **Moderator: Shurui**
 
 ### Febuary 27 2019
 TBA. **Moderator: Christian**
 
 ### Febuary 20 2019
-TBA. **Moderator: Shurui**
+Oscar Chaparro, Jing Lu, Fiorella Zampetti, Laura Moreno, Massimiliano Di Penta, Andrian Marcus, Gabriele Bavota, and Vincent Ng. [Detecting Missing Information in Bug Descriptions](https://dl.acm.org/citation.cfm?id=3106285). Proc. of ESEC/FSE: 396-407 (2017). **Moderator: Miguel**
 
 ### Febuary 13 2019
 Shiqing Ma, Yingqi Liu, Wen-Chuan Lee, Xiangyu Zhang, and Ananth Grama. [MODE: Automated Neural Network Model Debugging via State Differential Analysis and Input Selection](https://dl.acm.org/citation.cfm?id=3236082). Proc. of ESEC/FSE: 175-186 (2018).  **Moderator: Jens**
