@@ -23,14 +23,23 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### March 13 2019
-TBA. **Moderator: Gabriel**
-
-### March 06 2019
+### April 3 2019
 TBA. **Moderator: Shurui**
 
+### March 27 2019
+TBA. **Moderator: Jens**
+
+### March 20 2019
+TBA. **Moderator: Miguel**
+
+### March 13 2019
+TBA. **Moderator: Chu-Pan**
+
+### March 06 2019
+TBA. **Moderator: Gabriel**
+
 ### Febuary 27 2019
-TBA. **Moderator: Christian**
+Sarah E. Chasins, Maria Mueller, and Rastislav Bodik. [Rousillon: Scraping Distributed Hierarchical Web Data](https://dl.acm.org/citation.cfm?doid=3242587.3242661). Proc. of UIST: 963-975 (2018). **Moderator: Christian**
 
 ### Febuary 20 2019
 Oscar Chaparro, Jing Lu, Fiorella Zampetti, Laura Moreno, Massimiliano Di Penta, Andrian Marcus, Gabriele Bavota, and Vincent Ng. [Detecting Missing Information in Bug Descriptions](https://dl.acm.org/citation.cfm?id=3106285). Proc. of ESEC/FSE: 396-407 (2017). **Moderator: Miguel**
