@@ -27,7 +27,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Shurui**
 
 ### March 27 2019
-TBA. **Moderator: Jens**
+TBA. **Moderator: Gabriel**
 
 ### March 20 2019
 TBA. **Moderator: Miguel**
@@ -36,7 +36,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Chu-Pan**
 
 ### March 06 2019
-TBA. **Moderator: Gabriel**
+Md Tajmilur Rahman, Louis-Philippe Querel, Peter C. Rigby, and Bram Adams. [Feature Toggles: Practitioner Practices and A Case Study](https://dl.acm.org/citation.cfm?id=2901745). Proc. of MSR: 201-211 (2016). **Moderator: Jens**
 
 ### Febuary 27 2019
 Sarah E. Chasins, Maria Mueller, and Rastislav Bodik. [Rousillon: Scraping Distributed Hierarchical Web Data](https://dl.acm.org/citation.cfm?doid=3242587.3242661). Proc. of UIST: 963-975 (2018). **Moderator: Christian**
