@@ -29,11 +29,14 @@ TBA. **Moderator: Shurui**
 ### March 27 2019
 TBA. **Moderator: Gabriel**
 
+### March 27 2019
+TBA. **Moderator: Chu-Pan**
+
 ### March 20 2019
 TBA. **Moderator: Miguel**
 
-### March 13 2019
-TBA. **Moderator: Chu-Pan**
+### March 20 2019
+Zhenhao Li, Tse-Hsun (Peter) Chen, Jinqiu Yang, Weiyi Shang. [DLFinder: Characterizing and Detecting Duplicate Logging Code Smells](https://petertsehsun.github.io/papers/DLFinder_icse2019.pdf). Proc. of ICSE (2019). **Moderator: Shurui**
 
 ### March 06 2019
 Md Tajmilur Rahman, Louis-Philippe Querel, Peter C. Rigby, and Bram Adams. [Feature Toggles: Practitioner Practices and A Case Study](https://dl.acm.org/citation.cfm?id=2901745). Proc. of MSR: 201-211 (2016). **Moderator: Jens**
