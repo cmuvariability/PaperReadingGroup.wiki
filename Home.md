@@ -23,17 +23,17 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### April 3 2019
-TBA. **Moderator: Shurui**
+### April 17 2019
+TBA. **Moderator: Christian**
 
-### March 27 2019
+### April 10 2019
+TBA. **Moderator: Miguel**
+
+### April 3 2019
 TBA. **Moderator: Gabriel**
 
 ### March 27 2019
 TBA. **Moderator: Chu-Pan**
-
-### March 20 2019
-TBA. **Moderator: Miguel**
 
 ### March 20 2019
 Zhenhao Li, Tse-Hsun (Peter) Chen, Jinqiu Yang, Weiyi Shang. [DLFinder: Characterizing and Detecting Duplicate Logging Code Smells](https://petertsehsun.github.io/papers/DLFinder_icse2019.pdf). Proc. of ICSE (2019). **Moderator: Shurui**
