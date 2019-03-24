@@ -30,10 +30,10 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Miguel**
 
 ### April 3 2019
-TBA. **Moderator: Gabriel**
+TBA. **Moderator: Chu-Pan**
 
 ### March 27 2019
-TBA. **Moderator: Chu-Pan**
+Dan Gopstein, Jake Iannacone, Yu Yan, Lois DeLong, Yanyan Zhuang, Martin K.-C. Yeh, and Justin Cappos. [Understanding Misunderstandings in Source Code](https://dl.acm.org/citation.cfm?id=3106264). Proc. of ESEC/FSE 2017: 129-139 (2017). **Moderator: Gabriel**
 
 ### March 20 2019
 Zhenhao Li, Tse-Hsun (Peter) Chen, Jinqiu Yang, Weiyi Shang. [DLFinder: Characterizing and Detecting Duplicate Logging Code Smells](https://petertsehsun.github.io/papers/DLFinder_icse2019.pdf). Proc. of ICSE (2019). **Moderator: Shurui**
