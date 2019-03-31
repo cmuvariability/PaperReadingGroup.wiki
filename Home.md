@@ -30,7 +30,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Miguel**
 
 ### April 3 2019
-TBA. **Moderator: Chu-Pan**
+René Just, Chris Parnin, Ian Drosos, Michael D. Ernst. [Comparing Developer-provided to User-provided Tests for Fault Localization and Automated Program Repair](https://dl.acm.org/citation.cfm?id=3213870). Proc. of ISSTA: 287-297 (2018). **Moderator: Chu-Pan**
 
 ### March 27 2019
 Dan Gopstein, Jake Iannacone, Yu Yan, Lois DeLong, Yanyan Zhuang, Martin K.-C. Yeh, and Justin Cappos. [Understanding Misunderstandings in Source Code](https://dl.acm.org/citation.cfm?id=3106264). Proc. of ESEC/FSE 2017: 129-139 (2017). **Moderator: Gabriel**
