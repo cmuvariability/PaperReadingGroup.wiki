@@ -36,7 +36,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Miguel**
 
 ### April 10 2019
-Denae Ford, Kristina Lustig, Jeremy Banks, and Chris Parnin. ["We Don't Do That Here": How Collaborative Editing with Mentors Improves Engagement in Social Q&A Communities](https://dl.acm.org/citation.cfm?id=3174182). In Proc. of CHI: Paper 608 (2018). **Moderator: Christian**
+Denae Ford, Kristina Lustig, Jeremy Banks, and Chris Parnin. ["We Don't Do That Here": How Collaborative Editing with Mentors Improves Engagement in Social Q&A Communities](https://dl.acm.org/citation.cfm?id=3174182). Proc. of CHI: Paper 608 (2018). **Moderator: Christian**
 
 ### April 3 2019
 René Just, Chris Parnin, Ian Drosos, Michael D. Ernst. [Comparing Developer-provided to User-provided Tests for Fault Localization and Automated Program Repair](https://dl.acm.org/citation.cfm?id=3213870). Proc. of ISSTA: 287-297 (2018). **Moderator: Chu-Pan**
