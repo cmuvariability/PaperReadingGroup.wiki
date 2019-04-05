@@ -23,11 +23,20 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### May 8 2019
+TBA. **Moderator: Gabriel**
+
+### May 1 2019
+TBA. **Moderator: Shurui**
+
+### April 24 2019
+TBA. **Moderator: Jens**
+
 ### April 17 2019
-TBA. **Moderator: Christian**
+TBA. **Moderator: Miguel**
 
 ### April 10 2019
-TBA. **Moderator: Miguel**
+Denae Ford, Kristina Lustig, Jeremy Banks, and Chris Parnin. ["We Don't Do That Here": How Collaborative Editing with Mentors Improves Engagement in Social Q&A Communities](https://dl.acm.org/citation.cfm?id=3174182). In Proc. of CHI: Paper 608 (2018). **Moderator: Christian**
 
 ### April 3 2019
 René Just, Chris Parnin, Ian Drosos, Michael D. Ernst. [Comparing Developer-provided to User-provided Tests for Fault Localization and Automated Program Repair](https://dl.acm.org/citation.cfm?id=3213870). Proc. of ISSTA: 287-297 (2018). **Moderator: Chu-Pan**
