@@ -33,7 +33,7 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Jens**
 
 ### April 17 2019
-TBA. **Moderator: Miguel**
+John Toman and Dan Grossman. [Staccato: A Bug Finder for Dynamic Configuration Updates](http://drops.dagstuhl.de/opus/volltexte/2016/6118/). Proc. of ECOOP: 24:1--24:25 (2016). **Moderator: Miguel**
 
 ### April 10 2019
 Denae Ford, Kristina Lustig, Jeremy Banks, and Chris Parnin. ["We Don't Do That Here": How Collaborative Editing with Mentors Improves Engagement in Social Q&A Communities](https://dl.acm.org/citation.cfm?id=3174182). Proc. of CHI: Paper 608 (2018). **Moderator: Christian**
