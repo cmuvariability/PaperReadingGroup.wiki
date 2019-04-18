@@ -27,10 +27,10 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Gabriel**
 
 ### May 1 2019
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Jens**
 
 ### April 24 2019
-TBA. **Moderator: Jens**
+Mary Beth Kery, Bonnie E John, Patrick O’Flaherty, Amber Horvath, Brad A Myers. [Towards Effective Foraging by Data Scientists to Find Past Analysis Choices](https://marybethkery.com/projects/Verdant/Towards_effective_foraging_by_data_scientists.pdf). Proc. of CHI (2019). **Moderator: Shurui**
 
 ### April 17 2019
 John Toman and Dan Grossman. [Staccato: A Bug Finder for Dynamic Configuration Updates](http://drops.dagstuhl.de/opus/volltexte/2016/6118/). Proc. of ECOOP: 24:1--24:25 (2016). **Moderator: Miguel**
