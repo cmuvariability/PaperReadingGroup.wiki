@@ -23,11 +23,17 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### May 8 2019
+### May 22 2019
 TBA. **Moderator: Gabriel**
 
-### May 1 2019
+### May 15 2019
 TBA. **Moderator: Jens**
+
+### May 8 2019
+Vahid Garousi, Michael Felderer, and Mika V. Mäntylä. [The Need for Multivocal Literature Reviews in Software Engineering: Complementing Systematic Literature Reviews with Grey Literature](https://dl.acm.org/citation.cfm?id=2916008). Proc. of EASE: Article 26 (2016). **Moderator: Christian**
+
+### May 1 2019
+Ciera Jaspan, Matthew Jorde, Andrea Knight, Caitlin Sadowski, Edward K. Smith, Collin Winter, and Emerson Murphy-Hill. [Advantages and Disadvantages of a Monolithic Repository: A Case Study at Google](https://dl.acm.org/citation.cfm?id=3183550). Proc. of ICSE-SEIP: 225-234 (2018). **Moderator: Miguel**
 
 ### April 24 2019
 Mary Beth Kery, Bonnie E John, Patrick O’Flaherty, Amber Horvath, Brad A Myers. [Towards Effective Foraging by Data Scientists to Find Past Analysis Choices](https://marybethkery.com/projects/Verdant/Towards_effective_foraging_by_data_scientists.pdf). Proc. of CHI (2019). **Moderator: Shurui**
