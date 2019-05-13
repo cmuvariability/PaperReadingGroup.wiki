@@ -27,7 +27,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Gabriel**
 
 ### May 15 2019
-TBA. **Moderator: Jens**
+Pete Hodgson. [Feature Toggles (aka Feature Flags)](https://martinfowler.com/articles/feature-toggles.html). Blog post: https://martinfowler.com/articles/feature-toggles.html. **Moderator: Jens**
 
 ### May 8 2019
 Vahid Garousi, Michael Felderer, and Mika V. Mäntylä. [The Need for Multivocal Literature Reviews in Software Engineering: Complementing Systematic Literature Reviews with Grey Literature](https://dl.acm.org/citation.cfm?id=2916008). Proc. of EASE: Article 26 (2016). **Moderator: Christian**
