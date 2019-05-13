@@ -23,6 +23,18 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### June 19 2019
+TBA. **Moderator: TBD**
+
+### June 12 2019
+TBA. **Moderator: TBD**
+
+### June 5 2019
+TBA. **Moderator: Christian**
+
+### May 29 2019
+TBA. **Moderator: Shurui**
+
 ### May 22 2019
 TBA. **Moderator: Gabriel**
 
