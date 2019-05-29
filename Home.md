@@ -30,13 +30,7 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD**
 
 ### June 5 2019
-TBA. **Moderator: Christian**
-
-### May 29 2019
-TBA. **Moderator: Shurui**
-
-### May 22 2019
-TBA. **Moderator: Gabriel**
+Nicolas Bettenburg, Sascha Just, Adrian Schröter, Cathrin Weiss, Rahul Premraj, and Thomas Zimmermann. [What Makes a Good Bug Report?](https://dl.acm.org/citation.cfm?id=1453146). Proc. of FSE: 308-318 (2008). **Moderator: Christian**
 
 ### May 15 2019
 Pete Hodgson. [Feature Toggles (aka Feature Flags)](https://martinfowler.com/articles/feature-toggles.html). Blog post: https://martinfowler.com/articles/feature-toggles.html. **Moderator: Jens**
