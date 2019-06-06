@@ -23,11 +23,32 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### June 19 2019
+### August 7 2019
 TBA. **Moderator: TBD**
 
-### June 12 2019
+### July 31 2019
 TBA. **Moderator: TBD**
+
+### July 24 2019
+TBA. **Moderator: TBD**
+
+### July 17 2019
+TBA. **Moderator: TBD**
+
+### July 10 2019
+TBA. **Moderator: TBD**
+
+### July 03 2019
+TBA. **Moderator: TBD**
+
+### June 26 2019
+TBA. **Moderator: TBD**
+
+### June 19 2019
+TBA. **Moderator: Jens**
+
+### June 12 2019
+Saleema Amershi, Andrew Begel, Christian Bird, Rob DeLine, Harald Gall, Ece Kamar, Nachiappan Nagappan, Besmira Nushi, Thomas Zimmermann. [Software Engineering for Machine Learning: A Case Study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf). Proc. of ICSE-SEIP (2019). **Moderator: Shurui**
 
 ### June 5 2019
 Nicolas Bettenburg, Sascha Just, Adrian Schröter, Cathrin Weiss, Rahul Premraj, and Thomas Zimmermann. [What Makes a Good Bug Report?](https://dl.acm.org/citation.cfm?id=1453146). Proc. of FSE: 308-318 (2008). **Moderator: Christian**
