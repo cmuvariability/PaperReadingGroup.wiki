@@ -42,7 +42,7 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD**
 
 ### June 26 2019
-TBA. **Moderator: TBD**
+TBA. **Moderator: Gabriel**
 
 ### June 19 2019
 TBA. **Moderator: Jens**
