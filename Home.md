@@ -45,7 +45,7 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: Gabriel**
 
 ### June 19 2019
-TBA. **Moderator: Jens**
+Janet Siegmund, Norbert Siegmund, and Sven Apel. [Views on Internal and External Validity in Empirical Software Engineering](https://dl.acm.org/citation.cfm?id=2818759). Proc. of ICSE: 9-19 (2015). **Moderator: Jens**
 
 ### June 12 2019
 Saleema Amershi, Andrew Begel, Christian Bird, Rob DeLine, Harald Gall, Ece Kamar, Nachiappan Nagappan, Besmira Nushi, Thomas Zimmermann. [Software Engineering for Machine Learning: A Case Study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf). Proc. of ICSE-SEIP (2019). **Moderator: Shurui**
