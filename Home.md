@@ -42,7 +42,7 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD**
 
 ### June 26 2019
-TBA. **Moderator: Gabriel**
+Daniel M. German, Gregorio Robles, Germán Poo-Caamaño, Xin Yang, Hajimu Iida, and Katsuro Inoue. ["Was My Contribution Fairly Reviewed?": A Framework To Study The Perception Of Fairness In Modern Code Reviews](https://dl.acm.org/citation.cfm?id=3180155.3180217). Proc. of ICSE: 523-534 (2018). **Moderator: Naveen Raman**
 
 ### June 19 2019
 Janet Siegmund, Norbert Siegmund, and Sven Apel. [Views on Internal and External Validity in Empirical Software Engineering](https://dl.acm.org/citation.cfm?id=2818759). Proc. of ICSE: 9-19 (2015). **Moderator: Jens**
