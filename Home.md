@@ -13,7 +13,7 @@ The goals of the reading group are:
 
 The discussion is limited to one hour. The discussion is lead by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
-**Time and location: Wednesdays 11:00am in Wean 4220.**
+**Time and location: Tuesdays 11:00am in Wean 4220.**
 
 Organizer: Gabriel Ferreira (gferreir at cs dot cmu dot edu)
 
@@ -26,22 +26,22 @@ The archive of discussed papers can be found [[here|Archive]].
 ### August 7 2019
 TBA. **Moderator: TBD**
 
-### July 31 2019
+### July 30 2019
 TBA. **Moderator: TBD**
 
-### July 24 2019
+### July 23 2019
 TBA. **Moderator: TBD**
 
-### July 17 2019
+### July 16 2019 (GHC 6002)
+TBA. **Moderator: TBD ** (GHC 6002)
+
+### July 09 2019
 TBA. **Moderator: TBD**
 
-### July 10 2019
+### July 02 2019
 TBA. **Moderator: TBD**
 
-### July 03 2019
-TBA. **Moderator: TBD**
-
-### June 26 2019
+### June 25 2019
 Daniel M. German, Gregorio Robles, Germán Poo-Caamaño, Xin Yang, Hajimu Iida, and Katsuro Inoue. ["Was My Contribution Fairly Reviewed?": A Framework To Study The Perception Of Fairness In Modern Code Reviews](https://dl.acm.org/citation.cfm?id=3180155.3180217). Proc. of ICSE: 523-534 (2018). **Moderator: Naveen Raman**
 
 ### June 19 2019
