@@ -39,7 +39,7 @@ TBA. **Moderator: TBD ** (GHC 6002)
 TBA. **Moderator: TBD**
 
 ### July 02 2019
-TBA. **Moderator: TBD**
+Sule Anjomshoae, Amro Najjar, Davide Calvaresi, and Kary Främling. [Explainable Agents and Robots: Results from a Systematic Literature Review](https://dl.acm.org/citation.cfm?id=3331806). Proc. of AAMAS: 1078-1088 (2019). **Moderator: Sydney**
 
 ### June 25 2019
 Daniel M. German, Gregorio Robles, Germán Poo-Caamaño, Xin Yang, Hajimu Iida, and Katsuro Inoue. ["Was My Contribution Fairly Reviewed?": A Framework To Study The Perception Of Fairness In Modern Code Reviews](https://dl.acm.org/citation.cfm?id=3180155.3180217). Proc. of ICSE: 523-534 (2018). **Moderator: Naveen Raman**
