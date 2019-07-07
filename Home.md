@@ -36,7 +36,7 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD ** (GHC 6002)
 
 ### July 09 2019
-TBA. **Moderator: TBD**
+Orni Meerbaum-Salant, Michal Armoni, and Mordechai Ben-Ari. [Habits of Programming in Scratch](https://dl.acm.org/citation.cfm?id=1999796). Proc. of ITiCSE: 168-172 (2011). **Moderator: Annika**
 
 ### July 02 2019
 Sule Anjomshoae, Amro Najjar, Davide Calvaresi, and Kary Främling. [Explainable Agents and Robots: Results from a Systematic Literature Review](https://dl.acm.org/citation.cfm?id=3331806). Proc. of AAMAS: 1078-1088 (2019). **Moderator: Sydney**
