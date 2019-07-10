@@ -32,8 +32,8 @@ TBA. **Moderator: TBD**
 ### July 23 2019
 TBA. **Moderator: TBD**
 
-### July 16 2019 (GHC 6002)
-TBA. **Moderator: TBD ** (GHC 6002)
+### July 16 2019 
+Sandeep Krishnamurthy, Arvind K. Tripathi. [Monetary Donations To An Open Source Software Platform](https://www.sciencedirect.com/science/article/pii/S0048733308002758). Research Policy, 38(2): 404-414 (2009). **Moderator: Cassandra ** (GHC 6002)
 
 ### July 09 2019
 Orni Meerbaum-Salant, Michal Armoni, and Mordechai Ben-Ari. [Habits of Programming in Scratch](https://dl.acm.org/citation.cfm?id=1999796). Proc. of ITiCSE: 168-172 (2011). **Moderator: Annika**
