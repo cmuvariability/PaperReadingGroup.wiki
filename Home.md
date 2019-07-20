@@ -30,7 +30,7 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD**
 
 ### July 23 2019
-TBA. **Moderator: TBD**
+Joseph Simmons, Leif D. Nelson, and Uri Simonsohn. [False-positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant](https://journals.sagepub.com/doi/pdf/10.1177/0956797611417632). Psychological Science, 20: 1-8 (2011). **Moderator: Ben**
 
 ### July 16 2019 (GHC 6002)
 Sandeep Krishnamurthy, Arvind K. Tripathi. [Monetary Donations To An Open Source Software Platform](https://www.sciencedirect.com/science/article/pii/S0048733308002758). Research Policy, 38(2): 404-414 (2009). **Moderator: Cassandra** 
