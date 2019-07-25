@@ -27,7 +27,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: TBD**
 
 ### July 30 2019
-TBA. **Moderator: TBD**
+Frank DeRemer and Hans Kron. [Programming-in-the Large versus Programming-in-the-small](https://dl.acm.org/citation.cfm?id=808431). Proc. of the International Conference on Reliable Software: 114-121 (1975). **Moderator: Gabriel**
 
 ### July 23 2019
 Joseph Simmons, Leif D. Nelson, and Uri Simonsohn. [False-positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant](https://journals.sagepub.com/doi/pdf/10.1177/0956797611417632). Psychological Science, 20: 1-8 (2011). **Moderator: Ben**
