@@ -23,8 +23,23 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### August 7 2019
-TBA. **Moderator: TBD**
+### October 7 2019
+TBA. **Moderator: Gabriel**
+
+### September 30 2019
+TBA. **Moderator: Jens**
+
+### September 23 2019
+TBA. **Moderator: Shurui**
+
+### September 16 2019
+TBA. **Moderator: Christian**
+
+### September 9 2019
+TBA. **Moderator: Miguel**
+
+### September 2 2019
+TBA. **Moderator: Chu-Pan**
 
 ### July 30 2019
 Frank DeRemer and Hans Kron. [Programming-in-the Large versus Programming-in-the-small](https://dl.acm.org/citation.cfm?id=808431). Proc. of the International Conference on Reliable Software: 114-121 (1975). **Moderator: Gabriel**
