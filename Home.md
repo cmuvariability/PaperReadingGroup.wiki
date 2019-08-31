@@ -39,7 +39,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Miguel**
 
 ### September 2 2019
-TBA. **Moderator: Chu-Pan**
+René Just, Bob Kurtz, and Paul Ammann. [Inferring Mutant Utility from Program Context](https://dl.acm.org/citation.cfm?doid=3092703.3092732). Proc. of ISSTA: 284-294 (2017). **Moderator: Chu-Pan**
 
 ### July 30 2019
 Frank DeRemer and Hans Kron. [Programming-in-the Large versus Programming-in-the-small](https://dl.acm.org/citation.cfm?id=808431). Proc. of the International Conference on Reliable Software: 114-121 (1975). **Moderator: Gabriel**
