@@ -23,20 +23,20 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### October 7 2019
+### October 14 2019
 TBA. **Moderator: Gabriel**
 
-### September 30 2019
+### October 7 2019
 TBA. **Moderator: Jens**
 
-### September 23 2019
+### September 30 2019
 TBA. **Moderator: Shurui**
 
-### September 16 2019
+### September 23 2019
 TBA. **Moderator: Christian**
 
-### September 9 2019
-TBA. **Moderator: Miguel**
+### September 16 2019
+Tianyin Xu. [Configuration Testing: Testing Configuration Values Together with Code Logic](https://arxiv.org/abs/1905.12195). arXiv preprint arXiv:1905.12195 (2019). **Moderator: Miguel**
 
 ### September 2 2019
 René Just, Bob Kurtz, and Paul Ammann. [Inferring Mutant Utility from Program Context](https://dl.acm.org/citation.cfm?doid=3092703.3092732). Proc. of ISSTA: 284-294 (2017). **Moderator: Chu-Pan**
