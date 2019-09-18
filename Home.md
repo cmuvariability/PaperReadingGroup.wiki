@@ -33,7 +33,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Christian**
 
 ### September 23 2019
-TBA. **Moderator: Shurui**
+Zhiyuan Wan, Xin Xia, David Lo, and Gail C. Murphy. [How does Machine Learning Change Software Development Practices?](https://ieeexplore.ieee.org/document/8812912). IEEE Transactions on Software Engineering, Early Access (2019). **Moderator: Shurui**
 
 ### September 16 2019
 Tianyin Xu. [Configuration Testing: Testing Configuration Values Together with Code Logic](https://arxiv.org/abs/1905.12195). arXiv preprint arXiv:1905.12195 (2019). **Moderator: Miguel**
