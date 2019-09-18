@@ -30,10 +30,10 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Jens**
 
 ### September 30 2019
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Christian**
 
 ### September 23 2019
-TBA. **Moderator: Christian**
+TBA. **Moderator: Shurui**
 
 ### September 16 2019
 Tianyin Xu. [Configuration Testing: Testing Configuration Values Together with Code Logic](https://arxiv.org/abs/1905.12195). arXiv preprint arXiv:1905.12195 (2019). **Moderator: Miguel**
