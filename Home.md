@@ -30,7 +30,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Jens**
 
 ### September 30 2019
-TBA. **Moderator: Christian**
+Marwan Abi-Antoun and Jeffrey M. Barnes. [Analyzing Security Architectures](https://dl.acm.org/citation.cfm?id=1858996.1859001). Proc. of ASE: 3-12 (2010). **Moderator: Christian**
 
 ### September 23 2019
 Zhiyuan Wan, Xin Xia, David Lo, and Gail C. Murphy. [How does Machine Learning Change Software Development Practices?](https://ieeexplore.ieee.org/document/8812912). IEEE Transactions on Software Engineering, Early Access (2019). **Moderator: Shurui**
