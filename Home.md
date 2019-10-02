@@ -23,11 +23,26 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### November 18 2019
+TBA. **Moderator: Jens**
+
+### November 11 2019
+TBA. **Moderator: Christian**
+
+### November 4 2019
+TBA. **Moderator: Shurui**
+
+### October 28 2019
+TBA. **Moderator: Miguel**
+
+### October 21 2019
+TBA. **Moderator: Chu-Pan**
+
 ### October 14 2019
 TBA. **Moderator: Gabriel**
 
 ### October 7 2019
-TBA. **Moderator: Jens**
+Bryan Muscedere, Robert Hackman, Davood Anbarnam, Joanne Atlee, Ian Davis and Michael Godfrey,. [Detecting Feature-Interaction Symptoms in Automotive Software using Lightweight Analysis](https://ieeexplore.ieee.org/document/8668042). Proc. of SANER: 175-185 (2019). **Moderator: Jens**
 
 ### September 30 2019
 Marwan Abi-Antoun and Jeffrey M. Barnes. [Analyzing Security Architectures](https://dl.acm.org/citation.cfm?id=1858996.1859001). Proc. of ASE: 3-12 (2010). **Moderator: Christian**
