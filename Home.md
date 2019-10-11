@@ -23,23 +23,26 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### November 18 2019
+### November 25 2019
 TBA. **Moderator: Jens**
 
-### November 11 2019
+### November 18 2019
 TBA. **Moderator: Christian**
 
-### November 4 2019
+### November 11 2019
 TBA. **Moderator: Shurui**
 
-### October 28 2019
+### November 4 2019
 TBA. **Moderator: Miguel**
 
-### October 21 2019
+### October 28 2019
 TBA. **Moderator: Chu-Pan**
 
-### October 14 2019
+### October 21 2019
 TBA. **Moderator: Gabriel**
+
+### October 14 2019
+TBA. **Moderator: Wesley**
 
 ### October 7 2019
 Bryan Muscedere, Robert Hackman, Davood Anbarnam, Joanne Atlee, Ian Davis and Michael Godfrey,. [Detecting Feature-Interaction Symptoms in Automotive Software using Lightweight Analysis](https://ieeexplore.ieee.org/document/8668042). Proc. of SANER: 175-185 (2019). **Moderator: Jens**
