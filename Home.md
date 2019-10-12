@@ -42,7 +42,7 @@ TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Gabriel**
 
 ### October 14 2019
-TBA. **Moderator: Wesley**
+Phu H. Nguyen, Hui Song, Franck Chauvel, Roy Muller, Seref Boyar, and Erik Levin. [Using Microservices for Non-Intrusive Customization of Multi-Tenant SaaS](https://dl.acm.org/citation.cfm?id=3340452&dl=ACM&coll=DL). Proc. of ESEC/FSE, Industry Track: 905-915 (2019). **Moderator: Wesley**
 
 ### October 7 2019
 Bryan Muscedere, Robert Hackman, Davood Anbarnam, Joanne Atlee, Ian Davis and Michael Godfrey,. [Detecting Feature-Interaction Symptoms in Automotive Software using Lightweight Analysis](https://ieeexplore.ieee.org/document/8668042). Proc. of SANER: 175-185 (2019). **Moderator: Jens**
