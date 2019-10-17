@@ -39,7 +39,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Chu-Pan**
 
 ### October 21 2019
-TBA. **Moderator: Gabriel**
+Jeffrey L. Jenkins, Bonnie Brinton Anderson, Anthony Vance, C. Brock Kirwan, David Eargle. [More Harm Than Good? How Messages That Interrupt Can Make Us Vulnerable](https://doi.org/10.1287/isre.2016.0644). Information Systems Research, 27(4): 880–896 (2016).  **Moderator: Gabriel**
 
 ### October 14 2019
 Phu H. Nguyen, Hui Song, Franck Chauvel, Roy Muller, Seref Boyar, and Erik Levin. [Using Microservices for Non-Intrusive Customization of Multi-Tenant SaaS](https://dl.acm.org/citation.cfm?id=3340452&dl=ACM&coll=DL). Proc. of ESEC/FSE, Industry Track: 905-915 (2019). **Moderator: Wesley**
