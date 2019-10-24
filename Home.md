@@ -30,13 +30,13 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Christian**
 
 ### November 11 2019
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Chu-Pan**
 
 ### November 4 2019
 TBA. **Moderator: Miguel**
 
 ### October 28 2019
-TBA. **Moderator: Chu-Pan**
+Andrew Head, Fred Hohman, Titus Barik, Steven M. Drucker, and Robert DeLine. [Managing Messes in Computational Notebooks](https://dl.acm.org/citation.cfm?id=3300500). Proc. of CHI: paper 270 (2019). **Moderator: Shurui**
 
 ### October 21 2019
 Jeffrey L. Jenkins, Bonnie Brinton Anderson, Anthony Vance, C. Brock Kirwan, David Eargle. [More Harm Than Good? How Messages That Interrupt Can Make Us Vulnerable](https://doi.org/10.1287/isre.2016.0644). Information Systems Research, 27(4): 880–896 (2016).  **Moderator: Gabriel**
