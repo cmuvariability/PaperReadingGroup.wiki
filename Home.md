@@ -33,7 +33,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Chu-Pan**
 
 ### November 4 2019
-TBA. **Moderator: Miguel**
+John Ousterhout. [Always Measure One Level Deeper](https://dl.acm.org/citation.cfm?id=3213770). Commun. ACM, 61(7): 74-83 (2018). **Moderator: Miguel**
 
 ### October 28 2019
 Andrew Head, Fred Hohman, Titus Barik, Steven M. Drucker, and Robert DeLine. [Managing Messes in Computational Notebooks](https://dl.acm.org/citation.cfm?id=3300500). Proc. of CHI: paper 270 (2019). **Moderator: Shurui**
