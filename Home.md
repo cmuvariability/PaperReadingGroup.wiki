@@ -30,7 +30,7 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Christian**
 
 ### November 11 2019
-TBA. **Moderator: Chu-Pan**
+Ming Wen, Junjie Chen, Rongxin Wu, Dan Hao and Shing-Chi Cheung. [Context-Aware Patch Generation for Better Automated Program Repair](https://ieeexplore.ieee.org/document/8453055). Proc. of ICSE: 1-11 (2018). **Moderator: Chu-Pan**
 
 ### November 4 2019
 John Ousterhout. [Always Measure One Level Deeper](https://dl.acm.org/citation.cfm?id=3213770). Commun. ACM, 61(7): 74-83 (2018). **Moderator: Miguel**
