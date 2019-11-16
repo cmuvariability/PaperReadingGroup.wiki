@@ -27,7 +27,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: Jens**
 
 ### November 18 2019
-James Somers. [The Scientific Paper Is Obsolete](https://cacm.acm.org/opinion/articles/226698-the-scientific-paper-is-obsolete/fulltext). Commun. ACM (April 6, 2018) **Moderator: Gabriel**
+James Somers (The Atlantic). [The Scientific Paper Is Obsolete](https://cacm.acm.org/opinion/articles/226698-the-scientific-paper-is-obsolete/fulltext). Commun. ACM (April 6, 2018) **Moderator: Gabriel**
 
 ### November 11 2019
 Ming Wen, Junjie Chen, Rongxin Wu, Dan Hao and Shing-Chi Cheung. [Context-Aware Patch Generation for Better Automated Program Repair](https://ieeexplore.ieee.org/document/8453055). Proc. of ICSE: 1-11 (2018). **Moderator: Chu-Pan**
