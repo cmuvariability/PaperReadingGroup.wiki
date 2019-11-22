@@ -23,8 +23,17 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### December 16 2019
+TBD. **Moderator: Miguel**
+
+### December 9 2019
+TBD. **Moderator: Shurui**
+
+### December 2 2019
+TBD. **Moderator: Christian**
+
 ### November 25 2019
-TBA. **Moderator: Jens**
+Diane Tang, Ashish Agarwal, Deirdre O'Brien, and Mike Meyer. [Overlapping Experiment Infrastructure: More, Better, Faster Experimentation](https://dl.acm.org/citation.cfm?id=1835810). Proc. of SIGKDD: 17-26 (2010). **Moderator: Jens**
 
 ### November 18 2019
 James Somers (The Atlantic). [The Scientific Paper Is Obsolete](https://cacm.acm.org/opinion/articles/226698-the-scientific-paper-is-obsolete/fulltext). Commun. ACM (2018). **Moderator: Gabriel**
