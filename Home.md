@@ -30,7 +30,7 @@ TBD. **Moderator: Miguel**
 TBD. **Moderator: Shurui**
 
 ### December 2 2019
-TBD. **Moderator: Christian**
+Cynthia Rudin. [Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead](https://arxiv.org/abs/1811.10154). Nature Machine Intelligence, 1: 206–215 (2019). **Moderator: Christian**
 
 ### November 25 2019
 Diane Tang, Ashish Agarwal, Deirdre O'Brien, and Mike Meyer. [Overlapping Experiment Infrastructure: More, Better, Faster Experimentation](https://dl.acm.org/citation.cfm?id=1835810). Proc. of SIGKDD: 17-26 (2010). **Moderator: Jens**
