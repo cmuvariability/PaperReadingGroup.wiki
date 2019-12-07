@@ -27,7 +27,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBD. **Moderator: Miguel**
 
 ### December 9 2019
-TBD. **Moderator: Shurui**
+Andreas Vogelsang and Markus Borg. [Requirements Engineering for Machine Learning: Perspectives from Data Scientists](https://arxiv.org/abs/1908.04674). Proc. of AIRE (2019). **Moderator: Shurui**
 
 ### December 2 2019
 Cynthia Rudin. [Stop Explaining Black Box Machine Learning Models for High Stakes Decisions and Use Interpretable Models Instead](https://arxiv.org/abs/1811.10154). Nature Machine Intelligence, 1: 206–215 (2019). **Moderator: Christian**
