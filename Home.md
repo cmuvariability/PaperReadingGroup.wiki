@@ -23,8 +23,11 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### TBD
+[IntelliMerge: A Refactoring-aware Software Merging Technique](https://dl.acm.org/citation.cfm?id=3360596). Proc. of OOPSLA, 3(170): 170:1--170:28 (2019). **Moderator: Shurui**
+
 ### December 16 2019
-TBD. **Moderator: Miguel**
+Huong Ha and Hongyu Zhang. [Performance-Influence Model for Highly Configurable Software with Fourier Learning and Lasso Regression](https://ieeexplore.ieee.org/abstract/document/8919029). Proc. of ICSME: 470-480 (2019). **Moderator: Miguel**
 
 ### December 9 2019
 Andreas Vogelsang and Markus Borg. [Requirements Engineering for Machine Learning: Perspectives from Data Scientists](https://arxiv.org/abs/1908.04674). Proc. of AIRE (2019). **Moderator: Shurui**
