@@ -23,7 +23,22 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### Jan 15th
+### February 19 2020
+TBA. **Moderator: Miguel**
+
+### February 12 2020
+TBA. **Moderator: Gabriel**
+
+### February 05 2020
+TBA. **Moderator: Christian**
+
+### January 29 2020
+TBA. **Moderator: Chu-Pan**
+
+### January 22 2020
+TBA. **Moderator: Jens**
+
+### January 15 2020
 [IntelliMerge: A Refactoring-aware Software Merging Technique](https://dl.acm.org/citation.cfm?id=3360596). Proc. of OOPSLA, 3(170): 170:1--170:28 (2019). **Moderator: Shurui**
 
 ## Suggestions for future readings
