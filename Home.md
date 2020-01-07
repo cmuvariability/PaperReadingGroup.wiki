@@ -41,7 +41,7 @@ TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Jens**
 
 ### January 15 2020
-[IntelliMerge: A Refactoring-aware Software Merging Technique](https://dl.acm.org/citation.cfm?id=3360596). Proc. of OOPSLA, 3(170): 170:1--170:28 (2019). **Moderator: Shurui**
+Bo Shen, Wei Zhang, Hayana Zhao, Guangtai Liang, Zhi Jin, and Qianxiang Wang. [IntelliMerge: A Refactoring-aware Software Merging Technique](https://dl.acm.org/citation.cfm?id=3360596). Proc. of OOPSLA, 3(170): 170:1--170:28 (2019). **Moderator: Shurui**
 
 ## Suggestions for future readings
 
