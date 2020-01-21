@@ -26,7 +26,7 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### February 19 2020
-TBA. **Moderator: Miguel**
+TBA. **Moderator: Jens**
 
 ### February 12 2020
 TBA. **Moderator: Gabriel**
@@ -38,7 +38,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Chu-Pan**
 
 ### January 22 2020
-TBA. **Moderator: Jens**
+Dongjie He, Haofeng Li, Lei Wan, Haining Meng, Hengjie Zheng, Jie Liu, Shuangwei Hu, Lian Li, Jingling Xue. [Performance-Boosting Sparsification of the IFDS Algorithm with Applications to Taint Analysis](https://ieeexplore.ieee.org/document/8952383). Proc. of ASE: 267-279 (2019). **Moderator: Miguel**
 
 ### January 15 2020
 Bo Shen, Wei Zhang, Hayana Zhao, Guangtai Liang, Zhi Jin, and Qianxiang Wang. [IntelliMerge: A Refactoring-aware Software Merging Technique](https://dl.acm.org/citation.cfm?id=3360596). Proc. of OOPSLA, 3(170): 170:1--170:28 (2019). **Moderator: Shurui**
