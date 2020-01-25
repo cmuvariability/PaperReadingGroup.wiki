@@ -32,10 +32,10 @@ TBA. **Moderator: Jens**
 TBA. **Moderator: Gabriel**
 
 ### February 05 2020
-TBA. **Moderator: Christian**
+TBA. **Moderator: Chu-Pan**
 
 ### January 29 2020
-TBA. **Moderator: Chu-Pan**
+Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. [Semantically Equivalent Adversarial Rules for Debugging NLP Models](https://www.aclweb.org/anthology/P18-1079/). Proc. of ACL: 856–865 (2018). **Moderator: Christian**
 
 ### January 22 2020
 Dongjie He, Haofeng Li, Lei Wan, Haining Meng, Hengjie Zheng, Jie Liu, Shuangwei Hu, Lian Li, Jingling Xue. [Performance-Boosting Sparsification of the IFDS Algorithm with Applications to Taint Analysis](https://ieeexplore.ieee.org/document/8952383). Proc. of ASE: 267-279 (2019). **Moderator: Miguel**
