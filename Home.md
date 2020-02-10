@@ -25,14 +25,14 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### February 19 2020
+### February 26 2020
 TBA. **Moderator: Jens**
 
-### February 12 2020
-TBA. **Moderator: Gabriel**
-
-### February 05 2020
+### February 19 2020
 TBA. **Moderator: Chu-Pan**
+
+### February 12 2020
+Katherine Hough, Gebrehiwet Welearegai, Christian Hammer and Jonathan Bell. [Revealing Injection Vulnerabilities by Leveraging Existing Tests](#). Proc. of ICSE (2020). **Moderator: Gabriel**
 
 ### January 29 2020
 Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. [Semantically Equivalent Adversarial Rules for Debugging NLP Models](https://www.aclweb.org/anthology/P18-1079/). Proc. of ACL: 856–865 (2018). **Moderator: Christian**
