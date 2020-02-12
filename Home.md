@@ -15,7 +15,8 @@ The discussion is limited to one hour. The discussion is lead by a moderator, wh
 
 
 **Time and location: Wednesdays 11:00am in NSH 4201.**
-**Exceptions: April 1st (GHC 8115), June 3rd (GHC 8115)
+
+**Exceptions: April 1st (GHC 8115), June 3rd (GHC 8115)**
 
 Organizer: Gabriel Ferreira (gferreir at cs dot cmu dot edu)
 
