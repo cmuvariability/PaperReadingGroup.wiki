@@ -26,8 +26,24 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### February 26 2020
+### April 01 2020
+TBA. **Moderator: Chu-Pan**
+
+### March 25 2020
+TBA. **Moderator: Gabriel**
+
+### March 18 2020
+TBA. **Moderator: Miguel**
+
+### March 11 2020
+TBA. **Moderator: Christian**
+
+### March 04 2020
 TBA. **Moderator: Jens**
+
+### February 26 2020
+Vincent J. Hellendoorn, Sebastian Proksch, Harald C. Gall, and Alberto Bacchelli. [When Code Completion Fails: A Case Study on Real-world Completions](https://dl.acm.org/doi/10.1109/ICSE.2019.00101). Proc. of ICSE: 960–970 (2019).
+TBA. **Moderator: Shurui**
 
 ### February 19 2020
 Brittany Johnson, Yuriy Brun, and Alexandra Meliou. [Causal Testing: Understanding Defects' Root Causes](https://people.cs.umass.edu/~brun/pubs/pubs/Johnson20icse.pdf). Proc. of ICSE (2020). **Moderator: Chu-Pan**
