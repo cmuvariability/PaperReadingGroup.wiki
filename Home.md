@@ -26,8 +26,8 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### April 01 2020
-TBA. **Moderator: Chu-Pan**
+### April 01 2020 
+TBA (GHC 8115). **Moderator: Chu-Pan**
 
 ### March 25 2020
 TBA. **Moderator: Gabriel**
@@ -36,10 +36,10 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Miguel**
 
 ### March 11 2020
-TBA. **Moderator: Christian**
+TBA. **Moderator: Jens**
 
 ### March 04 2020
-TBA. **Moderator: Jens**
+Rohan Padhye, Caroline Lemieux, Koushik Sen, Laurent Simon, and Hayawardh Vijayakumar. [FuzzFactory: Domain-specific Fuzzing with Waypoints](https://dl.acm.org/doi/10.1145/3360600). Proc. of OOPSLA, 3(174): 174:1--174:29 (2019). **Moderator: Christian**
 
 ### February 26 2020
 Vincent J. Hellendoorn, Sebastian Proksch, Harald C. Gall, and Alberto Bacchelli. [When Code Completion Fails: A Case Study on Real-world Completions](https://dl.acm.org/doi/10.1109/ICSE.2019.00101). Proc. of ICSE: 960–970 (2019). **Moderator: Shurui**
