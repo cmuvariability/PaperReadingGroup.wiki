@@ -36,7 +36,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Miguel**
 
 ### March 11 2020
-TBA. **Moderator: Jens**
+Muhammad Ali Gulzar, Shaghayegh Mardani, Madanlal Musuvathi, and Miryung Kim. [White-box Testing of Big Data Analytics with Complex User-defined Functions](https://dl.acm.org/doi/10.1145/3338906.3338953). Proc. of FSE: 290–301 (2019). **Moderator: Jens**
 
 ### March 04 2020
 Rohan Padhye, Caroline Lemieux, Koushik Sen, Laurent Simon, and Hayawardh Vijayakumar. [FuzzFactory: Domain-specific Fuzzing with Waypoints](https://dl.acm.org/doi/10.1145/3360600). Proc. of OOPSLA, 3(174): 174:1--174:29 (2019). **Moderator: Christian**
