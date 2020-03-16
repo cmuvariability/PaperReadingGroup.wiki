@@ -26,6 +26,24 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### May 11 2020 
+TBA. **Moderator: Christian**
+
+### May 06 2020 
+TBA. **Moderator: Chu-Pan**
+
+### April 29 2020 
+TBA. **Moderator: Gabriel**
+
+### April 22 2020 
+TBA. **Moderator: Miguel**
+
+### April 15 2020 
+TBA. **Moderator: Christian**
+
+### April 08 2020 
+TBA. **Moderator: Shurui**
+
 ### April 01 2020 
 TBA (GHC 8115). **Moderator: Chu-Pan**
 
@@ -33,7 +51,7 @@ TBA (GHC 8115). **Moderator: Chu-Pan**
 TBA. **Moderator: Gabriel**
 
 ### March 18 2020
-TBA. **Moderator: Miguel**
+Xin Zhang, Armando Solar-Lezama, and Rishabh Singh. [Interpreting Neural Network Judgments via Minimal, Stable, and Symbolic Corrections](https://dl.acm.org/doi/10.5555/3327345.3327396). Proc. of NIPS: 4879–4890 (2018). **Moderator: Miguel**
 
 ### March 11 2020
 Muhammad Ali Gulzar, Shaghayegh Mardani, Madanlal Musuvathi, and Miryung Kim. [White-box Testing of Big Data Analytics with Complex User-defined Functions](https://dl.acm.org/doi/10.1145/3338906.3338953). Proc. of FSE: 290–301 (2019). **Moderator: Jens**
