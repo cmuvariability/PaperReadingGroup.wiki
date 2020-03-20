@@ -48,7 +48,7 @@ TBA. **Moderator: Shurui**
 TBA (GHC 8115). **Moderator: Chu-Pan**
 
 ### March 25 2020
-TBA. **Moderator: Gabriel**
+Cristian-Alexandru Staicu, Martin Toldam Torp, Max Schäfer, Anders Møller and Michael Pradel. [Extracting Taint Specifications for JavaScript Libraries](https://cs.au.dk/~amoeller/papers/taser/paper.pdf). Proc. of ICSE (2020). **Moderator: Gabriel**
 
 ### March 18 2020
 Xin Zhang, Armando Solar-Lezama, and Rishabh Singh. [Interpreting Neural Network Judgments via Minimal, Stable, and Symbolic Corrections](https://dl.acm.org/doi/10.5555/3327345.3327396). Proc. of NIPS: 4879–4890 (2018). **Moderator: Miguel**
