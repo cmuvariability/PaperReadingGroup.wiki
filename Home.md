@@ -45,7 +45,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Shurui**
 
 ### April 01 2020 
-TBA (GHC 8115). **Moderator: Chu-Pan**
+Thomas Durieux, Fernanda Madeiral, Matias Martinez, and Rui Abreu. [Empirical Review of Java Program Repair Tools: A Large-scale Experiment on 2,141 Bugs and 23,551 Repair Attempts](https://dl.acm.org/doi/10.1145/3338906.3338911). Proc. of ESEC/FSE: 302–313 (2019). **Moderator: Chu-Pan**
 
 ### March 25 2020
 Cristian-Alexandru Staicu, Martin Toldam Torp, Max Schäfer, Anders Møller and Michael Pradel. [Extracting Taint Specifications for JavaScript Libraries](https://cs.au.dk/~amoeller/papers/taser/paper.pdf). Proc. of ICSE (2020). **Moderator: Gabriel**
