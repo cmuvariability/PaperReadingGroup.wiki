@@ -42,7 +42,7 @@ TBA. **Moderator: Miguel**
 TBA. **Moderator: Christian**
 
 ### April 08 2020 
-TBA. **Moderator: Shurui**
+Jingmei Hu, Jiwon Joung, Maia Jacobs, Margo I. Seltzer, and Krzysztof Gajos. [Improving Data Scientist Efficiency with Provenance](#). Proc. of ICSE (2020). **Moderator: Shurui**
 
 ### April 01 2020 
 Thomas Durieux, Fernanda Madeiral, Matias Martinez, and Rui Abreu. [Empirical Review of Java Program Repair Tools: A Large-scale Experiment on 2,141 Bugs and 23,551 Repair Attempts](https://dl.acm.org/doi/10.1145/3338906.3338911). Proc. of ESEC/FSE: 302–313 (2019). **Moderator: Chu-Pan**
