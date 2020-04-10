@@ -39,7 +39,7 @@ TBA. **Moderator: Gabriel**
 TBA. **Moderator: Miguel**
 
 ### April 15 2020 
-Chattopadhyay, Souti, Ishita Prasad, Austin Z. Henley, Anita Sarma, and Titus Barik. [What’s Wrong with Computational Notebooks? Pain Points, Needs, and Design Opportunities](https://web.eecs.utk.edu/~azh/pubs/Chattopadhyay2020CHI_NotebookPainpoints.pdf). Proc. of CHI (2020).. **Moderator: Christian**
+Chattopadhyay, Souti, Ishita Prasad, Austin Z. Henley, Anita Sarma, and Titus Barik. [What’s Wrong with Computational Notebooks? Pain Points, Needs, and Design Opportunities](https://web.eecs.utk.edu/~azh/pubs/Chattopadhyay2020CHI_NotebookPainpoints.pdf). Proc. of CHI (2020). **Moderator: Christian**
 
 ### April 08 2020 
 Jingmei Hu, Jiwon Joung, Maia Jacobs, Margo I. Seltzer, and Krzysztof Gajos. [Improving Data Scientist Efficiency with Provenance](#). Proc. of ICSE (2020). **Moderator: Shurui**
