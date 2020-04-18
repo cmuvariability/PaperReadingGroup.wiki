@@ -36,7 +36,7 @@ TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Gabriel**
 
 ### April 22 2020 
-TBA. **Moderator: Miguel**
+Mohammed Sayagh, Noureddine Kerzazi, Fabio Petrillo, Khalil Bennani, and Bram Adam. [What Should Your Run-Time Configuration Framework Do To Help Developers?](https://link.springer.com/article/10.1007/s10664-019-09790-x). Empir. Software. Eng., 25: 1259–1293 (2020). **Moderator: Miguel**
 
 ### April 15 2020 
 Chattopadhyay, Souti, Ishita Prasad, Austin Z. Henley, Anita Sarma, and Titus Barik. [What’s Wrong with Computational Notebooks? Pain Points, Needs, and Design Opportunities](https://web.eecs.utk.edu/~azh/pubs/Chattopadhyay2020CHI_NotebookPainpoints.pdf). Proc. of CHI (2020). **Moderator: Christian**
