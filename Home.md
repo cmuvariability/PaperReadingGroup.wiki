@@ -33,7 +33,7 @@ TBA. **Moderator: Christian**
 TBA. **Moderator: Chu-Pan**
 
 ### April 29 2020 
-TBA. **Moderator: Gabriel**
+Dirk van der Linden, Pauline Anthonysamy, Bashar Nuseibeh, Thein Tun, Marian Petre, Mark Levine, John Towse, Awais Rashid. [Schrödinger's Security: Opening the Box on App Developers' Security Rationale](https://eprints.lancs.ac.uk/id/eprint/141036/1/ICSE_20_Baseline.pdf). Proc. of ICSE (2020).  **Moderator: Gabriel**
 
 ### April 22 2020 
 Mohammed Sayagh, Noureddine Kerzazi, Fabio Petrillo, Khalil Bennani, and Bram Adam. [What Should Your Run-Time Configuration Framework Do To Help Developers?](https://link.springer.com/article/10.1007/s10664-019-09790-x). Empir. Software. Eng., 25: 1259–1293 (2020). **Moderator: Miguel**
