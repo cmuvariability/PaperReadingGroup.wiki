@@ -26,11 +26,17 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### May 11 2020 
+### May 25 2020 
+TBA. **Moderator: Miguel**
+
+### May 18 2020 
 TBA. **Moderator: Christian**
 
+### May 11 2020 
+TBA. **Moderator: Shurui**
+
 ### May 06 2020 
-TBA. **Moderator: Chu-Pan**
+Edward K. Smith, Earl T. Barr, Claire Le Goues, and Yuriy Brun. [Is The Cure Worse than The Disease? Overfitting in Automated Program Repair](https://dl.acm.org/doi/10.1145/2786805.2786825). Proc. of ESEC/FSE: 532–543 (2015). **Moderator: Chu-Pan**
 
 ### April 29 2020 
 Dirk van der Linden, Pauline Anthonysamy, Bashar Nuseibeh, Thein Tun, Marian Petre, Mark Levine, John Towse, Awais Rashid. [Schrödinger's Security: Opening the Box on App Developers' Security Rationale](https://eprints.lancs.ac.uk/id/eprint/141036/1/ICSE_20_Baseline.pdf). Proc. of ICSE (2020).  **Moderator: Gabriel**
