@@ -26,14 +26,20 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### May 25 2020 
-TBA. **Moderator: Miguel**
-
-### May 18 2020 
-TBA. **Moderator: Christian**
-
-### May 11 2020 
+### Jun 10 2020 
 TBA. **Moderator: Shurui**
+
+### Jun 03 2020 
+TBA. **Moderator: Chu-Pan*
+
+### May 27 2020 
+TBA. **Moderator: Gabriel**
+
+### May 20 2020 
+Alexander Ratner, Stephen H. Bach, Henry Ehrenberg, Jason Fries, Sen Wu, and Christopher Re. [Snorkel: Rapid Training Data Creation with Weak Supervision](https://dl.acm.org/doi/10.14778/3157794.3157797). VLDB Endowment, 11(3): 269-282 (2018) **Moderator: Christian**
+
+### May 13 2020 
+Weijie Zhou, Yue Zhao, Guoqiang Zhang, and Xipeng Shen. [HARP: Holistic Analysis for Refactoring Python-Based Analytics Programs](https://people.engr.ncsu.edu/xshen5/Publications/icse20.pdf). Proc. of ICSE (2020). **Moderator: Shurui**
 
 ### May 06 2020 
 Edward K. Smith, Earl T. Barr, Claire Le Goues, and Yuriy Brun. [Is The Cure Worse than The Disease? Overfitting in Automated Program Repair](https://dl.acm.org/doi/10.1145/2786805.2786825). Proc. of ESEC/FSE: 532–543 (2015). **Moderator: Chu-Pan**
