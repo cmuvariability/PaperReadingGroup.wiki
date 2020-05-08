@@ -36,7 +36,7 @@ TBA. **Moderator: Chu-Pan*
 TBA. **Moderator: Gabriel**
 
 ### May 20 2020 
-Alexander Ratner, Stephen H. Bach, Henry Ehrenberg, Jason Fries, Sen Wu, and Christopher Re. [Snorkel: Rapid Training Data Creation with Weak Supervision](https://dl.acm.org/doi/10.14778/3157794.3157797). VLDB Endowment, 11(3): 269-282 (2018) **Moderator: Christian**
+Alexander Ratner, Stephen H. Bach, Henry Ehrenberg, Jason Fries, Sen Wu, and Christopher Re. [Snorkel: Rapid Training Data Creation with Weak Supervision](https://dl.acm.org/doi/10.14778/3157794.3157797). VLDB Endowment, 11(3): 269-282 (2017) **Moderator: Christian**
 
 ### May 13 2020 
 Weijie Zhou, Yue Zhao, Guoqiang Zhang, and Xipeng Shen. [HARP: Holistic Analysis for Refactoring Python-Based Analytics Programs](https://people.engr.ncsu.edu/xshen5/Publications/icse20.pdf). Proc. of ICSE (2020). **Moderator: Shurui**
