@@ -36,7 +36,7 @@ TBA. **Moderator: Chu-Pan*
 TBA. **Moderator: Gabriel**
 
 ### May 20 2020 
-Alexander Ratner, Stephen H. Bach, Henry Ehrenberg, Jason Fries, Sen Wu, and Christopher Re. [Snorkel: Rapid Training Data Creation with Weak Supervision](https://dl.acm.org/doi/10.14778/3157794.3157797). VLDB Endowment, 11(3): 269-282 (2017) **Moderator: Christian**
+**Prog. Analysis w/ DATALOG** Salvatore Guarnieri and Benjamin Livshits. [GATEKEEPER: Mostly Static Enforcement of Security and Reliability Policies for JavaScript Code](https://www.usenix.org/legacy/events/sec09/tech/full_papers/guarnieri.pdf). Proc. of USENIX: 151–168 (2009).  **Moderator: Christian**
 
 ### May 13 2020 
 Weijie Zhou, Yue Zhao, Guoqiang Zhang, and Xipeng Shen. [HARP: Holistic Analysis for Refactoring Python-Based Analytics Programs](https://people.engr.ncsu.edu/xshen5/Publications/icse20.pdf). Proc. of ICSE (2020). **Moderator: Shurui**
@@ -93,13 +93,16 @@ Bo Shen, Wei Zhang, Hayana Zhao, Guangtai Liang, Zhi Jin, and Qianxiang Wang. [I
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
 
-Methods and about research
+# Methods and about research
  * Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel)
  * Grounded Theory in Software Engineering Research: A Critical Review and Guidelines (Stol, Ralph, Fitzgerald)
  * False-positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant. (Simmons, Nelson, Simonsohn)
  * Single versus Double Blind Reviewing at WSDM 2017 (Tomkins, Zhang, Heavlin)
 
-Product lines (in the broadest sense)
+# SE4AI
+Alexander Ratner, Stephen H. Bach, Henry Ehrenberg, Jason Fries, Sen Wu, and Christopher Re. [Snorkel: Rapid Training Data Creation with Weak Supervision](https://dl.acm.org/doi/10.14778/3157794.3157797). VLDB Endowment, 11(3): 269-282 (2017).
+
+# Product lines (in the broadest sense)
  * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
  * Feature oriented refactoring of legacy applications. Jia Liu, Don Batory and Christian Lengauer. Proc. of ICSE: 112—121 (2006)
  * Czarnecki, Krzysztof, and Michał Antkiewicz. "Mapping features to models: A template approach based on superimposed variants." In Generative Programming and Component Engineering, pp. 422-437. Springer Berlin Heidelberg, 2005.
@@ -109,7 +112,7 @@ Product lines (in the broadest sense)
  * Feature-Oriented Programming: A Fresh Look at Objects (Prehofer)
  * Evolution in Software Product Lines: Two Cases. (Svahnber, Bosch)
 
-DSLs and modularity
+# DSLs and modularity
  * Declaratively Programming the Mobile Web with Mobl (Hemmel, Visser)
  * something on mbeddr, e.g., Embedded Software Development with Projectional Language Workbechnes (Voelter)
  * Robert J. Walker, Shreya Rawal and Jonathan Sillito. Do crosscutting concerns cause modularity problems?. Proc. of ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering (FSE) (2012)
@@ -118,7 +121,7 @@ DSLs and modularity
  * Revisiting Information Hiding: Reflections on Classical and Nonclassical Modularity (Ostermann, Giarrusso, Kaestner, Rendel)
  * The Paradoxical Success of Aspect-Oriented Programming (Steimann)
 
-Software engineering and empirical studies
+# Software engineering and empirical studies
  * Ksplice: Automatic Rebootless Kernel Updates (Arnold, Kaashoek)
  * A Degree-of-Knowledge Model to Capture Source Code Familiarity (Fritz, Ou, Murphy, Murphy-Hill)
  * Hipikat: Recommending Pertinent Software Development Artifacts (Cubranic, Murphy)
