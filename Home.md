@@ -33,7 +33,7 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Chu-Pan*
 
 ### May 27 2020 
-TBA. **Moderator: Gabriel**
+Mark Weiser. [Program Slicing](https://ieeexplore.ieee.org/abstract/document/5010248). TSE, SE-10(4): 352-357 (1984). **Moderator: Gabriel**
 
 ### May 20 2020 
 **Prog. Analysis w/ DATALOG** Salvatore Guarnieri and Benjamin Livshits. [GATEKEEPER: Mostly Static Enforcement of Security and Reliability Policies for JavaScript Code](https://www.usenix.org/legacy/events/sec09/tech/full_papers/guarnieri.pdf). Proc. of USENIX: 151–168 (2009).  **Moderator: Christian**
