@@ -27,10 +27,10 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Jun 10 2020 
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Chu-Pan**
 
 ### Jun 03 2020 
-TBA. **Moderator: Chu-Pan*
+Andrew Head, Fred Hohman, Titus Barik, Steven M. Drucker, and Robert DeLine. [Managing Messes in Computational Notebooks](https://dl.acm.org/doi/10.1145/3290605.3300500). Proc. of CHI: paper 270, 1–12 (2019). **Moderator: Shurui**
 
 ### May 27 2020 
 Mark Weiser. [Program Slicing](https://ieeexplore.ieee.org/abstract/document/5010248). TSE, SE-10(4): 352-357 (1984). **Moderator: Gabriel**
