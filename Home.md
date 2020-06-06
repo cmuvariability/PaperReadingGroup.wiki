@@ -27,7 +27,7 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Jun 10 2020 
-TBA. **Moderator: Chu-Pan**
+Rishabh Singh, Sumit Gulwani, and Armando Solar-Lezama. [Automated Feedback Generation for Introductory Programming Assignments](https://dl.acm.org/doi/10.1145/2491956.2462195). Proc. of PLDI: 15–26 (2013). **Moderator: Chu-Pan**
 
 ### Jun 03 2020 
 Andrew Head, Fred Hohman, Titus Barik, Steven M. Drucker, and Robert DeLine. [Managing Messes in Computational Notebooks](https://dl.acm.org/doi/10.1145/3290605.3300500). Proc. of CHI: paper 270, 1–12 (2019). **Moderator: Shurui**
