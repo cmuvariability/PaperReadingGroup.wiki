@@ -26,6 +26,9 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Jun 24 2020 
+Carolyn D. Egelman, Emerson Murphy-Hill, Elizabeth Kammer, Margaret Morrow Hodges, Collin Green, Ciera Jaspan, James Lin. [Predicting Developers' Negative Feelings about Code Review](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/7ac08fa960dfe10561c1f5953419a0c945279faa.pdf). Proc. of ICSE: 1-12 (2020). **Moderator: Sophie**
+
 ### Jun 10 2020 
 Rishabh Singh, Sumit Gulwani, and Armando Solar-Lezama. [Automated Feedback Generation for Introductory Programming Assignments](https://dl.acm.org/doi/10.1145/2491956.2462195). Proc. of PLDI: 15–26 (2013). **Moderator: Chu-Pan**
 
