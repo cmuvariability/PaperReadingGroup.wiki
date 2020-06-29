@@ -26,6 +26,9 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Jul 01 2020
+Marwan Abi-Antoun and Jeffrey M. Barnes. [Analyzing Security Architectures](https://www.cs.cmu.edu/afs/cs.cmu.edu/Web/People/jmbarnes/papers/ase10.pdf). Proc. of ASE: 3–12 (2010). **Moderator: Mehal**
+
 ### Jun 24 2020 
 Carolyn D. Egelman, Emerson Murphy-Hill, Elizabeth Kammer, Margaret Morrow Hodges, Collin Green, Ciera Jaspan, James Lin. [Predicting Developers' Negative Feelings about Code Review](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/7ac08fa960dfe10561c1f5953419a0c945279faa.pdf). Proc. of ICSE: 1-12 (2020). **Moderator: Sophie**
 
