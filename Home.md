@@ -26,6 +26,21 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Aug 05 2020
+TBA. ** Moderator: TBD **
+
+### Jul 29 2020
+TBA. ** Moderator: TBD **
+
+### Jul 22 2020
+TBA. ** Moderator: TBD **
+
+### Jul 15 2020
+TBA. ** Moderator: TBD **
+
+### Jul 08 2020
+James C. King. [Symbolic Execution and Program Testing](https://dl.acm.org/doi/10.1145/360248.360252). CACM, 19, 7: 385–394 (1976). **Moderator: Madison**
+
 ### Jul 01 2020
 Marwan Abi-Antoun and Jeffrey M. Barnes. [Analyzing Security Architectures](https://www.cs.cmu.edu/afs/cs.cmu.edu/Web/People/jmbarnes/papers/ase10.pdf). Proc. of ASE: 3–12 (2010). **Moderator: Mehal**
 
