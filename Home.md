@@ -36,7 +36,7 @@ TBA. ** Moderator: TBD **
 TBA. ** Moderator: TBD **
 
 ### Jul 15 2020
-Lingfeng Bao, Xin Xia, David Lo, and Gail C. Murphy. [A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects](https://ieeexplore.ieee.org/abstract/document/8721092). TSE (2019). ** Moderator: Hannah **
+Lingfeng Bao, Xin Xia, David Lo, and Gail C. Murphy. [A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects](https://ieeexplore.ieee.org/abstract/document/8721092). TSE (2019). **Moderator: Hannah**
 
 ### Jul 08 2020
 James C. King. [Symbolic Execution and Program Testing](https://dl.acm.org/doi/10.1145/360248.360252). CACM, 19, 7: 385–394 (1976). **Moderator: Madison**
