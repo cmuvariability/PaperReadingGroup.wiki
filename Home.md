@@ -30,10 +30,10 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. ** Moderator: TBD **
 
 ### Jul 29 2020
-TBA. ** Moderator: TBD **
+TBA. ** Moderator: Jerry **
 
 ### Jul 22 2020
-TBA. ** Moderator: TBD **
+Yingfei Xiong, Xinyuan Liu, Muhan Zeng, Lu Zhang, and Gang Huang. [Identifying Patch Correctness in Test-based Program Repair](https://dl.acm.org/doi/10.1145/3180155.3180182). Proc. of ICSE: 789–799 (2018). **Moderator: Priscila**
 
 ### Jul 15 2020
 Lingfeng Bao, Xin Xia, David Lo, and Gail C. Murphy. [A Large Scale Study of Long-Time Contributor Prediction for GitHub Projects](https://ieeexplore.ieee.org/abstract/document/8721092). TSE (2019). **Moderator: Hannah**
