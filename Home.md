@@ -27,10 +27,10 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Aug 05 2020
-TBA. ** Moderator: TBD **
+TBA. **Moderator: TBD**
 
 ### Jul 29 2020
-TBA. ** Moderator: Jerry **
+Ian Drosos, Titus Barik, Philip J. Guo, Robert DeLine, and Sumit Gulwani. [Wrex: A Unified Programming-by-Example Interaction for Synthesizing Readable Code for Data Scientists](https://dl.acm.org/doi/abs/10.1145/3313831.3376442). Proc. of CHI: 1–12 (2020). **Moderator: Jerry**
 
 ### Jul 22 2020
 Yingfei Xiong, Xinyuan Liu, Muhan Zeng, Lu Zhang, and Gang Huang. [Identifying Patch Correctness in Test-based Program Repair](https://dl.acm.org/doi/10.1145/3180155.3180182). Proc. of ICSE: 789–799 (2018). **Moderator: Priscila**
