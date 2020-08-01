@@ -36,7 +36,7 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD**
 
 ### Aug 05 2020
-Thomas D. LaToza and Brad A. Myers. [Developers Ask Reachability Questions](https://dl.acm.org/doi/10.1145/1806799.1806829). In Proc. of  ICSE: 185–194 (2010). **Moderator: Chenyang**
+Thomas D. LaToza and Brad A. Myers. [Developers Ask Reachability Questions](https://dl.acm.org/doi/10.1145/1806799.1806829). Proc. of  ICSE: 185–194 (2010). **Moderator: Chenyang**
 
 ### Jul 29 2020
 Ian Drosos, Titus Barik, Philip J. Guo, Robert DeLine, and Sumit Gulwani. [Wrex: A Unified Programming-by-Example Interaction for Synthesizing Readable Code for Data Scientists](https://dl.acm.org/doi/abs/10.1145/3313831.3376442). Proc. of CHI: 1–12 (2020). **Moderator: Jerry**
