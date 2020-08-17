@@ -30,10 +30,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBA. **Moderator: TBD**
 
 ### Aug 19 2020
-TBA. **Moderator: TBD**
-
-### Aug 12 2020
-TBA. **Moderator: TBD**
+Hala Assal and Sonia Chiasson. [“Think secure from the beginning”: A Survey with Software Developers](https://dl.acm.org/doi/10.1145/3290605.3300519). Proc. of CHI: 289, 1–13 (2019). **Moderator: Gabriel**
 
 ### Aug 05 2020
 Thomas D. LaToza and Brad A. Myers. [Developers Ask Reachability Questions](https://dl.acm.org/doi/10.1145/1806799.1806829). Proc. of  ICSE: 185–194 (2010). **Moderator: Chenyang**
