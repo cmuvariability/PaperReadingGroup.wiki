@@ -26,8 +26,23 @@ Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### Aug 26 2020
+### Sep 30 2020
 TBA. **Moderator: TBD**
+
+### Sep 23 2020
+TBA. **Moderator: TBD**
+
+### Sep 16 2020
+TBA. **Moderator: TBD**
+
+### Sep 09 2020
+TBA. **Moderator: TBD**
+
+### Sep 02 2020
+TBA. **Moderator: TBD**
+
+### Aug 26 2020
+Fotis Psallidas, Yiwen Zhu, Bojan Karlas, Matteo Interlandi, Avrilia Floratou, Konstantinos Karanasos, Wentao Wu, Ce Zhang, Subru Krishnan, Carlo Curino, and Markus Weimer. [Data Science Through the Looking Glass and What We Found There](https://arxiv.org/pdf/1912.09536.pdf). arXiv:1912.09536 [cs.LG] (2019). **Moderator: Cindy**
 
 ### Aug 19 2020
 Hala Assal and Sonia Chiasson. [“Think secure from the beginning”: A Survey with Software Developers](https://dl.acm.org/doi/10.1145/3290605.3300519). Proc. of CHI: 289, 1–13 (2019). **Moderator: Gabriel**
