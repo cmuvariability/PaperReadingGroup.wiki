@@ -39,7 +39,7 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD**
 
 ### Sep 02 2020
-TBA. **Moderator: TBD**
+Charlie Curtsinger and Emery D. Berger. 2015. [Coz: Finding Code that Counts with Causal Profiling. Proc](https://dl.acm.org/doi/10.1145/2815400.2815409). of SOSP: 184–197 (2015). **Moderator: Miguel**
 
 ### Aug 26 2020
 Fotis Psallidas, Yiwen Zhu, Bojan Karlas, Matteo Interlandi, Avrilia Floratou, Konstantinos Karanasos, Wentao Wu, Ce Zhang, Subru Krishnan, Carlo Curino, and Markus Weimer. [Data Science Through the Looking Glass and What We Found There](https://arxiv.org/pdf/1912.09536.pdf). arXiv preprint arXiv:1912.09536 (2019). **Moderator: Cindy**
