@@ -16,7 +16,7 @@ The discussion is limited to one hour. The discussion is lead by a moderator, wh
 
 **Time and location: Wednesdays 11:00am over Zoom (link is shared in the weekly announcement)**
 
-Organizer: Gabriel Ferreira (gferreir at cs dot cmu dot edu)
+Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 
 **Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list here: https://lists.andrew.cmu.edu/mailman/listinfo/feature-prg**
 
