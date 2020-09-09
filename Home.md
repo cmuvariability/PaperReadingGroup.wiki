@@ -34,7 +34,8 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD**
 
 ### Sep 09 2020
-TBA. **Moderator: TBD**
+Holstein, Kenneth, Jennifer Wortman Vaughan, Hal Daumé III, Miro Dudik, and Hanna Wallach. [Improving fairness in machine learning systems: What do industry practitioners need?](https://dl.acm.org/doi/10.1145/3290605.3300830) In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, pp. 1-16. 2019.
+TBA. **Moderator: Christian**
 
 ### Sep 02 2020
 Charlie Curtsinger and Emery D. Berger. 2015. [Coz: Finding Code that Counts with Causal Profiling](https://dl.acm.org/doi/10.1145/2815400.2815409). Proc. of SOSP: 184–197 (2015). **Moderator: Miguel**
