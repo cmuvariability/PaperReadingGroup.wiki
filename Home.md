@@ -31,11 +31,10 @@ TBA. **Moderator: TBD**
 TBA. **Moderator: TBD**
 
 ### Sep 16 2020
-TBA. **Moderator: TBD**
+Fan Long and Martin Rinard. [An analysis of the search spaces for generate and validate patch generation systems](https://dl.acm.org/doi/10.1145/2884781.2884872) In Proceedings of the 38th International Conference on Software Engineering. May 2016. Pages 702–713. **Moderator: Chu-Pan**
 
 ### Sep 09 2020
-Holstein, Kenneth, Jennifer Wortman Vaughan, Hal Daumé III, Miro Dudik, and Hanna Wallach. [Improving fairness in machine learning systems: What do industry practitioners need?](https://dl.acm.org/doi/10.1145/3290605.3300830) In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, pp. 1-16. 2019.
-TBA. **Moderator: Christian**
+Holstein, Kenneth, Jennifer Wortman Vaughan, Hal Daumé III, Miro Dudik, and Hanna Wallach. [Improving fairness in machine learning systems: What do industry practitioners need?](https://dl.acm.org/doi/10.1145/3290605.3300830) In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, pp. 1-16. 2019. **Moderator: Christian**
 
 ### Sep 02 2020
 Charlie Curtsinger and Emery D. Berger. 2015. [Coz: Finding Code that Counts with Causal Profiling](https://dl.acm.org/doi/10.1145/2815400.2815409). Proc. of SOSP: 184–197 (2015). **Moderator: Miguel**
