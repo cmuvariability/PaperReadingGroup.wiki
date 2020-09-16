@@ -24,11 +24,44 @@ Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Dec 16 2020
+TBA. **Moderator: Christian**
+
+### Dec 9 2020
+TBA. **Moderator: Miguel**
+
+### Dec 2 2020
+TBA. **Moderator: Cindy**
+
+### Nov 25 2020
+TBA. **Moderator: Gabriel**
+
+### Nov 18 2020
+TBA. **Moderator: Shurui**
+
+### Nov 11 2020
+TBA. **Moderator: Chenyang**
+
+### Nov 4 2020
+TBA. **Moderator: Chu-Pan**
+
+### Oct 28 2020
+TBA. **Moderator: Christian**
+
+### Oct 21 2020
+TBA. **Moderator: Miguel**
+
+### Oct 14 2020
+TBA. **Moderator: Cindy**
+
+### Oct 7 2020
+TBA. **Moderator: Gabriel**
+
 ### Sep 30 2020
-TBA. **Moderator: TBD**
+TBA. **Moderator: Shurui**
 
 ### Sep 23 2020
-TBA. **Moderator: TBD**
+TBA. **Moderator: Chenyang**
 
 ### Sep 16 2020
 Fan Long and Martin Rinard. [An analysis of the search spaces for generate and validate patch generation systems](https://dl.acm.org/doi/10.1145/2884781.2884872) In Proceedings of the 38th International Conference on Software Engineering. May 2016. Pages 702–713. **Moderator: Chu-Pan**
