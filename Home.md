@@ -59,9 +59,10 @@ TBA. **Moderator: Gabriel**
 
 ### Sep 30 2020
 TBA. **Moderator: Shurui**
+TBA. **Moderator: Chenyang**
 
 ### Sep 23 2020
-TBA. **Moderator: Chenyang**
+A. P. Koenzen, N. A. Ernst and M. D. Storey, [Code Duplication and Reuse in Jupyter Notebooks](https://ieeexplore.ieee.org/abstract/document/9127202), 2020 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). **Moderator:Cindy**
 
 ### Sep 16 2020
 Fan Long and Martin Rinard. [An analysis of the search spaces for generate and validate patch generation systems](https://dl.acm.org/doi/10.1145/2884781.2884872) In Proceedings of the 38th International Conference on Software Engineering. May 2016. Pages 702–713. **Moderator: Chu-Pan**
