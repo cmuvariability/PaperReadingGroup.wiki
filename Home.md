@@ -46,7 +46,7 @@ TBA. **Moderator: Chenyang**
 TBA. **Moderator: Chu-Pan**
 
 ### Oct 28 2020
-TBA. **Moderator: Christian**
+Views on internal and external validity in empirical software engineering. TBA. **Moderator: Christian**
 
 ### Oct 21 2020
 TBA. **Moderator: Miguel**
