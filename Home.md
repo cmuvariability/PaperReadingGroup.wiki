@@ -53,13 +53,16 @@ TBA. **Moderator: Miguel**
 
 ### Oct 14 2020
 TBA. **Moderator: Cindy**
-
-### Oct 7 2020
 TBA. **Moderator: Gabriel**
 
-### Sep 30 2020
-TBA. **Moderator: Shurui**
+### Oct 7 2020
+Padhye, R., Lemieux, C., Sen, K., Papadakis, M., & Le Traon, Y. (2019). [Semantic fuzzing with ZEST](https://people.eecs.berkeley.edu/~ksen/papers/zest.pdf). In ISSTA 2019 - Proceedings of the 28th ACM SIGSOFT International Symposium on Software Testing and Analysis (pp. 31–42). Association for Computing Machinery, Inc.
 TBA. **Moderator: Chenyang**
+
+### Sep 30 2020
+Zhenpeng Chen, Yanbin Cao, Yuanqiang Liu, Haoyu Wang, Tao Xie, Xuanzhe Liu. [Understanding Challenges in Deploying Deep Learning Based Software: An Empirical Study](https://arxiv.org/pdf/2005.00760.pdf), FSE 2020
+TBA. **Moderator: Shurui**
+
 
 ### Sep 23 2020
 A. P. Koenzen, N. A. Ernst and M. D. Storey, [Code Duplication and Reuse in Jupyter Notebooks](https://ieeexplore.ieee.org/abstract/document/9127202), 2020 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). **Moderator:Cindy**
