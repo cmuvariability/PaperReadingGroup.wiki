@@ -43,26 +43,25 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Chenyang**
 
 ### Nov 4 2020
+TBA. **Moderator: Cindy**
 TBA. **Moderator: Chu-Pan**
 
 ### Oct 28 2020
-Views on internal and external validity in empirical software engineering. TBA. **Moderator: Christian**
+
 
 ### Oct 21 2020
 TBA. **Moderator: Miguel**
-
-### Oct 14 2020
-TBA. **Moderator: Cindy**
 TBA. **Moderator: Gabriel**
 
+### Oct 14 2020
+
+Janet Siegmund, Norbert Siegmund, and Sven Apel. 2015. [Views on internal and external validity in empirical software engineering](https://dl.acm.org/doi/10.5555/2818754.2818759). In Proceedings of the 37th International Conference on Software Engineering - Volume 1 (ICSE '15). IEEE Press, 9–19.. **Moderator: Christian**
+
 ### Oct 7 2020
-Padhye, R., Lemieux, C., Sen, K., Papadakis, M., & Le Traon, Y. (2019). [Semantic fuzzing with ZEST](https://people.eecs.berkeley.edu/~ksen/papers/zest.pdf). In ISSTA 2019 - Proceedings of the 28th ACM SIGSOFT International Symposium on Software Testing and Analysis (pp. 31–42). Association for Computing Machinery, Inc.
-TBA. **Moderator: Chenyang**
+Padhye, R., Lemieux, C., Sen, K., Papadakis, M., & Le Traon, Y. (2019). [Semantic fuzzing with ZEST](https://people.eecs.berkeley.edu/~ksen/papers/zest.pdf). In ISSTA 2019 - Proceedings of the 28th ACM SIGSOFT International Symposium on Software Testing and Analysis (pp. 31–42). Association for Computing Machinery, Inc. **Moderator: Chenyang**
 
 ### Sep 30 2020
-Zhenpeng Chen, Yanbin Cao, Yuanqiang Liu, Haoyu Wang, Tao Xie, Xuanzhe Liu. [Understanding Challenges in Deploying Deep Learning Based Software: An Empirical Study](https://arxiv.org/pdf/2005.00760.pdf), FSE 2020
-TBA. **Moderator: Shurui**
-
+Zhenpeng Chen, Yanbin Cao, Yuanqiang Liu, Haoyu Wang, Tao Xie, Xuanzhe Liu. [Understanding Challenges in Deploying Deep Learning Based Software: An Empirical Study](https://arxiv.org/pdf/2005.00760.pdf), FSE 2020. **Moderator: Shurui**
 
 ### Sep 23 2020
 A. P. Koenzen, N. A. Ernst and M. D. Storey, [Code Duplication and Reuse in Jupyter Notebooks](https://ieeexplore.ieee.org/abstract/document/9127202), 2020 IEEE Symposium on Visual Languages and Human-Centric Computing (VL/HCC). **Moderator:Cindy**
