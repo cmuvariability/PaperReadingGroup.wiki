@@ -47,10 +47,10 @@ TBA. **Moderator: Cindy**
 TBA. **Moderator: Chu-Pan**
 
 ### Oct 28 2020
-
+TBA. **Moderator: Miguel**
 
 ### Oct 21 2020
-TBA. **Moderator: Miguel**
+Ivan Pashchenko and Duc-Ly Vu and Fabio Massacci. [A Qualitative Study of Dependency Management and Its Security Implications](https://www.researchgate.net/publication/343403374_A_Qualitative_Study_of_Dependency_Management_and_Its_Security_Implications_To_be_appear_in_ACM_CCS_2020). To Appear in Proceedings of the ACM Conference on Computer and Communications Security (CCS) (A*), 2020 
 TBA. **Moderator: Gabriel**
 
 ### Oct 14 2020
