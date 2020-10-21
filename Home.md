@@ -37,13 +37,13 @@ TBA. **Moderator: Cindy**
 TBA. **Moderator: Gabriel**
 
 ### Nov 18 2020
-TBA. **Moderator: Shurui**
+TBA. **Moderator: Cindy**
 
 ### Nov 11 2020
 TBA. **Moderator: Chenyang**
 
 ### Nov 4 2020
-TBA. **Moderator: Cindy**
+TBA. **Moderator: Shurui**
 TBA. **Moderator: Chu-Pan**
 
 ### Oct 28 2020
