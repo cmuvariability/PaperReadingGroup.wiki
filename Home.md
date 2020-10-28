@@ -47,11 +47,10 @@ TBA. **Moderator: Shurui**
 TBA. **Moderator: Chu-Pan**
 
 ### Oct 28 2020
-TBA. **Moderator: Miguel**
+Joseph Lawrance, Christopher Bogart, Margaret Burnett, Rachel Bellamy, Kyle Rector, and Scott D. Fleming. 2013. [How Programmers Debug, Revisited: An Information Foraging Theory Perspective](https://dl.acm.org/doi/10.1109/TSE.2010.111). IEEE Trans. Softw. Eng. 39, 2 (February 2013), 197–215. DOI:https://doi.org/10.1109/TSE.2010.111. **Moderator: Miguel**
 
 ### Oct 21 2020
-Ivan Pashchenko and Duc-Ly Vu and Fabio Massacci. [A Qualitative Study of Dependency Management and Its Security Implications](https://www.researchgate.net/publication/343403374_A_Qualitative_Study_of_Dependency_Management_and_Its_Security_Implications_To_be_appear_in_ACM_CCS_2020). To Appear in Proceedings of the ACM Conference on Computer and Communications Security (CCS) (A*), 2020 
-TBA. **Moderator: Gabriel**
+Ivan Pashchenko and Duc-Ly Vu and Fabio Massacci. [A Qualitative Study of Dependency Management and Its Security Implications](https://www.researchgate.net/publication/343403374_A_Qualitative_Study_of_Dependency_Management_and_Its_Security_Implications_To_be_appear_in_ACM_CCS_2020). To Appear in Proceedings of the ACM Conference on Computer and Communications Security (CCS) (A*), 2020. **Moderator: Gabriel**
 
 ### Oct 14 2020
 
