@@ -41,10 +41,11 @@ TBA. **Moderator: Cindy**
 
 ### Nov 11 2020
 TBA. **Moderator: Chenyang**
-
-### Nov 4 2020
 TBA. **Moderator: Shurui**
 TBA. **Moderator: Chu-Pan**
+
+### Nov 4 2020
+Zhang, A.X., Muller, M. and Wang, D., [How do data science workers collaborate? roles, workflows, and tools](https://arxiv.org/pdf/2001.06684). Proceedings of the ACM on Human-Computer Interaction, 4(CSCW1), pp.1-23. **Moderator: Nadia**
 
 ### Oct 28 2020
 Joseph Lawrance, Christopher Bogart, Margaret Burnett, Rachel Bellamy, Kyle Rector, and Scott D. Fleming. 2013. [How Programmers Debug, Revisited: An Information Foraging Theory Perspective](https://dl.acm.org/doi/10.1109/TSE.2010.111). IEEE Trans. Softw. Eng. 39, 2 (February 2013), 197–215. DOI:https://doi.org/10.1109/TSE.2010.111. **Moderator: Miguel**
