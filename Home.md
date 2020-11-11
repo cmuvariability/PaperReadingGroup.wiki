@@ -38,11 +38,11 @@ TBA. **Moderator: Gabriel**
 
 ### Nov 18 2020
 TBA. **Moderator: Cindy**
-
-### Nov 11 2020
 TBA. **Moderator: Chenyang**
 TBA. **Moderator: Shurui**
-TBA. **Moderator: Chu-Pan**
+
+### Nov 11 2020
+Seemanta Saha, Ripon K. Saha, Mukul R. Prasad, [Harnessing Evolution for Multi-Hunk Program Repair](https://arxiv.org/abs/1906.08903). arXiv:1906.08903. **Moderator: Chu-Pan**
 
 ### Nov 4 2020
 Zhang, A.X., Muller, M. and Wang, D., [How do data science workers collaborate? roles, workflows, and tools](https://arxiv.org/pdf/2001.06684). Proceedings of the ACM on Human-Computer Interaction, 4(CSCW1), pp.1-23. **Moderator: Nadia**
