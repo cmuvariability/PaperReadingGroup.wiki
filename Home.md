@@ -29,14 +29,11 @@ TBA. **Moderator: Christian**
 
 ### Dec 9 2020
 TBA. **Moderator: Miguel**
+TBA. **Moderator: Gabriel**
+TBA. **Moderator: Chenyang**
 
 ### Dec 2 2020
-TBA. **Moderator: Cindy**
-
-### Nov 25 2020
-TBA. **Moderator: Gabriel**
-TBA. **Moderator: Cindy**
-TBA. **Moderator: Chenyang**
+Saleema Amershi, Andrew Begel, Christian Bird, Robert DeLine, Harald Gall, Ece Kamar, Nachiappan Nagappan, Besmira Nushi, and Thomas Zimmermann. 2019. [Software engineering for machine learning: A case study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf). In 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 291–300. **Moderator: Cindy**
 
 ### Nov 18 2020
 Hennie Huijgens, Ayushi Rastogi, Ernst Mulders, Georgios Gousios, Arie van Deursen, [Questions for Data Scientists in Software Engineering: A Replication](https://arxiv.org/pdf/2010.03165.pdf). FSE 2020. **Moderator: Shurui**
