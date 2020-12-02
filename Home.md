@@ -29,7 +29,6 @@ TBA. **Moderator: Miguel**
 
 ### Dec 9 2020
 TBA. **Moderator: Christian**
-TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Gabriel**
 
 ### Dec 2 2020
