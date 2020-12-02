@@ -25,12 +25,12 @@ Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Dec 16 2020
-TBA. **Moderator: Christian**
+TBA. **Moderator: Miguel**
 
 ### Dec 9 2020
-TBA. **Moderator: Miguel**
+TBA. **Moderator: Christian**
+TBA. **Moderator: Chu-Pan**
 TBA. **Moderator: Gabriel**
-TBA. **Moderator: Chenyang**
 
 ### Dec 2 2020
 Saleema Amershi, Andrew Begel, Christian Bird, Robert DeLine, Harald Gall, Ece Kamar, Nachiappan Nagappan, Besmira Nushi, and Thomas Zimmermann. 2019. [Software engineering for machine learning: A case study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf). In 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 291–300. **Moderator: Cindy**
