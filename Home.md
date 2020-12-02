@@ -35,11 +35,11 @@ TBA. **Moderator: Cindy**
 
 ### Nov 25 2020
 TBA. **Moderator: Gabriel**
-
-### Nov 18 2020
 TBA. **Moderator: Cindy**
 TBA. **Moderator: Chenyang**
-TBA. **Moderator: Shurui**
+
+### Nov 18 2020
+Hennie Huijgens, Ayushi Rastogi, Ernst Mulders, Georgios Gousios, Arie van Deursen, [Questions for Data Scientists in Software Engineering: A Replication](https://arxiv.org/pdf/2010.03165.pdf). FSE 2020. **Moderator: Shurui**
 
 ### Nov 11 2020
 Seemanta Saha, Ripon K. Saha, Mukul R. Prasad, [Harnessing Evolution for Multi-Hunk Program Repair](https://arxiv.org/abs/1906.08903). arXiv:1906.08903. **Moderator: Chu-Pan**
