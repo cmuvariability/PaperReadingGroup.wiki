@@ -26,10 +26,11 @@ The archive of discussed papers can be found [[here|Archive]].
 
 ### Dec 16 2020
 TBA. **Moderator: Miguel**
+TBA. **Moderator: Gabriel**
 
 ### Dec 9 2020
-TBA. **Moderator: Christian**
-TBA. **Moderator: Gabriel**
+Nushi, Besmira, Ece Kamar, Eric Horvitz, and Donald Kossmann. [On human intellect and machine failures: troubleshooting integrative machine learning systems.](http://erichorvitz.com/human_repair_AI_pipeline.pdf) In *Proceedings of the Thirty-First AAAI Conference on Artificial Intelligence*, pp. 1017-1025. 2017. **Moderator: Christian**
+
 
 ### Dec 2 2020
 Saleema Amershi, Andrew Begel, Christian Bird, Robert DeLine, Harald Gall, Ece Kamar, Nachiappan Nagappan, Besmira Nushi, and Thomas Zimmermann. 2019. [Software engineering for machine learning: A case study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf). In 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 291–300. **Moderator: Cindy**
