@@ -25,8 +25,7 @@ Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Dec 16 2020
-TBA. **Moderator: Miguel**
-TBA. **Moderator: Gabriel**
+Xuan-Bach D. Le, Duc-Hiep Chu, David Lo, Claire Le Goues, and Willem Visser. 2017. [S3: syntax- and semantic-guided repair synthesis via programming by examples](https://dl.acm.org/doi/10.1145/3106237.3106309). In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering (ESEC/FSE 2017). Association for Computing Machinery, New York, NY, USA, 593–604. **Moderator: Chu-Pan**
 
 ### Dec 9 2020
 Nushi, Besmira, Ece Kamar, Eric Horvitz, and Donald Kossmann. [On human intellect and machine failures: troubleshooting integrative machine learning systems.](http://erichorvitz.com/human_repair_AI_pipeline.pdf) In *Proceedings of the Thirty-First AAAI Conference on Artificial Intelligence*, pp. 1017-1025. 2017. **Moderator: Christian**
