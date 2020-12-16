@@ -24,64 +24,64 @@ Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### May 18, 2020
+### May 18, 2021
 TBD. **Moderator: TBD**
-		
-### May 11, 2020
+
+### May 11, 2021
 TBD. **Moderator: TBD**
-		
-### May 4, 2020
+
+### May 4, 2021
 TBD. **Moderator: TBD**
-		
-### April 27, 2020
+
+### April 27, 2021
 TBD. **Moderator: TBD**
-		
-### April 20, 2020
+
+### April 20, 2021
 TBD. **Moderator: TBD**
-		
-### April 13, 2020
+
+### April 13, 2021
 TBD. **Moderator: TBD**
-		
-### April 6, 2020
+
+### April 6, 2021
 TBD. **Moderator: TBD**
-		
-### March 30, 2020
+
+### March 30, 2021
 TBD. **Moderator: TBD**
-		
-### March 23, 2020
+
+### March 23, 2021
 TBD. **Moderator: TBD**
-		
-### March 16, 2020
+
+### March 16, 2021
 TBD. **Moderator: TBD**
-		
-### March 9, 2020
+
+### March 9, 2021
 TBD. **Moderator: TBD**
-		
-### March 2, 2020
+
+### March 2, 2021
 TBD. **Moderator: TBD**
-		
-### February 24, 2020
+
+### February 24, 2021
 TBD. **Moderator: TBD**
-		
-### February 17, 2020
+
+### February 17, 2021
 TBD. **Moderator: TBD**
-		
-### February 10, 2020
+
+### February 10, 2021
 TBD. **Moderator: TBD**
-		
-### February 3, 2020
+
+### February 3, 2021
 TBD. **Moderator: TBD**
-		
-### January 27, 2020
+
+### January 27, 2021
 TBD. **Moderator: TBD**
-		
-### January 20, 2020
+
+### January 20, 2021
 TBD. **Moderator: TBD**
-		
-### January 13, 2020
+
+### January 13, 2021
 TBD. **Moderator: TBD**
-		
-### January 6, 2020
+
+### January 6, 2021
 TBD. **Moderator: TBD**
 
 ## Suggestions for future readings
