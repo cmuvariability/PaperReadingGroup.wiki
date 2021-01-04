@@ -7,7 +7,7 @@ Xuan-Bach D. Le, Duc-Hiep Chu, David Lo, Claire Le Goues, and Willem Visser. 201
 Nushi, Besmira, Ece Kamar, Eric Horvitz, and Donald Kossmann. [On human intellect and machine failures: troubleshooting integrative machine learning systems.](http://erichorvitz.com/human_repair_AI_pipeline.pdf) In *Proceedings of the Thirty-First AAAI Conference on Artificial Intelligence*, pp. 1017-1025. 2017. **Moderator: Christian**
 
 ### Dec 2 2020
-Saleema Amershi, Andrew Begel, Christian Bird, Robert DeLine, Harald Gall, Ece Kamar, Nachiappan Nagappan, Besmira Nushi, and Thomas Zimmermann. 2019. [Software engineering for machine learning: A case study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf). In 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 291–300. **Moderator: Cindy**
+Saleema Amershi, Andrew Begel, Christian Bird, Robert DeLine, Harald Gall, Ece Kamar, Nachiappan Nagappan, Besmira Nushi, and Thomas Zimmermann. 2019. [Software engineering for machine learning: A case study](https://www.microsoft.com/en-us/research/uploads/prod/2019/03/amershi-icse-2019_Software_Engineering_for_Machine_Learning.pdf). In 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP). IEEE, 291–300. **Moderator: Christian**
 
 ### Nov 18 2020
 Hennie Huijgens, Ayushi Rastogi, Ernst Mulders, Georgios Gousios, Arie van Deursen, [Questions for Data Scientists in Software Engineering: A Replication](https://arxiv.org/pdf/2010.03165.pdf). FSE 2020. **Moderator: Shurui**
