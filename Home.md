@@ -82,7 +82,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### January 6, 2021
-TBD. **Moderator: TBD**
+Miryung Kim, Thomas Zimmermann, Robert DeLine, and Andrew Begel. 2016. [The emerging role of data scientists on software development teams](https://dl.acm.org/doi/10.1145/2884781.2884783). In Proceedings of the 38th International Conference on Software Engineering. Association for Computing Machinery, New York, NY, USA, 96–107. DOI:https://doi.org/10.1145/2884781.2884783. **Moderator: Cindy**
 
 ## Suggestions for future readings
 
