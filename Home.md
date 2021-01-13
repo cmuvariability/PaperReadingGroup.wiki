@@ -79,7 +79,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### January 13, 2021
-TBD. **Moderator: TBD**
+Marcin Copik, Alexandru Calotoiu, Tobias Grosser, Nicolas Wicki, Felix Wolf, Torsten Hoefler. [Extracting Clean Performance Models from Tainted Programs](https://arxiv.org/pdf/2012.15592.pdf). In Proc. of the ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP), Seoul, South Korea, ACM, February 2021. **Moderator: Miguel**
 
 ### January 6, 2021
 Miryung Kim, Thomas Zimmermann, Robert DeLine, and Andrew Begel. 2016. [The emerging role of data scientists on software development teams](https://dl.acm.org/doi/10.1145/2884781.2884783). In Proceedings of the 38th International Conference on Software Engineering. Association for Computing Machinery, New York, NY, USA, 96–107. DOI:https://doi.org/10.1145/2884781.2884783. **Moderator: Cindy**
