@@ -76,7 +76,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### January 20, 2021
-T. Lopez, H. Sharp, T. Tun, A. Bandara, M. Levine and B. Nuseibeh. [“Hopefully We Are Mostly Secure”: Views on Secure Code in Professional Practice”](https://ulir.ul.ie/handle/10344/8252) Proc. of CHASE: 61--68 (2019). **Moderator: TBD**
+T. Lopez, H. Sharp, T. Tun, A. Bandara, M. Levine and B. Nuseibeh. [“Hopefully We Are Mostly Secure”: Views on Secure Code in Professional Practice”](https://ulir.ul.ie/handle/10344/8252) Proc. of CHASE: 61--68 (2019). **Moderator: Gabriel**
 
 ### January 13, 2021
 Marcin Copik, Alexandru Calotoiu, Tobias Grosser, Nicolas Wicki, Felix Wolf, Torsten Hoefler. [Extracting Clean Performance Models from Tainted Programs](https://arxiv.org/pdf/2012.15592.pdf). In Proc. of the ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming (PPoPP), Seoul, South Korea, ACM, February 2021. **Moderator: Miguel**
