@@ -73,7 +73,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### January 27, 2021
-TBD. **Moderator: TBD**
+Os Keyes, Jevan Hutson, and Meredith Durbin. 2019. [A Mulching Proposal: Analysing and Improving an Algorithmic System for Turning the Elderly into High-Nutrient Slurry](https://doi.org/10.1145/3290607.3310433). In Extended Abstracts of the 2019 CHI Conference on Human Factors in Computing Systems. Association for Computing Machinery, New York, NY, USA, Paper alt06, 1–11. **Moderator: Christian**
 
 ### January 20, 2021
 T. Lopez, H. Sharp, T. Tun, A. Bandara, M. Levine and B. Nuseibeh. [“Hopefully We Are Mostly Secure”: Views on Secure Code in Professional Practice”](https://ulir.ul.ie/handle/10344/8252) Proc. of CHASE: 61--68 (2019). **Moderator: Gabriel**
