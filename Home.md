@@ -88,15 +88,6 @@ Miryung Kim, Thomas Zimmermann, Robert DeLine, and Andrew Begel. 2016. [The emer
 
 Additional suggestions are welcome. Software engineering and PL papers are in scope, preferably with a focus on variability or other concepts related to the research of participants. Papers on research methods or meta discussions (peer reviews etc) are welcome as well.
 
-# Methods and about research
- * Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel)
- * Grounded Theory in Software Engineering Research: A Critical Review and Guidelines (Stol, Ralph, Fitzgerald)
- * False-positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant. (Simmons, Nelson, Simonsohn)
- * Single versus Double Blind Reviewing at WSDM 2017 (Tomkins, Zhang, Heavlin)
-
-# SE4AI
-Alexander Ratner, Stephen H. Bach, Henry Ehrenberg, Jason Fries, Sen Wu, and Christopher Re. [Snorkel: Rapid Training Data Creation with Weak Supervision](https://dl.acm.org/doi/10.14778/3157794.3157797). VLDB Endowment, 11(3): 269-282 (2017).
-
 # Product lines (in the broadest sense)
  * Iago Abal, Claus Brabrand, 	Andrzej Wasowski. 42 variability bugs in the linux kernel: a qualitative analysis. ASE 2014
  * Feature oriented refactoring of legacy applications. Jia Liu, Don Batory and Christian Lengauer. Proc. of ICSE: 112—121 (2006)
@@ -125,3 +116,12 @@ Alexander Ratner, Stephen H. Bach, Henry Ehrenberg, Jason Fries, Sen Wu, and Chr
  * An Experiment about Static and Dynamic Type Systems: Doubts about the Positive Impact of Static Type Systems on Development Time (Hanenberg)
  * Truth in Advertising: The Hidden Cost of Mobile Ads for Software Developers (Gui, Mcilroy, Nagappan, Halfond)
  * A Comparative Study of Programming Languages in Rosetta Code (Nanz, Furia)
+
+# Methods and about research
+ * Views on Internal and External Validity in Empirical Software Engineering (Siegmund, Siegmund, Apel)
+ * Grounded Theory in Software Engineering Research: A Critical Review and Guidelines (Stol, Ralph, Fitzgerald)
+ * False-positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant. (Simmons, Nelson, Simonsohn)
+ * Single versus Double Blind Reviewing at WSDM 2017 (Tomkins, Zhang, Heavlin)
+
+# SE4AI
+Alexander Ratner, Stephen H. Bach, Henry Ehrenberg, Jason Fries, Sen Wu, and Christopher Re. [Snorkel: Rapid Training Data Creation with Weak Supervision](https://dl.acm.org/doi/10.14778/3157794.3157797). VLDB Endowment, 11(3): 269-282 (2017).
