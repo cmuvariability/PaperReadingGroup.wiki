@@ -70,7 +70,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### February 3, 2021
-TBD. **Moderator: TBD**
+Tianyi Zhang, Zhiyang Chen, Yuanli Zhu, Priyan Vaithilingam, Xinyu Wang, Elena Glassman. [Interpretable Program Synthesis](https://tianyi-zhang.github.io/files/chi2021-interpretable-synthesis.pdf) CHI '21: Proceedings of the 2021 Conference on Human Factors in Computing Systems. **Moderator: Chu-Pan**
 
 ### January 27, 2021
 Os Keyes, Jevan Hutson, and Meredith Durbin. 2019. [A Mulching Proposal: Analysing and Improving an Algorithmic System for Turning the Elderly into High-Nutrient Slurry](https://doi.org/10.1145/3290607.3310433). In Extended Abstracts of the 2019 CHI Conference on Human Factors in Computing Systems. Association for Computing Machinery, New York, NY, USA, Paper alt06, 1–11. **Moderator: Christian**
