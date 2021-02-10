@@ -67,7 +67,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### February 10, 2021
-TBD. **Moderator: TBD**
+Yu Huang, Kevin Leach, Zohreh Sharafi, Nicholas McKay, Tyler Santander, and Westley Weimer. 2020. [Biases and differences in code review using medical imaging and eye-tracking: genders, humans, and machines](http://www-personal.umich.edu/~yhhy/index_files/bias_code_review_FSE20.pdf). Proceedings of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering. Association for Computing Machinery, New York, NY, USA, 456–468. DOI:https://doi.org/10.1145/3368089.3409681. **Moderator: Shurui**
 
 ### February 3, 2021
 Tianyi Zhang, Zhiyang Chen, Yuanli Zhu, Priyan Vaithilingam, Xinyu Wang, Elena Glassman. [Interpretable Program Synthesis](https://tianyi-zhang.github.io/files/chi2021-interpretable-synthesis.pdf) CHI '21: Proceedings of the 2021 Conference on Human Factors in Computing Systems. **Moderator: Chu-Pan**
