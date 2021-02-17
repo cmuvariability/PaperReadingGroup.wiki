@@ -64,7 +64,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### February 17, 2021
-TBD. **Moderator: TBD**
+Megh Marathe and Kentaro Toyama. 2018. [Semi-Automated Coding for Qualitative Research: A User-Centered Inquiry and Initial Prototypes](https://drive.google.com/file/d/1uJ8fgZxqCnNXUgY3TR07mxFi3eRs-xn1/view). Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. Association for Computing Machinery, New York, NY, USA, Paper 348, 1–12. DOI:https://doi.org/10.1145/3173574.3173922. **Moderator: Nadia**
 
 ### February 10, 2021
 Yu Huang, Kevin Leach, Zohreh Sharafi, Nicholas McKay, Tyler Santander, and Westley Weimer. 2020. [Biases and differences in code review using medical imaging and eye-tracking: genders, humans, and machines](http://www-personal.umich.edu/~yhhy/index_files/bias_code_review_FSE20.pdf). Proceedings of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering. Association for Computing Machinery, New York, NY, USA, 456–468. DOI:https://doi.org/10.1145/3368089.3409681. **Moderator: Shurui**
