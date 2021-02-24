@@ -61,7 +61,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### February 24, 2021
-TBD. **Moderator: TBD**
+Brown, F., Renner, J., Nötzli, A., Lerner, S., Shacham, H., & Stefan, D. (2020, June). [Towards a verified range analysis for JavaScript JITs](https://www.cs.utexas.edu/~hovav/dist/vera.pdf). In Proceedings of the 41st ACM SIGPLAN Conference on Programming Language Design and Implementation (pp. 135-150). **Moderator: Cindy**
 
 ### February 17, 2021
 Megh Marathe and Kentaro Toyama. 2018. [Semi-Automated Coding for Qualitative Research: A User-Centered Inquiry and Initial Prototypes](https://drive.google.com/file/d/1uJ8fgZxqCnNXUgY3TR07mxFi3eRs-xn1/view). Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. Association for Computing Machinery, New York, NY, USA, Paper 348, 1–12. DOI:https://doi.org/10.1145/3173574.3173922. **Moderator: Nadia**
