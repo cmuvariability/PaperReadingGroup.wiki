@@ -58,7 +58,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### March 2, 2021
-TBD. **Moderator: TBD**
+S. Savage, A. Monroy-Hernández, and T. Höllerer, [Botivist: Calling Volunteers to Action using Online Bots](https://sites.cs.ucsb.edu/~holl/pubs/Savage-2016-CSCW.pdf). Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work & Social Computing, CSCW 2016, San Francisco, CA, USA, February 27 - March 2, 2016, pp. 811-820. **Moderator: Miguel**
 
 ### February 24, 2021
 Brown, F., Renner, J., Nötzli, A., Lerner, S., Shacham, H., & Stefan, D. (2020, June). [Towards a verified range analysis for JavaScript JITs](https://www.cs.utexas.edu/~hovav/dist/vera.pdf). In Proceedings of the 41st ACM SIGPLAN Conference on Programming Language Design and Implementation (pp. 135-150). **Moderator: Cindy**
