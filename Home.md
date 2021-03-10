@@ -55,7 +55,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### March 9, 2021
-TBD. **Moderator: TBD**
+Patrick Park, Joshua Blumenstock, and Michael Macy. 2018. [The Strength of Long-Range Ties in Population-Scale Social Networks.](https://science.sciencemag.org/content/sci/362/6421/1410.full.pdf) Science 362(6421):1410-1413. **Moderator: Gabriel**
 
 ### March 2, 2021
 S. Savage, A. Monroy-Hernández, and T. Höllerer, [Botivist: Calling Volunteers to Action using Online Bots](https://sites.cs.ucsb.edu/~holl/pubs/Savage-2016-CSCW.pdf). Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work & Social Computing, CSCW 2016, San Francisco, CA, USA, February 27 - March 2, 2016, pp. 811-820. **Moderator: Miguel**
