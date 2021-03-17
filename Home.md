@@ -24,40 +24,40 @@ Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### May 18, 2021
+### May 19, 2021
 TBD. **Moderator: TBD**
 
-### May 11, 2021
+### May 12, 2021
 TBD. **Moderator: TBD**
 
-### May 4, 2021
+### May 5, 2021
 TBD. **Moderator: TBD**
 
-### April 27, 2021
+### April 28, 2021
 TBD. **Moderator: TBD**
 
-### April 20, 2021
+### April 21, 2021
 TBD. **Moderator: TBD**
 
-### April 13, 2021
+### April 14, 2021
 TBD. **Moderator: TBD**
 
-### April 6, 2021
+### April 7, 2021
 TBD. **Moderator: TBD**
 
-### March 30, 2021
+### March 31, 2021
 TBD. **Moderator: TBD**
 
-### March 23, 2021
+### March 24, 2021
 TBD. **Moderator: TBD**
 
-### March 16, 2021
+### March 17, 2021
 Michael Schweinberger, Miruna Petrescu-Prahova, Duy Q. Vu, [Disaster response on September 11, 2001 through the lens of statistical network analysis](https://www.sciencedirect.com/science/article/pii/S0378873313001032), Social Networks, Volume 37, 2014. **Moderator: Christian**
 
-### March 9, 2021
+### March 10, 2021
 Patrick Park, Joshua Blumenstock, and Michael Macy. 2018. [The Strength of Long-Range Ties in Population-Scale Social Networks.](https://science.sciencemag.org/content/sci/362/6421/1410.full.pdf) Science 362(6421):1410-1413. **Moderator: Gabriel**
 
-### March 2, 2021
+### March 3, 2021
 S. Savage, A. Monroy-Hernández, and T. Höllerer, [Botivist: Calling Volunteers to Action using Online Bots](https://sites.cs.ucsb.edu/~holl/pubs/Savage-2016-CSCW.pdf). Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work & Social Computing, CSCW 2016, San Francisco, CA, USA, February 27 - March 2, 2016, pp. 811-820. **Moderator: Miguel**
 
 ### February 24, 2021
