@@ -52,7 +52,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### March 16, 2021
-TBD. **Moderator: TBD**
+Michael Schweinberger, Miruna Petrescu-Prahova, Duy Q. Vu, [Disaster response on September 11, 2001 through the lens of statistical network analysis](https://www.sciencedirect.com/science/article/pii/S0378873313001032), Social Networks, Volume 37, 2014. **Moderator: Christian**
 
 ### March 9, 2021
 Patrick Park, Joshua Blumenstock, and Michael Macy. 2018. [The Strength of Long-Range Ties in Population-Scale Social Networks.](https://science.sciencemag.org/content/sci/362/6421/1410.full.pdf) Science 362(6421):1410-1413. **Moderator: Gabriel**
