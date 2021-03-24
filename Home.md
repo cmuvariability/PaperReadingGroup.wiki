@@ -49,7 +49,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### March 24, 2021
-TBD. **Moderator: TBD**
+Kim, Miryung, Thomas Zimmermann, Robert DeLine, and Andrew Begel. [Data scientists in software teams: State of the art and challenges.](https://ieeexplore.ieee.org/document/8046093) IEEE Transactions on Software Engineering 44, no. 11 (2017): 1024-1038. **Moderator: Nadia**
 
 ### March 17, 2021
 Michael Schweinberger, Miruna Petrescu-Prahova, Duy Q. Vu, [Disaster response on September 11, 2001 through the lens of statistical network analysis](https://www.sciencedirect.com/science/article/pii/S0378873313001032), Social Networks, Volume 37, 2014. **Moderator: Christian**
