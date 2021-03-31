@@ -46,7 +46,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### March 31, 2021
-TBD. **Moderator: TBD**
+Adam Rule, Aurélien Tabard, and James D. Hollan. 2018. [Exploration and Explanation in Computational Notebooks](https://dl.acm.org/doi/pdf/10.1145/3173574.3173606). In Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. Association for Computing Machinery, New York, NY, USA, Paper 32, 1–12. **Moderator: Cindy**
 
 ### March 24, 2021
 Kim, Miryung, Thomas Zimmermann, Robert DeLine, and Andrew Begel. [Data scientists in software teams: State of the art and challenges.](https://ieeexplore.ieee.org/document/8046093) IEEE Transactions on Software Engineering 44, no. 11 (2017): 1024-1038. **Moderator: Nadia**
