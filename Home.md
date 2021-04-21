@@ -37,7 +37,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### April 21, 2021
-Naik, Aakanksha, Abhilasha Ravichander, Norman Sadeh, Carolyn Rose, and Graham Neubig. "Stress test evaluation for natural language inference." arXiv preprint arXiv:1806.00692 (2018). **Moderator: Christian*
+Naik, Aakanksha, Abhilasha Ravichander, Norman Sadeh, Carolyn Rose, and Graham Neubig. "Stress test evaluation for natural language inference." arXiv preprint arXiv:1806.00692 (2018). **Moderator: Christian**
 
 ### March 31, 2021
 Adam Rule, Aurélien Tabard, and James D. Hollan. 2018. [Exploration and Explanation in Computational Notebooks](https://dl.acm.org/doi/pdf/10.1145/3173574.3173606). In Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. Association for Computing Machinery, New York, NY, USA, Paper 32, 1–12. **Moderator: Cindy**
