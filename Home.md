@@ -24,7 +24,7 @@ Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### May 19, 2021
+### June 16, 2021
 TBD. **Moderator: TBD**
 
 ### June 9, 2021
