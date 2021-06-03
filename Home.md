@@ -27,14 +27,11 @@ The archive of discussed papers can be found [[here|Archive]].
 ### May 19, 2021
 TBD. **Moderator: TBD**
 
-### May 12, 2021
-TBD. **Moderator: TBD**
+### June 9, 2021
+Coelho, Jailton, and Marco Tulio Valente. [Why modern open source projects fail](https://arxiv.org/pdf/1707.02327). In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering, pp. 186-196. 2017. **Moderator: Christian**
 
 ### May 5, 2021
-TBD. **Moderator: TBD**
-
-### April 28, 2021
-TBD. **Moderator: TBD**
+Xue Han, Tingting Yu, Michael Pradel, [ConfProf: White-Box Performance Profiling of Configuration Options](https://software-lab.org/publications/icpe2021.pdf). In Proceedings of International Conference on Performance Engineering (ICPE), to appear, 2021. **Moderator: Miguel**
 
 ### April 21, 2021
 Naik, Aakanksha, Abhilasha Ravichander, Norman Sadeh, Carolyn Rose, and Graham Neubig. [Stress test evaluation for natural language inference](https://www.aclweb.org/anthology/C18-1198). arXiv preprint arXiv:1806.00692 (2018). **Moderator: Christian**
