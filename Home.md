@@ -24,8 +24,11 @@ Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### June 23, 2021
+Arya, Deeksha, Wenting Wang, Jin LC Guo, and Jinghui Cheng. [Analysis and detection of information types of open source software issue discussions](https://arxiv.org/pdf/1902.07093.pdf). In 2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE), pp. 454-464. IEEE, 2019. **Moderator: Courtney**
+
 ### June 16, 2021
-TBD. **Moderator: TBD**
+Amershi, Saleema, Andrew Begel, Christian Bird, Robert DeLine, Harald Gall, Ece Kamar, Nachiappan Nagappan, Besmira Nushi, and Thomas Zimmermann. [Software engineering for machine learning: A case study](https://andrewbegel.com/papers/Software_Engineering_for_ML.pdf). In 2019 IEEE/ACM 41st International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP), pp. 291-300. IEEE, 2019. **Moderator: Nadia**
 
 ### June 9, 2021
 Coelho, Jailton, and Marco Tulio Valente. [Why modern open source projects fail](https://arxiv.org/pdf/1707.02327). In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering, pp. 186-196. 2017. **Moderator: Christian**
