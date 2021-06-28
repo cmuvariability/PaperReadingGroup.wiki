@@ -24,6 +24,21 @@ Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### July 28, 2021
+TBD. **Moderator: TBD**
+
+### July 21, 2021
+TBD. **Moderator: TBD**
+
+### July 14, 2021
+TBD. **Moderator: TBD**
+
+### July 7, 2021
+TBD. **Moderator: TBD**
+
+### June 30, 2021
+Avelino, G. et al. [On the abandonment and survival of open source projects: An empirical investigation](https://arxiv.org/pdf/1906.08058.pdf). 2019 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM) (2019): 1-12. **Moderator: Philip**
+
 ### June 23, 2021
 Arya, Deeksha, Wenting Wang, Jin LC Guo, and Jinghui Cheng. [Analysis and detection of information types of open source software issue discussions](https://arxiv.org/pdf/1902.07093.pdf). In 2019 IEEE/ACM 41st International Conference on Software Engineering (ICSE), pp. 454-464. IEEE, 2019. **Moderator: Courtney**
 
