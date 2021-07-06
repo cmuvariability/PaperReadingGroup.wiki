@@ -16,7 +16,7 @@ The discussion is limited to one hour. The discussion is led by a moderator, who
 
 **Time and location: Wednesdays 10:00am over Zoom (link is shared in the weekly announcement)** The reading group starts after a short standup meeting (usually 10:05 or 10:10), which external participants are welcome to skip/ignore.
 
-Organizer: Miguel Velez (mvelezce at cs dot cmu dot edu)
+Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 **Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list here: https://lists.andrew.cmu.edu/mailman/listinfo/feature-prg**
 
