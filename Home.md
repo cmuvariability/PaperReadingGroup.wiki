@@ -34,7 +34,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### July 7, 2021
-TBD. **Moderator: TBD**
+X. Ma, M. Zhou, and D. Riehle, [How commercial involvement affects open source projects: three case studies on issue reporting](https://link.springer.com/content/pdf/10.1007/s11432-013-4914-6.pdf). Sci. China Inf. Sci., vol. 56, no. 8, pp. 1–13, Aug. 2013, doi: 10.1007/s11432-013-4914-6. **Moderator: Theresa**
 
 ### June 30, 2021
 Avelino, G. et al. [On the abandonment and survival of open source projects: An empirical investigation](https://arxiv.org/pdf/1906.08058.pdf). 2019 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM) (2019): 1-12. **Moderator: Philip**
