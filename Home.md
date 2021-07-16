@@ -31,7 +31,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### July 14, 2021
-TBD. **Moderator: TBD**
+An unpublished paper draft. **Moderator: Christian**
 
 ### July 7, 2021
 X. Ma, M. Zhou, and D. Riehle, [How commercial involvement affects open source projects: three case studies on issue reporting](https://link.springer.com/content/pdf/10.1007/s11432-013-4914-6.pdf). Sci. China Inf. Sci., vol. 56, no. 8, pp. 1–13, Aug. 2013, doi: 10.1007/s11432-013-4914-6. **Moderator: Theresa**
