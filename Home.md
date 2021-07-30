@@ -28,9 +28,6 @@ The archive of discussed papers can be found [[here|Archive]].
 TBD. **Moderator: TBD**
 
 ### July 28, 2021
-TBD. **Moderator: TBD**
-
-### July 28, 2021
 Souti Chattopadhyay, Thomas Zimmermann, and Denae Ford. 2021. [Reel Life vs. Real Life: How Software Developers Share Their Daily Life through Vlogs](https://arxiv.org/pdf/2107.07023.pdf). In Proceedings of the 29th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE ’21), August 23–28, 2021, Athens, Greece. ACM, New York, NY, USA, 12 pages. https://doi.org/10.1145/3468264.3468599. **Moderator: Kimberly**
 
 ### July 21, 2021
