@@ -24,17 +24,23 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### August 4, 2021
+TBD. **Moderator: TBD**
+
 ### July 28, 2021
 TBD. **Moderator: TBD**
 
-### July 21, 2021
-TBD. **Moderator: TBD**
+### July 28, 2021
+Souti Chattopadhyay, Thomas Zimmermann, and Denae Ford. 2021. [Reel Life vs. Real Life: How Software Developers Share Their Daily Life through Vlogs](https://arxiv.org/pdf/2107.07023.pdf). In Proceedings of the 29th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE ’21), August 23–28, 2021, Athens, Greece. ACM, New York, NY, USA, 12 pages. https://doi.org/10.1145/3468264.3468599. **Moderator: Kimberly**
 
-### July 14, 2021
+### July 21, 2021
 An unpublished paper draft. **Moderator: Christian**
 
-### July 7, 2021
+### July 14, 2021
 X. Ma, M. Zhou, and D. Riehle, [How commercial involvement affects open source projects: three case studies on issue reporting](https://link.springer.com/content/pdf/10.1007/s11432-013-4914-6.pdf). Sci. China Inf. Sci., vol. 56, no. 8, pp. 1–13, Aug. 2013, doi: 10.1007/s11432-013-4914-6. **Moderator: Theresa**
+
+### July 7, 2021
+Margaret Mitchell, Simone Wu, Andrew Zaldivar, Parker Barnes, Lucy Vasserman, Ben Hutchinson, Elena Spitzer, Inioluwa Deborah Raji, and Timnit Gebru. 2019. [Model Cards for Model Reporting](https://arxiv.org/pdf/1810.03993.pdf). In Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT* '19). Association for Computing Machinery, New York, NY, USA, 220–229. DOI:https://doi.org/10.1145/3287560.3287596. **Moderator: Austin**
 
 ### June 30, 2021
 Avelino, G. et al. [On the abandonment and survival of open source projects: An empirical investigation](https://arxiv.org/pdf/1906.08058.pdf). 2019 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM) (2019): 1-12. **Moderator: Philip**
