@@ -24,8 +24,17 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### August 4, 2021
+### August 25, 2021
 TBD. **Moderator: TBD**
+
+### August 18, 2021
+TBD. **Moderator: TBD**
+
+### August 11, 2021
+Waterman, Michael, James Noble, and George Allan. [How much up-front? A grounded theory of agile architecture](https://ecs.wgtn.ac.nz/foswiki/pub/Main/TechnicalReportSeries/ECSTR15-01.pdf). In 2015 IEEE/ACM 37th IEEE International Conference on Software Engineering, vol. 1, pp. 347-357. IEEE, 2015.. **Moderator: Christian**
+
+### August 4, 2021
+Dilhara, Malinda, Ameya Ketkar, and Danny Dig. [Understanding Software-2.0: A Study of Machine Learning library usage and evolution](https://dl.acm.org/doi/pdf/10.1145/3453478). ACM Transactions on Software Engineering and Methodology (TOSEM) 30, no. 4 (2021): 1-42. **Moderator: Justin**
 
 ### July 28, 2021
 Souti Chattopadhyay, Thomas Zimmermann, and Denae Ford. 2021. [Reel Life vs. Real Life: How Software Developers Share Their Daily Life through Vlogs](https://arxiv.org/pdf/2107.07023.pdf). In Proceedings of the 29th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE ’21), August 23–28, 2021, Athens, Greece. ACM, New York, NY, USA, 12 pages. https://doi.org/10.1145/3468264.3468599. **Moderator: Kimberly**
