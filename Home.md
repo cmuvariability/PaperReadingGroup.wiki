@@ -24,11 +24,17 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### August 25, 2021
+### September 8, 2021
 TBD. **Moderator: TBD**
 
+### September 1, 2021
+Breck, Eric, Neoklis Polyzotis, Sudip Roy, Steven Euijong Whang and Martin A. Zinkevich. [Data Validation for Machine Learning](https://mlsys.org/Conferences/2019/doc/2019/167.pdf). MLSys (2019). **Moderator: Chenyang**
+
+### August 25, 2021
+Haochen He, Zhouyang Jia, Shanshan Li, Erci Xu, Tingting Yu, Yue Yu, Ji Wang, and Xiangke Liao. 2020. [CP-detector: using configuration-related performance properties to expose performance bugs](https://dl.acm.org/doi/10.1145/3324884.3416531). In Proceedings of the 35th IEEE/ACM International Conference on Automated Software Engineering (ASE ’20). Association for Computing Machinery, New York, NY, USA, 623–634. DOI:https://doi.org/10.1145/3324884.3416531. **Moderator: Miguel**
+
 ### August 18, 2021
-TBD. **Moderator: TBD**
+Qiu, H.S., Li, Y.L., Padala, S., Sarma, A. and Vasilescu, B., 2019. [The signals that potential contributors look for when choosing open-source projects](https://dl.acm.org/doi/pdf/10.1145/3359224). Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), pp.1-29. **Moderator: Courtney**
 
 ### August 11, 2021
 Waterman, Michael, James Noble, and George Allan. [How much up-front? A grounded theory of agile architecture](https://ecs.wgtn.ac.nz/foswiki/pub/Main/TechnicalReportSeries/ECSTR15-01.pdf). In 2015 IEEE/ACM 37th IEEE International Conference on Software Engineering, vol. 1, pp. 347-357. IEEE, 2015.. **Moderator: Christian**
