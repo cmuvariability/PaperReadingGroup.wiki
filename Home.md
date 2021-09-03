@@ -24,8 +24,12 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### September 8, 2021
+### September 15, 2021
 TBD. **Moderator: TBD**
+
+### September 8, 2021
+Jacobs, Abigail Z., and Hanna Wallach. [Measurement and fairness](https://dl.acm.org/doi/pdf/10.1145/3442188.3445901
+). In Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency, pp. 375-385. 2021. **Moderator: Nadia**
 
 ### September 1, 2021
 Breck, Eric, Neoklis Polyzotis, Sudip Roy, Steven Euijong Whang and Martin A. Zinkevich. [Data Validation for Machine Learning](https://mlsys.org/Conferences/2019/doc/2019/167.pdf). MLSys (2019). **Moderator: Chenyang**
