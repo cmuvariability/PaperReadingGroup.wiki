@@ -24,8 +24,18 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### September 15, 2021
+
+### October 6, 2021
 TBD. **Moderator: TBD**
+
+### September 29, 2021
+TBD. **Moderator: TBD**
+
+### September 22, 2021
+Jacovi, Alon, Ana Marasović, Tim Miller, and Yoav Goldberg. [Formalizing trust in artificial intelligence: Prerequisites, causes and goals of human trust in AI](https://arxiv.org/pdf/2010.07487.pdf). Proc. FAccT (2021). **Moderator: Courtney**
+
+### September 15, 2021
+Lipton, Z.C., 2018. [The Mythos of Model Interpretability: In machine learning, the concept of interpretability is both important and slippery](https://dl.acm.org/doi/pdf/10.1145/3233231). Queue, 16(3), pp.31-57. **Moderator: Christian**
 
 ### September 8, 2021
 Jacobs, Abigail Z., and Hanna Wallach. [Measurement and fairness](https://dl.acm.org/doi/pdf/10.1145/3442188.3445901
