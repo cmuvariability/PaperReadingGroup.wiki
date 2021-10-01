@@ -14,7 +14,7 @@ The goals of the reading group are:
 The discussion is limited to one hour. The discussion is led by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
 
-**Time and location: Wednesdays 10:00am over Zoom (link is shared in the weekly announcement)** The reading group starts after a short standup meeting (usually 10:05 or 10:10), which external participants are welcome to skip/ignore.
+**Time and location: Wednesdays 11:00am over Zoom and TCS 360 (link is shared in the weekly announcement)** The reading group starts after a short standup meeting (usually 11:05 or 11:10), which external participants are welcome to skip/ignore.
 
 Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
