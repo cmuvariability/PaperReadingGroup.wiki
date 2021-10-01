@@ -29,7 +29,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBD. **Moderator: TBD**
 
 ### September 29, 2021
-TBD. **Moderator: TBD**
+Breck, Eric, et al. [The ML test score: A rubric for ML production readiness and technical debt reduction](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/aad9f93b86b7addfea4c419b9100c6cdd26cacea.pdf). 2017 IEEE International Conference on Big Data (Big Data). IEEE, 2017. **Moderator: Chenyang**
 
 ### September 22, 2021
 Jacovi, Alon, Ana Marasović, Tim Miller, and Yoav Goldberg. [Formalizing trust in artificial intelligence: Prerequisites, causes and goals of human trust in AI](https://arxiv.org/pdf/2010.07487.pdf). Proc. FAccT (2021). **Moderator: Courtney**
