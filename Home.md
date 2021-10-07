@@ -14,7 +14,7 @@ The goals of the reading group are:
 The discussion is limited to one hour. The discussion is led by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
 
-**Time and location: Wednesdays 11:00am over Zoom and TCS 360 (link is shared in the weekly announcement)** The reading group starts after a short standup meeting (usually 11:05 or 11:10), which external participants are welcome to skip/ignore.
+**Time and location: Fridays 11:00am over Zoom and TCS 460 (link is shared in the weekly announcement)** The reading group starts after a short standup meeting (usually 11:05 or 11:10), which external participants are welcome to skip/ignore.
 
 Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
@@ -24,9 +24,17 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-
-### October 6, 2021
+### October 29, 2021
 TBD. **Moderator: TBD**
+
+### October 22, 2021
+TBD. **Moderator: TBD**
+
+### October 15, 2021
+TBD. **Moderator: TBD**
+
+### October 8, 2021
+Pineau, Joelle, et al. [Improving reproducibility in machine learning research (a report from the neurips 2019 reproducibility program)](https://www.jmlr.org/papers/volume22/20-303/20-303.pdf). Journal of Machine Learning Research 22 (2021). **Moderator: Nadia**
 
 ### September 29, 2021
 Breck, Eric, et al. [The ML test score: A rubric for ML production readiness and technical debt reduction](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/aad9f93b86b7addfea4c419b9100c6cdd26cacea.pdf). 2017 IEEE International Conference on Big Data (Big Data). IEEE, 2017. **Moderator: Chenyang**
