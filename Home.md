@@ -24,14 +24,23 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### October 29, 2021
+### November 19, 2021
 TBD. **Moderator: TBD**
+
+### November 12, 2021
+TBD. **Moderator: TBD**
+
+### November 5, 2021
+TBD. **Moderator: TBD**
+
+### October 29, 2021
+J. Wang, T. -Y. KUO, L. Li and A. Zeller, [Assessing and Restoring Reproducibility of Jupyter Notebooks](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9286024). 2020 35th IEEE/ACM International Conference on Automated Software Engineering (ASE), 2020, pp. 138-149. **Moderator: Cindy**
 
 ### October 22, 2021
-TBD. **Moderator: TBD**
+Rodeghero, Paige, Thomas Zimmermann, Brian Houck, and Denae Ford. [Please turn your cameras on: Remote onboarding of software developers during a pandemic](https://arxiv.org/pdf/2011.08130.pdf). In 2021 IEEE/ACM 43rd International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP), pp. 41-50. IEEE, 2021. **Moderator: Courtney**
 
 ### October 15, 2021
-TBD. **Moderator: TBD**
+Muralidhar, Nikhil, Sathappah Muthiah, Patrick Butler, Manish Jain, Yu Yu, Katy Burne, Weipeng Li et al. [Using AntiPatterns to avoid MLOps Mistakes](https://arxiv.org/pdf/2107.00079.pdf). arXiv preprint arXiv:2107.00079 (2021). **Moderator: Chenyang**
 
 ### October 8, 2021
 Pineau, Joelle, et al. [Improving reproducibility in machine learning research (a report from the neurips 2019 reproducibility program)](https://www.jmlr.org/papers/volume22/20-303/20-303.pdf). Journal of Machine Learning Research 22 (2021). **Moderator: Nadia**
