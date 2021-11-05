@@ -14,7 +14,7 @@ The goals of the reading group are:
 The discussion is limited to one hour. The discussion is led by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
 
-**Time and location: Fridays 11:00am over Zoom and TCS 460 (link is shared in the weekly announcement)** The reading group starts after a short standup meeting (usually 11:05 or 11:10), which external participants are welcome to skip/ignore.
+**Time and location: Fridays 11:00 am at TCS 460 (If you need zoom accommodation, send an email to the organizer)** The reading group starts after a short standup meeting (usually 11:05 or 11:10), which external participants are welcome to skip/ignore.
 
 Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
@@ -31,7 +31,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### November 5, 2021
-TBD. **Moderator: TBD**
+Yang, Qian, Jina Suh, Nan-Chen Chen, and Gonzalo Ramos. [Grounding Interactive Machine Learning Tool Design in How Non-Experts Actually Build Models](http://www.audentia-gestion.fr/MICROSOFT/Machine_Teaching_DIS_18.pdf). In Proceedings of the 2018 Designing Interactive Systems Conference, pp. 573-584. 2018. **Moderator: Christian**
 
 ### October 29, 2021
 J. Wang, T. -Y. KUO, L. Li and A. Zeller, [Assessing and Restoring Reproducibility of Jupyter Notebooks](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9286024). 2020 35th IEEE/ACM International Conference on Automated Software Engineering (ASE), 2020, pp. 138-149. **Moderator: Cindy**
