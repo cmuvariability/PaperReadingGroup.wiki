@@ -28,7 +28,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBD. **Moderator: TBD**
 
 ### November 12, 2021
-TBD. **Moderator: TBD**
+Rakova, Bogdana, Jingying Yang, Henriette Cramer, and Rumman Chowdhury. [Where responsible AI meets reality: Practitioner perspectives on enablers for shifting organizational practices](https://dl.acm.org/doi/pdf/10.1145/3449081). Proceedings of the ACM on Human-Computer Interaction 5, no. CSCW1 (2021): 1-23. **Moderator: Nadia**
 
 ### November 5, 2021
 Yang, Qian, Jina Suh, Nan-Chen Chen, and Gonzalo Ramos. [Grounding Interactive Machine Learning Tool Design in How Non-Experts Actually Build Models](http://www.audentia-gestion.fr/MICROSOFT/Machine_Teaching_DIS_18.pdf). In Proceedings of the 2018 Designing Interactive Systems Conference, pp. 573-584. 2018. **Moderator: Christian**
