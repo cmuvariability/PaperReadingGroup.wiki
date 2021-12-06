@@ -24,8 +24,17 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### November 19, 2021
+### December 17, 2021
 TBD. **Moderator: TBD**
+
+### December 10, 2021
+Claes, Maëlick, et al. [Do programmers work at night or during the weekend?](https://dl.acm.org/doi/pdf/10.1145/3180155.3180193). Proceedings of the 40th International Conference on Software Engineering. 2018. **Moderator: Courtney**
+
+### December 3, 2021
+Neville Grech and Yannis Smaragdakis. 2017. [P/Taint: unified points-to and taint analysis](https://yanniss.github.io/ptaint-oopsla17-prelim.pdf). Proc. ACM Program. Lang. 1, OOPSLA, Article 102 (October 2017), 28 pages. **Moderator: Chenyang**
+
+### November 19, 2021
+Gonzalez, Danielle, Thomas Zimmermann, and Nachiappan Nagappan. [The State of the ML-universe: 10 Years of Artificial Intelligence & Machine Learning Software Development on GitHub](https://dl.acm.org/doi/pdf/10.1145/3379597.3387473). In Proceedings of the 17th International Conference on Mining Software Repositories, pp. 431-442. 2020. **Moderator: Cindy**
 
 ### November 12, 2021
 Rakova, Bogdana, Jingying Yang, Henriette Cramer, and Rumman Chowdhury. [Where responsible AI meets reality: Practitioner perspectives on enablers for shifting organizational practices](https://dl.acm.org/doi/pdf/10.1145/3449081). Proceedings of the ACM on Human-Computer Interaction 5, no. CSCW1 (2021): 1-23. **Moderator: Nadia**
