@@ -24,8 +24,17 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### December 17, 2021
+### February 3, 2022
 TBD. **Moderator: TBD**
+
+### January 27, 2022
+TBD. **Moderator: TBD**
+
+### January 20, 2022
+TBD. **Moderator: TBD**
+
+### January 13, 2022
+Sambasivan, N., Kapania, S., Highfill, H., Akrong, D., Paritosh, P., & Aroyo, L. M. (2021, May). [Everyone wants to do the model work, not the data work](https://dl.acm.org/doi/abs/10.1145/3411764.3445518): Data Cascades in High-Stakes AI. In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (pp. 1-15). **Moderator: Christian**
 
 ### December 10, 2021
 Claes, Maëlick, et al. [Do programmers work at night or during the weekend?](https://dl.acm.org/doi/pdf/10.1145/3180155.3180193). Proceedings of the 40th International Conference on Software Engineering. 2018. **Moderator: Courtney**
