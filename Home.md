@@ -25,13 +25,13 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 The archive of discussed papers can be found [[here|Archive]].
 
 ### February 3, 2022
-TBD. **Moderator: TBD**
+Matteo Interlandi, Kshitij Shah, Sai Deep Tetali, Muhammad Ali Gulzar, Seunghyun Yoo, Miryung Kim, Todd Millstein, and Tyson Condie. 2015. [Titian: data provenance support in Spark](http://www.vldb.org/pvldb/vol9/p216-interlandi.pdf). Proc. VLDB Endow. 9, 3 (November 2015), 216–227. **Moderator: Chenyang**
 
 ### January 27, 2022
-TBD. **Moderator: TBD**
+Titov, Sergey D. et al. [ReSplit: Improving the Structure of Jupyter Notebooks by Re-Splitting Their Cells](https://arxiv.org/pdf/2112.14825.pdf). ArXiv abs/2112.14825 (2021). **Moderator: Cindy**
 
 ### January 20, 2022
-TBD. **Moderator: TBD**
+Passi, Samir, and Phoebe Sengers. [Making data science systems work](https://journals.sagepub.com/doi/pdf/10.1177/2053951720939605). Big Data & Society 7, no. 2 (2020): 2053951720939605. **Moderator: Nadia**
 
 ### January 13, 2022
 Sambasivan, N., Kapania, S., Highfill, H., Akrong, D., Paritosh, P., & Aroyo, L. M. (2021, May). [Everyone wants to do the model work, not the data work](https://dl.acm.org/doi/abs/10.1145/3411764.3445518): Data Cascades in High-Stakes AI. In Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems (pp. 1-15). **Moderator: Christian**
