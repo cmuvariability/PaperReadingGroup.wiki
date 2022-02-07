@@ -24,6 +24,9 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### February 10, 2022
+Nurwidyantoro, A., Shahin, M., Chaudron, M. R., Hussain, W., Shams, R., Perera, H., ... & Whittle, J. (2022). [Human values in software development artefacts: A case study on issue discussions in three Android applications](https://www.sciencedirect.com/science/article/pii/S0950584921001828). Information and Software Technology, 141, 106731. **Moderator: Sivana**
+
 ### February 3, 2022
 Matteo Interlandi, Kshitij Shah, Sai Deep Tetali, Muhammad Ali Gulzar, Seunghyun Yoo, Miryung Kim, Todd Millstein, and Tyson Condie. 2015. [Titian: data provenance support in Spark](http://www.vldb.org/pvldb/vol9/p216-interlandi.pdf). Proc. VLDB Endow. 9, 3 (November 2015), 216–227. **Moderator: Chenyang**
 
