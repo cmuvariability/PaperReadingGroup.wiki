@@ -40,7 +40,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### February 17, 2022
-Gerosa, M., Wiese, I., Trinkenreich, B., Link, G., Robles, G., Treude, C., ... & Sarma, A. (2021, May). [The shifting sands of motivation: Revisiting what drives contributors in open source](https://ieeexplore.ieee.org/document/9402044). In 2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE) (pp. 1046-1058). IEEE. **Moderator: Cortney**
+Gerosa, M., Wiese, I., Trinkenreich, B., Link, G., Robles, G., Treude, C., ... & Sarma, A. (2021, May). [The shifting sands of motivation: Revisiting what drives contributors in open source](https://ieeexplore.ieee.org/document/9402044). In 2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE) (pp. 1046-1058). IEEE. **Moderator: Courtney**
 
 ### February 10, 2022
 Nurwidyantoro, A., Shahin, M., Chaudron, M. R., Hussain, W., Shams, R., Perera, H., ... & Whittle, J. (2022). [Human values in software development artefacts: A case study on issue discussions in three Android applications](https://www.sciencedirect.com/science/article/pii/S0950584921001828). Information and Software Technology, 141, 106731. **Moderator: Sivana**
