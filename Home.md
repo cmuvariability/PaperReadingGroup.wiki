@@ -34,10 +34,10 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### March 3, 2022
-TBD. **Moderator: TBD**
+Muiruri, Dennis, Lucy Ellen Lwakatare, Jukka K Nurminen, and Tommi Mikkonen. [Practices and Infrastructures for ML Systems–An Interview Study](https://www.techrxiv.org/articles/preprint/Practices_and_Infrastructures_for_ML_Systems_An_Interview_Study/16939192). Preprint, 2021. **Moderator: Nadia**
 
 ### February 24, 2022
-TBD. **Moderator: TBD**
+Gitelman, Lisa, Virginia Jackson, Daniel Rosenberg, Travis D. Williams, Kevin R. Brine, Mary Poovey, Matthew Stanley et al. [Data bite man: The work of sustaining a long-term study](https://direct.mit.edu/books/book/3992/chapter/166424/Data-Bite-Man-The-Work-of-Sustaining-a-Long-Term). In "Raw Data" Is an Oxymoron, (2013), MIT Press: 147-166. **Moderator: Christian**
 
 ### February 17, 2022
 Gerosa, M., Wiese, I., Trinkenreich, B., Link, G., Robles, G., Treude, C., ... & Sarma, A. (2021, May). [The shifting sands of motivation: Revisiting what drives contributors in open source](https://ieeexplore.ieee.org/document/9402044). In 2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE) (pp. 1046-1058). IEEE. **Moderator: Courtney**
