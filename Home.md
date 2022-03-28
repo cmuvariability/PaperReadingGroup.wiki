@@ -24,14 +24,17 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### March 24, 2022
+### April 7, 2022
 TBD. **Moderator: TBD**
+
+### March 31, 2022
+Zolyomi, A., Begel, A., Waldern, J.F., Tang, J., Barnett, M., Cutrell, E., McDuff, D., Andrist, S. and Morris, M.R., 2019. [Managing stress: The needs of autistic adults in video calling](https://dl.acm.org/doi/pdf/10.1145/3359236). Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), pp.1-29. **Moderator: Courtney**
+
+### March 24, 2022
+Ma'ayan, D., Ni, W., Ye, K., Kulkarni, C. and Sunshine, J., 2020, April. [How domain experts create conceptual diagrams and implications for tool design](https://dl.acm.org/doi/pdf/10.1145/3313831.3376253). In Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (pp. 1-14). **Moderator: Cindy**
 
 ### March 17, 2022
-TBD. **Moderator: TBD**
-
-### March 10, 2022
-TBD. **Moderator: TBD**
+Ross, A., Wu, T.S., Peng, H., Peters, M.E., & Gardner, M. (2021). [Tailor: Generating and Perturbing Text with Semantic Controls](https://arxiv.org/pdf/2107.07150.pdf). ArXiv, abs/2107.07150. **Moderator: Chenyang**
 
 ### March 3, 2022
 Muiruri, Dennis, Lucy Ellen Lwakatare, Jukka K Nurminen, and Tommi Mikkonen. [Practices and Infrastructures for ML Systems–An Interview Study](https://www.techrxiv.org/articles/preprint/Practices_and_Infrastructures_for_ML_Systems_An_Interview_Study/16939192). Preprint, 2021. **Moderator: Nadia**
