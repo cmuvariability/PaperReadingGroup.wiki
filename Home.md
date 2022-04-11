@@ -24,8 +24,18 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### April 7, 2022
+
+### May 5, 2022
 TBD. **Moderator: TBD**
+
+### April 28, 2022
+TBD. **Moderator: TBD**
+
+### April 21, 2022
+TBD. **Moderator: TBD**
+
+### April 14, 2022
+Hofmann, M., Williams, K., Kaplan, T., Valencia, S., Hann, G., Hudson, S.E., Mankoff, J. and Carrington, P., 2019. ["Occupational Therapy is Making" Clinical Rapid Prototyping and Digital Fabrication](https://dl.acm.org/doi/pdf/10.1145/3290605.3300544). In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems (pp. 1-13). **Moderator: Nadia**
 
 ### March 31, 2022
 Zolyomi, A., Begel, A., Waldern, J.F., Tang, J., Barnett, M., Cutrell, E., McDuff, D., Andrist, S. and Morris, M.R., 2019. [Managing stress: The needs of autistic adults in video calling](https://dl.acm.org/doi/pdf/10.1145/3359236). Proceedings of the ACM on Human-Computer Interaction, 3(CSCW), pp.1-29. **Moderator: Courtney**
