@@ -24,17 +24,22 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### May 26, 2022
+TBD. **Moderator: TBD**
+
+### May 19, 2022
+TBD. **Moderator: TBD**
+
+### May 12, 2022
+TBD. **Moderator: TBD**
 
 ### May 5, 2022
-TBD. **Moderator: TBD**
+Boyd, K. L. (2021). [Datasheets for Datasets help ML Engineers Notice and Understand Ethical Issues in Training Data](https://dl.acm.org/doi/pdf/10.1145/3479582). Proceedings of the ACM on Human-Computer Interaction, 5(CSCW2), 1-27. **Moderator: Nadia**
 
 ### April 28, 2022
-TBD. **Moderator: TBD**
+Jain, D., Ngo, H., Patel, P., Goodman, S., Findlater, L., & Froehlich, J. (2020, October). [Soundwatch: Exploring smartwatch-based deep learning approaches to support sound awareness for deaf and hard of hearing users](https://dl.acm.org/doi/pdf/10.1145/3373625.3416991). In The 22nd International ACM SIGACCESS Conference on Computers and Accessibility (pp. 1-13). **Moderator: Christian**
 
 ### April 21, 2022
-TBD. **Moderator: TBD**
-
-### April 14, 2022
 Hofmann, M., Williams, K., Kaplan, T., Valencia, S., Hann, G., Hudson, S.E., Mankoff, J. and Carrington, P., 2019. ["Occupational Therapy is Making" Clinical Rapid Prototyping and Digital Fabrication](https://dl.acm.org/doi/pdf/10.1145/3290605.3300544). In Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems (pp. 1-13). **Moderator: Nadia**
 
 ### March 31, 2022
