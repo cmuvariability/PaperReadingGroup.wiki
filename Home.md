@@ -31,7 +31,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### May 12, 2022
-TBD. **Moderator: TBD**
+T. Wuensche, A. Andrzejak and S. Schwedes, [Detecting Higher-Order Merge Conflicts in Large Software Projects](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9159072). In The 13th International Conference on Software Testing, Validation and Verification (ICST), 2020, pp. 353-363, doi: 10.1109/ICST46399.2020.00043. **Moderator: Paulo**
 
 ### May 5, 2022
 Boyd, K. L. (2021). [Datasheets for Datasets help ML Engineers Notice and Understand Ethical Issues in Training Data](https://dl.acm.org/doi/pdf/10.1145/3479582). Proceedings of the ACM on Human-Computer Interaction, 5(CSCW2), 1-27. **Moderator: Nadia**
