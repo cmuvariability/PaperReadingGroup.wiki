@@ -28,7 +28,7 @@ The archive of discussed papers can be found [[here|Archive]].
 TBD. **Moderator: TBD**
 
 ### May 19, 2022
-TBD. **Moderator: TBD**
+Wang, T., Yang, D., & Wang, X. (2021). [Identifying and mitigating spurious correlations for improving robustness in nlp models](https://arxiv.org/abs/2110.07736). arXiv preprint arXiv:2110.07736. **Moderator: Chenyang**
 
 ### May 12, 2022
 T. Wuensche, A. Andrzejak and S. Schwedes, [Detecting Higher-Order Merge Conflicts in Large Software Projects](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9159072). In The 13th International Conference on Software Testing, Validation and Verification (ICST), 2020, pp. 353-363, doi: 10.1109/ICST46399.2020.00043. **Moderator: Paulo**
