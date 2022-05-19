@@ -24,7 +24,10 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### Jun 2, 2022
+### June 2, 2022
+TBD. **Moderator: TBD**
+
+### May 26, 2022
 TBD. **Moderator: TBD**
 
 ### May 19, 2022
