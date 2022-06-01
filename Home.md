@@ -34,7 +34,7 @@ TBD. **Moderator: TBD**
 TBD. **Moderator: TBD**
 
 ### June 2, 2022
-TBD. **Moderator: TBD**
+G. Avelino, E. Constantinou, M. T. Valente and A. Serebrenik, [On the abandonment and survival of open source projects: An empirical investigation](https://ieeexplore.ieee.org/document/8870181). 2019 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM), 2019, pp. 1-12, doi: 10.1109/ESEM.2019.8870181. **Moderator: Courtney**
 
 ### May 19, 2022
 Wang, T., Yang, D., & Wang, X. (2021). [Identifying and mitigating spurious correlations for improving robustness in nlp models](https://arxiv.org/abs/2110.07736). arXiv preprint arXiv:2110.07736. **Moderator: Chenyang**
