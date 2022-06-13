@@ -28,10 +28,11 @@ The archive of discussed papers can be found [[here|Archive]].
 TBD. **Moderator: TBD**
 
 ### June 16, 2022
-TBD. **Moderator: TBD**
+Tongshuang Wu, Marco Tulio Ribeiro, Jeffrey Heer, and Daniel Weld. 2019. [Errudite: Scalable, Reproducible, and Testable Error Analysis](
+https://aclanthology.org/P19-1073.pdf). In Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics, pages 747–763, Florence, Italy. Association for Computational Linguistics. **Moderator: Chenyang**
 
 ### June 9, 2022
-TBD. **Moderator: TBD**
+Foidl, Harald, Michael Felderer and Rudolf Ramler. [Data Smells: Categories, Causes and Consequences, and Detection of Suspicious Data in AI-based Systems](https://arxiv.org/pdf/2203.10384.pdf). ArXiv abs/2203.10384 (2022): n. pag. **Moderator: Christian**
 
 ### June 2, 2022
 G. Avelino, E. Constantinou, M. T. Valente and A. Serebrenik, [On the abandonment and survival of open source projects: An empirical investigation](https://ieeexplore.ieee.org/document/8870181). 2019 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM), 2019, pp. 1-12, doi: 10.1109/ESEM.2019.8870181. **Moderator: Courtney**
