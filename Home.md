@@ -24,8 +24,24 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### September 7, 2022
+
+### July 28, 2022
+I. Herraiz, J. M. Gonzalez-Barahona, G. Robles and D. M. German, [On the prediction of the evolution of libre software projects](https://ieeexplore.ieee.org/document/4362653), 2007 IEEE International Conference on Software Maintenance, 2007, pp. 405-414, doi: 10.1109/ICSM.2007.4362653.  **Moderator: Emily**
+### July 21, 2022
+Zhang, Shanshan & Benenson, Rodrigo & Omran, Mohamed & Hosang, Jan & Schiele, Bernt. (2016). [How Far are We from Solving Pedestrian Detection?](https://arxiv.org/pdf/1602.01237.pdf). 1259-1267. 10.1109/CVPR.2016.141. **Moderator: Jack**
+
+### July 14, 2022 
+Orr, Will, and Jenny L. Davis. [Attributions of ethical responsibility by Artificial Intelligence practitioners](https://www.tandfonline.com/doi/abs/10.1080/1369118X.2020.1713842). Information, Communication & Society 23, no. 5 (2020): 719-735. **Moderator: Derrick**
+
+### July 7, 2022
+Giuseppe Iaffaldano, Igor Steinmacher, Fabio Calefato, Marco Gerosa, and Filippo Lanubile. 2019. [Why do developers take breaks from contributing to OSS projects? a preliminary analysis](https://arxiv.org/pdf/1903.09528.pdf). In Proceedings of the 2nd International Workshop on Software Health (SoHeal '19). IEEE Press, 9–16. **Moderator: Kavan**
+
+### June 30, 2022
+Sendak, Mark P., William Ratliff, Dina Sarro, Elizabeth Alderton, Joseph Futoma, Michael Gao, Marshall Nichols et al. [Real-World Integration of a Sepsis Deep Learning Technology Into Routine Clinical Care: Implementation Study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7391165/). JMIR medical informatics 8, no. 7 (2020): e15182.  **Moderator: Brandon**
+
 ### June 23, 2022
-TBD. **Moderator: TBD**
+Lemieux, C., Padhye, R., Sen, K., & Song, D.X. (2018). [PerfFuzz: automatically generating pathological inputs](https://rohan.padhye.org/files/perffuzz-issta18.pdf). Proceedings of the 27th ACM SIGSOFT International Symposium on Software Testing and Analysis. **Moderator: Janhvi**
 
 ### June 16, 2022
 Tongshuang Wu, Marco Tulio Ribeiro, Jeffrey Heer, and Daniel Weld. 2019. [Errudite: Scalable, Reproducible, and Testable Error Analysis](
