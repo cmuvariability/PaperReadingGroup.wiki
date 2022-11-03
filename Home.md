@@ -24,10 +24,33 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### October 26, 2022
+Serban, Alexandru Constantin and Joost Visser. [Adapting Software Architectures to Machine Learning Challenges](
+https://arxiv.org/pdf/2105.12422.pdf). 2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER) (2022): 152-163. **Moderator: Nadia**
+
+
+### October 5, 2022
+A. Barrak, E. E. Eghan and B. Adams, [On the Co-evolution of ML Pipelines and Source Code - Empirical Study of DVC Projects](https://ieeexplore.ieee.org/document/9425888), 2021 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER), 2021, pp. 422-433, doi: 10.1109/SANER50967.2021.00046. **Moderator: Haoran**
+
+
+### September 28, 2022
+Mathur, Arunesh, Gunes Acar, Michael J. Friedman, Eli Lucherini, Jonathan Mayer, Marshini Chetty, and Arvind Narayanan. [Dark patterns at scale: Findings from a crawl of 11K shopping websites](https://dl.acm.org/doi/pdf/10.1145/3359183). Proceedings of the ACM on Human-Computer Interaction 3, no. CSCW (2019): 1-32. **Moderator: Christian**
+
+
+### September 21, 2022
+Pengfei Liu, Jinlan Fu, Yang Xiao, Weizhe Yuan, Shuaichen Chang, Junqi Dai, Yixin Liu, Zihuiwen Ye, and Graham Neubig. 2021. [ExplainaBoard: An Explainable Leaderboard for NLP](https://aclanthology.org/2021.acl-demo.34.pdf). In Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing: System Demonstrations, pages 280–289, Online. Association for Computational Linguistics. **Moderator: Chenyang**
+
+### September 14, 2022
+Huang, Xin, et al. [Synthesizing qualitative research in software engineering: A critical review](
+https://dl.acm.org/doi/pdf/10.1145/3180155.3180235 ). Proceedings of the 40th international conference on software engineering. 2018. **Moderator: Courtney**
+
 ### September 7, 2022
+Lee, C.P. (2005). [Between Chaos and Routine: Boundary Negotiating Artifacts in Collaboration](https://doi.org/10.1007/1-4020-4023-7_20). In: Gellersen, H., Schmidt, K., Beaudouin-Lafon, M., Mackay, W. (eds) ECSCW 2005. Springer, Dordrecht. **Moderator: Nadia**
+
 
 ### July 28, 2022
 I. Herraiz, J. M. Gonzalez-Barahona, G. Robles and D. M. German, [On the prediction of the evolution of libre software projects](https://ieeexplore.ieee.org/document/4362653), 2007 IEEE International Conference on Software Maintenance, 2007, pp. 405-414, doi: 10.1109/ICSM.2007.4362653.  **Moderator: Emily**
+
 ### July 21, 2022
 Zhang, Shanshan & Benenson, Rodrigo & Omran, Mohamed & Hosang, Jan & Schiele, Bernt. (2016). [How Far are We from Solving Pedestrian Detection?](https://arxiv.org/pdf/1602.01237.pdf). 1259-1267. 10.1109/CVPR.2016.141. **Moderator: Jack**
 
