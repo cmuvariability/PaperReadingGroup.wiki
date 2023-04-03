@@ -24,6 +24,21 @@ Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### December 7, 2022
+Danilo Monteiro Ribeiro, Marcos Cardoso, Fabio Q. B. da Silva, and César França. [Using qualitative metasummary to synthesize empirical findings in literature reviews](https://dl.acm.org/doi/10.1145/2652524.2652562). In Proceedings of the 8th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM '14), 2014, Article 47, pp. 1-4. **Moderator: Nadia**
+
+### November 30, 2022
+W. Hummer et al. [ModelOps: Cloud-Based Lifecycle Management for Reliable and Trusted AI](https://ieeexplore.ieee.org/document/8790192). 2019 IEEE International Conference on Cloud Engineering (IC2E), 2019, pp. 113-120. **Moderator: Haoran**
+
+### November 16, 2022
+Murty, S., Manning, C. D., Lundberg, S., & Ribeiro, M. T. [Fixing Model Bugs with Natural Language Patches](https://homes.cs.washington.edu/~marcotcr/emnlp22_patches.pdf). arXiv, 2022. **Moderator: Chenyang**
+
+### November 9, 2022
+Nusrat Zahan, Thomas Zimmermann, Patrice Godefroid, Brendan Murphy, Chandra Maddila, and Laurie Williams. [What are weak links in the npm supply chain?](https://dl.acm.org/doi/pdf/10.1145/3510457.3513044) In Proceedings of the 44th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP '22), 2022, pp. 331-340. **Moderator: Courtney**
+
+### November 2, 2022
+H. Barzamini, M. Rahimi, M. Shahzad and H. Alhoori. [Improving Generalizability of ML-enabled Software through Domain Specification](https://ieeexplore.ieee.org/document/9796396). 2022 IEEE/ACM 1st International Conference on AI Engineering – Software Engineering for AI (CAIN), 2022, pp. 181-192. **Moderator: Christian**
+
 ### October 26, 2022
 Serban, Alexandru Constantin and Joost Visser. [Adapting Software Architectures to Machine Learning Challenges](
 https://arxiv.org/pdf/2105.12422.pdf). 2022 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER) (2022): 152-163. **Moderator: Nadia**
