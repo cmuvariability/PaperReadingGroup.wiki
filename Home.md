@@ -14,9 +14,9 @@ The goals of the reading group are:
 The discussion is limited to one hour. The discussion is led by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
 
-**Time and location: Thursday 11am-noon at TCS 460 (remote participation is possible, zoom link on request)** The reading group may start 5 min late after a short standup meeting, which external participants are welcome to skip/ignore.
+**Time and location: Thursday 3-4pm at TCS 360 (remote participation is possible, zoom link on request)** 
 
-Organizer: Nadia Nahar (nadian at andrew dot cmu dot edu)
+Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 **Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list here: https://lists.andrew.cmu.edu/mailman/listinfo/feature-prg**
 
