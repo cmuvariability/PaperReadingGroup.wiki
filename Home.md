@@ -24,6 +24,15 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### August 4, 2023
+Cabrera, Á.A., Fu, E., Bertucci, D., Holstein, K., Talwalkar, A., Hong, J.I. and Perer, A., 2023, April. [Zeno: An interactive framework for behavioral evaluation of machine learning](https://dl.acm.org/doi/pdf/10.1145/3544548.3581268). In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (pp. 1-14). **Moderator: Yining**
+
+### July 27, 2023
+Chen, L., Zaharia, M. and Zou, J., 2023. [How is ChatGPT's behavior changing over time](https://arxiv.org/pdf/2307.09009.pdf)? arXiv preprint arXiv:2307.09009. **Moderator: Wanqin (Francesca) MA**
+
+### July 20, 2023
+Jailton Coelho and Marco Tulio Valente. 2017. [Why modern open source projects fail](https://dl.acm.org/doi/pdf/10.1145/3106237.3106246). In Proceedings of the 2017 11th Joint Meeting on Foundations of Software Engineering (ESEC/FSE 2017). Association for Computing Machinery, New York, NY, USA, 186–196. https://doi.org/10.1145/3106237.3106246. **Moderator: Rachel**
+
 ### July 13, 2023
 Michal Luria. 2023. [Co-Design Perspectives on Algorithm Transparency Reporting: Guidelines and Prototypes](https://dl.acm.org/doi/pdf/10.1145/3593013.3594064). In Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency (FAccT ’23). Association for Computing Machinery, New York, NY, USA, 1076–1087. https://doi.org/10.1145/3593013.3594064. **Moderator: Jenny**
 
