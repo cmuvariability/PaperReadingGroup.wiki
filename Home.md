@@ -24,6 +24,39 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### July 13, 2023
+Michal Luria. 2023. [Co-Design Perspectives on Algorithm Transparency Reporting: Guidelines and Prototypes](https://dl.acm.org/doi/pdf/10.1145/3593013.3594064). In Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency (FAccT ’23). Association for Computing Machinery, New York, NY, USA, 1076–1087. https://doi.org/10.1145/3593013.3594064. **Moderator: Jenny**
+
+### July 6, 2023
+Enrique Larios Vargas, Maurício Aniche, Christoph Treude, Magiel Bruntink, and Georgios Gousios. 2020. [Selecting third-party libraries: the practitioners’ perspective](https://dl.acm.org/doi/10.1145/3368089.3409711). In Proceedings of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE 2020). Association for Computing Machinery, New York, NY, USA, 245–256. https://doi.org/10.1145/3368089.3409711. **Moderator: Lina**
+
+### June 29, 2023
+Zenong Zhang, George Klees, Eric Wang, Michael Hicks, and Shiyi Wei. 2023. [Fuzzing Configurations of Program Options](https://dl.acm.org/doi/pdf/10.1145/3580597). ACM Trans. Softw. Eng. Methodol. 32, 2, Article 53 (March 2023), 21 pages. https://doi.org/10.1145/3580597. **Moderator: Haesue**
+
+### June 22, 2023
+G. Avelino, E. Constantinou, M. T. Valente and A. Serebrenik, [On the abandonment and survival of open source projects: An empirical investigation](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8870181), 2019 ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM), Porto de Galinhas, Brazil, 2019, pp. 1-12, doi: 10.1109/ESEM.2019.8870181. **Moderator: Katrina**
+
+### June 15, 2023
+M. Fourné, D. Wermke, W. Enck, S. Fahl and Y. Acar, [It’s like flossing your teeth: On the Importance and Challenges of Reproducible Builds for Software Supply Chain Security](https://teamusec.de/pdf/conf-oakland-fourne23.pdf), in 2023 IEEE Symposium on Security and Privacy (S&P), San Francisco, CA, US, 2023 pp. 1527-1544. **Moderator: Oreofe**
+
+### June 8, 2023
+[Uncovering the Practices and Opportunities for Cross-functional Collaboration around AI Fairness in Industry Practice](https://www.wesleydeng.com/_files/ugd/61d06f_c82be7516add4662875ae5517ed41e4d.pdf). FAccT '23. **Moderator: Christian**
+
+### May 31, 2023
+Maëlick Claes, Mika V. Mäntylä, Miikka Kuutila, and Bram Adams. 2018. [Do programmers work at night or during the weekend](https://dl.acm.org/doi/pdf/10.1145/3180155.3180193)? In Proceedings of the 40th International Conference on Software Engineering (ICSE '18). Association for Computing Machinery, New York, NY, USA, 705–715. https://doi.org/10.1145/3180155.3180193. **Moderator: Courtney**
+
+### May 4, 2023
+Halpern SA. Medical authority and the culture of rights. [J Health Polit Policy Law](https://muse.jhu.edu/article/175017/pdf). 2004 Aug-Oct;29(4-5):835-52; discussion 1005-19. doi: 10.1215/03616878-29-4-5-835. PMID: 15602848. **Moderator: Nadia**
+
+### April 24, 2023
+Zamfirescu-Pereira, J.D. & Wong, Richmond & Hartmann, Bjoern & Yang, Qian. (2023). [Why Johnny Can't Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts](https://www.researchgate.net/profile/Qian-Yang-19/publication/368577310_Why_Johnny_Can't_Prompt_How_Non-AI_Experts_Try_and_Fail_to_Design_LLM_Prompts/links/63ef6f3519130a1a4a8938ac/Why-Johnny-Cant-Prompt-How-Non-AI-Experts-Try-and-Fail-to-Design-LLM-Prompts.pdf). 10.1145/3544548.3581388. **Moderator: Chenyang**
+
+### April 17, 2023
+Kocksch, Laura, Matthias Korn, Andreas Poller, and Susann Wagenknecht. [Caring for IT security: Accountabilities, moralities, and oscillations in IT security practices](https://dl.acm.org/doi/pdf/10.1145/3274361). Proceedings of the ACM on Human-Computer Interaction 2, no. CSCW (2018): 1-20. **Moderator: Christian**
+
+### April 10, 2023
+Gopen, George D., and Judith A. Swan. [The Science of Scientific Writing](https://www.jstor.org/stable/29774235). American Scientist, vol. 78, no. 6, 1990, pp. 550–58. JSTOR, http://www.jstor.org/stable/29774235. Accessed 4 Apr. 2023. **Moderator: Christian**
+
 ### April 3, 2023
 Riccardo Paccagnella, Kevin Liao, Dave Tian, and Adam Bates. [Logging to the Danger Zone: Race Condition Attacks and Defenses on System Audit Frameworks](https://dl.acm.org/doi/pdf/10.1145/3372297.3417862). In Proceedings of the 2020 ACM SIGSAC Conference on Computer and Communications Security (CCS '20). Association for Computing Machinery, New York, NY, USA, 1551–1574. **Moderator: Nadia**
 
