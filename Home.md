@@ -24,6 +24,12 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Sept 5, 2023
+Dabbish, L., Stuart, C., Tsay, J. and Herbsleb, J., 2012, February. [Social coding in GitHub: transparency and collaboration in an open software repository](https://dl.acm.org/doi/pdf/10.1145/2145204.2145396). In Proceedings of the ACM 2012 conference on computer supported cooperative work (pp. 1277-1286). **Moderator: Haoran**
+
+### August 29, 2023
+Passi, S. and Barocas, S., 2019, January. [Problem formulation and fairness](https://dl.acm.org/doi/pdf/10.1145/3287560.3287567). In Proceedings of the conference on fairness, accountability, and transparency (pp. 39-48). **Moderator: Christian**
+
 ### August 4, 2023
 Cabrera, Á.A., Fu, E., Bertucci, D., Holstein, K., Talwalkar, A., Hong, J.I. and Perer, A., 2023, April. [Zeno: An interactive framework for behavioral evaluation of machine learning](https://dl.acm.org/doi/pdf/10.1145/3544548.3581268). In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (pp. 1-14). **Moderator: Yining**
 
