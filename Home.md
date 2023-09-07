@@ -24,6 +24,10 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+
+### Sept 12, 2023
+Varanasi, R.A. and Goyal, N., 2023, April. [“It is currently hodgepodge”: Examining AI/ML Practitioners’ Challenges during Co-production of Responsible AI Values](https://dl.acm.org/doi/pdf/10.1145/3544548.3580903). In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (pp. 1-17). **Moderator: Nadia**
+
 ### Sept 5, 2023
 Dabbish, L., Stuart, C., Tsay, J. and Herbsleb, J., 2012, February. [Social coding in GitHub: transparency and collaboration in an open software repository](https://dl.acm.org/doi/pdf/10.1145/2145204.2145396). In Proceedings of the ACM 2012 conference on computer supported cooperative work (pp. 1277-1286). **Moderator: Haoran**
 
