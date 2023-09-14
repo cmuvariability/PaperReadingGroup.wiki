@@ -24,6 +24,8 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Sept 19, 2023
+Yu, Yue, et al. [Large Language Model as Attributed Training Data Generator: A Tale of Diversity and Bias](https://arxiv.org/pdf/2306.15895.pdf). arXiv preprint arXiv:2306.15895 (2023). **Moderator: Chenyang**
 
 ### Sept 12, 2023
 Varanasi, R.A. and Goyal, N., 2023, April. [“It is currently hodgepodge”: Examining AI/ML Practitioners’ Challenges during Co-production of Responsible AI Values](https://dl.acm.org/doi/pdf/10.1145/3544548.3580903). In Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (pp. 1-17). **Moderator: Nadia**
