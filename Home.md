@@ -24,6 +24,9 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Oct 3, 2023
+Kula, Raula Gaikovina, et al. [Do developers update their library dependencies? An empirical study on the impact of security advisories on library migration](https://link.springer.com/article/10.1007/s10664-017-9521-5). Empirical Software Engineering 23 (2018): 384-417. **Moderator: Courtney**
+
 ### Sept 19, 2023
 Yu, Yue, et al. [Large Language Model as Attributed Training Data Generator: A Tale of Diversity and Bias](https://arxiv.org/pdf/2306.15895.pdf). arXiv preprint arXiv:2306.15895 (2023). **Moderator: Chenyang**
 
