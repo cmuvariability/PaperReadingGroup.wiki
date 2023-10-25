@@ -24,6 +24,9 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Oct 24, 2023
+Winner, Langdon. [Do artifacts have politics?](https://www.jstor.org/stable/pdf/20024652.pdf). Daedalus (1980): 121-136. **Moderator: Christian**
+
 ### Oct 3, 2023
 Kula, Raula Gaikovina, et al. [Do developers update their library dependencies? An empirical study on the impact of security advisories on library migration](https://link.springer.com/article/10.1007/s10664-017-9521-5). Empirical Software Engineering 23 (2018): 384-417. **Moderator: Courtney**
 
