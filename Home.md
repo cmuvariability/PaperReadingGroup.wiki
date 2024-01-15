@@ -24,6 +24,21 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Dec 13, 2023
+Decan, Alexandre, Tom Mens, and Eleni Constantinou. [On the evolution of technical lag in the npm package dependency network](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8530047). 2018 IEEE International Conference on Software Maintenance and Evolution (ICSME). 2018. **Moderator: Courtney**
+
+### Nov 29, 2023
+Balliu, M., Baudry, B., Bobadilla, S., Ekstedt, M., Monperrus, M., Ron, J., Sharma, A., Skoglund, G., Soto-Valero, C. and Wittlinger, M. [Challenges of Producing Software Bill Of Materials for Java](https://arxiv.org/pdf/2303.11102v2.pdf). arXiv preprint arXiv:2303.11102 (2023). **Moderator: Lirong**
+
+### Nov 22, 2023
+Zimmermann, Markus, et al. [Small world with high risks: A study of security threats in the npm ecosystem](https://www.usenix.org/system/files/sec19-zimmermann.pdf). 28th USENIX Security Symposium (USENIX Security 19). 2019. **Moderator: Hao**
+
+### Nov 7, 2023
+Ehsan, U., Passi, S., Liao, Q.V., Chan, L., Lee, I., Muller, M. and Riedl, M.O. [The who in explainable ai: How ai background shapes perceptions of ai explanations](https://arxiv.org/pdf/2107.13509.pdf). arXiv preprint arXiv:2107.13509 (2021). **Moderator: Nadia**
+
+### Oct 31, 2023
+Guzzi, A., Bacchelli, A., Lanza, M., Pinzger, M. and Van Deursen, A. [Communication in open source software development mailing lists](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6624039&tag=1). In 2013 10th Working Conference on Mining Software Repositories (MSR) (2013): 277-286. **Moderator: Haoran**
+
 ### Oct 24, 2023
 Winner, Langdon. [Do artifacts have politics?](https://www.jstor.org/stable/pdf/20024652.pdf). Daedalus (1980): 121-136. **Moderator: Christian**
 
