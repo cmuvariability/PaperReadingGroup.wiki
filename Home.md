@@ -24,6 +24,19 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Feb 12, 2024
+Buçinca, Zana, et al. [AHA!: Facilitating AI Impact Assessment by Generating Examples of Harms](https://arxiv.org/pdf/2306.03280.pdf). arXiv preprint arXiv:2306.03280 (2023). **Moderator: Nadia**
+
+### Feb 5, 2024
+Khattab, Omar, et al. [Dspy: Compiling declarative language model calls into self-improving pipelines](https://arxiv.org/pdf/2310.03714.pdf
+). arXiv preprint arXiv:2310.03714 (2023). **Moderator: Chenyang**
+
+### Jan 29, 2024
+Unpublished paper draft. **Moderator: Christian**
+
+### Jan 22, 2024
+Liu, Chengwei, et al. [Demystifying the vulnerability propagation and its evolution via dependency trees in the npm ecosystem](https://dl.acm.org/doi/pdf/10.1145/3510003.3510142). Proceedings of the 44th International Conference on Software Engineering. 2022. **Moderator: Hao**
+
 ### Dec 13, 2023
 Decan, Alexandre, Tom Mens, and Eleni Constantinou. [On the evolution of technical lag in the npm package dependency network](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8530047). 2018 IEEE International Conference on Software Maintenance and Evolution (ICSME). 2018. **Moderator: Courtney**
 
