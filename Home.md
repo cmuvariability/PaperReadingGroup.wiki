@@ -24,6 +24,16 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### March 11, 2024
+Feffer, Michael, et al. [Red-Teaming for Generative AI: Silver Bullet or Security Theater?](https://arxiv.org/pdf/2401.15897.pdf). arXiv preprint arXiv:2401.15897 (2024). **Moderator: Christian**
+
+
+### Feb 26, 2024
+Qiu, Huilian Sophie, et al. [The signals that potential contributors look for when choosing open-source projects](https://dl.acm.org/doi/pdf/10.1145/3359224). Proceedings of the ACM on Human-Computer Interaction3.CSCW (2019): 1-29. **Moderator: Courtney**
+
+### Feb 19, 2024
+Mazurek, Michelle L., et al. [Access control for home data sharing: Attitudes, needs and practices](https://dl.acm.org/doi/pdf/10.1145/1753326.1753421). Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. 2010. **Moderator: Lirong**
+
 ### Feb 12, 2024
 Buçinca, Zana, et al. [AHA!: Facilitating AI Impact Assessment by Generating Examples of Harms](https://arxiv.org/pdf/2306.03280.pdf). arXiv preprint arXiv:2306.03280 (2023). **Moderator: Nadia**
 
