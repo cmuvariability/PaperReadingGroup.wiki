@@ -13,7 +13,6 @@ The goals of the reading group are:
 
 The discussion is limited to one hour. The discussion is led by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
-
 **Time and location: Thursday 3-4pm at TCS 360 (remote participation is possible, zoom link on request)** 
 
 Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
@@ -24,9 +23,14 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### March 25, 2024
+Wang, Zijie J., et al. [Farsight: Fostering Responsible AI Awareness During AI Application Prototyping](https://arxiv.org/pdf/2402.15350.pdf). arXiv preprint arXiv:2402.15350 (2024). **Moderator: Nadia**
+
+### March 18, 2024
+Walden, James. [The impact of a major security event on an open source project: The case of OpenSSL](https://dl.acm.org/doi/pdf/10.1145/3379597.3387465). Proceedings of the 17th international conference on mining software repositories. 2020. **Moderator: Hao**
+
 ### March 11, 2024
 Feffer, Michael, et al. [Red-Teaming for Generative AI: Silver Bullet or Security Theater?](https://arxiv.org/pdf/2401.15897.pdf). arXiv preprint arXiv:2401.15897 (2024). **Moderator: Christian**
-
 
 ### Feb 26, 2024
 Qiu, Huilian Sophie, et al. [The signals that potential contributors look for when choosing open-source projects](https://dl.acm.org/doi/pdf/10.1145/3359224). Proceedings of the ACM on Human-Computer Interaction3.CSCW (2019): 1-29. **Moderator: Courtney**
