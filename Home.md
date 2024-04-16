@@ -23,6 +23,9 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### April 8, 2024
+Kim, Tae Soo, et al. [Evallm: Interactive evaluation of large language model prompts on user-defined criteria](https://arxiv.org/pdf/2309.13633.pdf). arXiv preprint arXiv:2309.13633 (2023). **Moderator: Chenyang**
+
 ### March 25, 2024
 Wang, Zijie J., et al. [Farsight: Fostering Responsible AI Awareness During AI Application Prototyping](https://arxiv.org/pdf/2402.15350.pdf). arXiv preprint arXiv:2402.15350 (2024). **Moderator: Nadia**
 
