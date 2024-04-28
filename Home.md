@@ -23,6 +23,12 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### April 29, 2024
+Zhang, Yuxia, et al. [Corporate dominance in open source ecosystems: a case study of OpenStack](https://dl.acm.org/doi/pdf/10.1145/3540250.3549117). Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2022. **Moderator: Courtney**
+
+### April 22, 2024
+Ray, Hirak, et al. [Why Older Adults (Don't) Use Password Managers](https://www.usenix.org/system/files/sec21-ray.pdf). 30th USENIX Security Symposium (USENIX Security 21). 2021. **Moderator: Lirong**
+
 ### April 8, 2024
 Kim, Tae Soo, et al. [Evallm: Interactive evaluation of large language model prompts on user-defined criteria](https://arxiv.org/pdf/2309.13633.pdf). arXiv preprint arXiv:2309.13633 (2023). **Moderator: Chenyang**
 
