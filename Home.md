@@ -23,6 +23,21 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### June 18, 2024
+Kohno, Tadayoshi, Yasemin Acar, and Wulf Loh. [Ethical frameworks and computer security trolley problems: Foundations for conversations](https://www.usenix.org/system/files/usenixsecurity23-kohno.pdf). 32nd USENIX Security Symposium (USENIX Security 23). pp. 5145-5162. 2023. **Moderator: Joshua**
+
+### June 12, 2024
+Bhatt, Umang, Alice Xiang, Shubham Sharma, Adrian Weller, Ankur Taly, Yunhan Jia, Joydeep Ghosh, Ruchir Puri, José MF Moura, and Peter Eckersley. [Explainable machine learning in deployment](https://dl.acm.org/doi/pdf/10.1145/3351095.3375624). In Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency, pp. 648-657. 2020. **Moderator: Nadia**
+
+### June 5, 2024
+Elizabeth Lin, Igibek Koishybayev, Trevor Dunlap, William Enck, and Alexandros Kapravelos, [UntrustIDE: Exploiting Weaknesses in VS Code Extensions](https://www.ndss-symposium.org/ndss-paper/untrustide-exploiting-weaknesses-in-vs-code-extensions/), in Proceedings of the ISOC Network and Distributed Systems Symposium (NDSS), Feb. 2024. **Moderator: Hao**
+
+### May 29, 2024
+Guizani, Mariam, Aileen Abril Castro-Guzman, Anita Sarma, and Igor Steinmacher. [Rules of Engagement: Why and How Companies Participate in OSS](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10172804). In 2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE), pp. 2617-2629. IEEE, 2023. **Moderator: Courtney**
+
+### May 13, 2024
+Du, Kun, et al. [Understanding promotion-as-a-service on GitHub](https://dl.acm.org/doi/pdf/10.1145/3427228.3427258). Proceedings of the 36th Annual Computer Security Applications Conference. 2020. **Moderator: Hao**
+
 ### April 29, 2024
 Zhang, Yuxia, et al. [Corporate dominance in open source ecosystems: a case study of OpenStack](https://dl.acm.org/doi/pdf/10.1145/3540250.3549117). Proceedings of the 30th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2022. **Moderator: Courtney**
 
