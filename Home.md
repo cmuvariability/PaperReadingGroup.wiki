@@ -23,6 +23,24 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### Nov 4, 2024
+Liang, Jenny T., et al. [Prompts are programs too! Understanding how developers build software containing prompts](https://arxiv.org/pdf/2409.12447). *arXiv preprint* arXiv:2409.12447 (2024). **Moderator: Nadia**
+
+### Oct 28, 2024
+Rismani, Shalaleh, et al. [Beyond the ML Model: Applying Safety Engineering Frameworks to Text-to-Image Development](https://dl.acm.org/doi/pdf/10.1145/3600211.3604685). *Proceedings of the 2023 AAAI/ACM Conference on AI, Ethics, and Society*. 2023. **Moderator: Yining**
+
+### Oct 21, 2024
+Mirhosseini, Samim, and Chris Parnin. [Can automated pull requests encourage software developers to upgrade out-of-date dependencies?](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8115621). *2017 32nd IEEE/ACM International Conference on Automated Software Engineering (ASE)*. IEEE, 2017. **Moderator: Courtney**
+
+### Oct 7, 2024
+Moqri, Mahdi, et al. [Effect of “following” on contributions to open source communities](https://www.tandfonline.com/doi/pdf/10.1080/07421222.2018.1523605). *Journal of Management Information Systems* 35.4 (2018): 1188-1217. **Moderator: Hao**
+
+### Sep 16, 2024
+Shankar, Shreya, et al. [Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences](https://arxiv.org/pdf/2404.12272). *arXiv preprint* arXiv:2404.12272 (2024). **Moderator: Chenyang**
+
+### Sep 9, 2024
+Slovic, Paul. [Perception of risk](https://pages.ucsd.edu/~aronatas/project/academic/risk%20slovic.pdf). *Science* 236, no. 4799 (1987): 280-285. 
+**Moderator: Christian**
 
 ### July 23, 2024
 Beutel, Alex, et al. [Copycatch: stopping group attacks by spotting lockstep behavior in social networks](https://alexbeutel.com/papers/www2013_copycatch.pdf). *Proceedings of the 22nd International Conference on World Wide Web.* 2013. **Moderator: Felix**
