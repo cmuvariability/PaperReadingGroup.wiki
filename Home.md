@@ -23,6 +23,26 @@ Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+
+### July 23, 2024
+Beutel, Alex, et al. [Copycatch: stopping group attacks by spotting lockstep behavior in social networks](https://alexbeutel.com/papers/www2013_copycatch.pdf). *Proceedings of the 22nd International Conference on World Wide Web.* 2013. **Moderator: Felix**
+
+### July 17, 2024
+Jacovi, Alon, et al. [Formalizing trust in artificial intelligence: Prerequisites, causes and goals of human trust in AI](https://mycourses.aalto.fi/pluginfile.php/1903876/course/section/223217/Jacovi%20et%20al.%20-%202021%20-%20Formalizing%20Trust%20in%20Artificial%20Intelligence%20Prer.pdf). *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency.* 2021. 
+**Moderator: Aiden**
+
+### July 10, 2024
+Lipton, Zachary C. [The mythos of model interpretability: In machine learning, the concept of interpretability is both important and slippery](https://dl.acm.org/doi/pdf/10.1145/3236386.3241340). *Queue* 16.3 (2018): 31-57. 
+**Moderator: Jacob**
+
+### July 3, 2024
+Ronanki, K., Berger, C., & Horkoff, J. [Investigating ChatGPT’s potential to assist in requirements elicitation processes](https://arxiv.org/pdf/2307.07381). In *2023 49th Euromicro Conference on Software Engineering and Advanced Applications (SEAA)* (pp. 354-361). IEEE. 
+**Moderator: Maria**
+
+### June 26, 2024
+Schueller, William, and Johannes Wachs. [Modeling interconnected social and technical risks in open source software ecosystems](https://journals.sagepub.com/doi/10.1177/26339137241231912). Collective Intelligence 3.1 (2024): 26339137241231912. 
+**Moderator: Noah**
+
 ### June 18, 2024
 Kohno, Tadayoshi, Yasemin Acar, and Wulf Loh. [Ethical frameworks and computer security trolley problems: Foundations for conversations](https://www.usenix.org/system/files/usenixsecurity23-kohno.pdf). 32nd USENIX Security Symposium (USENIX Security 23). pp. 5145-5162. 2023. **Moderator: Joshua**
 
