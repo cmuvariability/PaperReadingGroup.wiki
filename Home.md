@@ -13,15 +13,24 @@ The goals of the reading group are:
 
 The discussion is limited to one hour. The discussion is led by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
-**Time and location: Thursday 3-4pm at TCS 360 (remote participation is possible, zoom link on request)** 
+**Time and location: Monday 11am-12pm at TCS 360 (remote participation is possible, zoom link on request)** 
 
-Coordinator: Chenyang Yang (cyang3 at andrew dot cmu dot edu)
+Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 **Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list here: https://lists.andrew.cmu.edu/mailman/listinfo/feature-prg**
 
 ## Agenda 
 
 The archive of discussed papers can be found [[here|Archive]].
+
+### Dec 2, 2024
+Devanbu, Prem, Thomas Zimmermann, and Christian Bird. [Belief & evidence in empirical software engineering](https://dl.acm.org/doi/pdf/10.1145/2884781.2884812). Proceedings of the 38th international conference on software engineering. 2016. **Moderator: Hao**
+
+### Nov 25, 2024
+Shankar, Shreya, Aditya G. Parameswaran, and Eugene Wu. [DocETL: Agentic Query Rewriting and Evaluation for Complex Document Processing](https://arxiv.org/pdf/2410.12189). arXiv preprint arXiv:2410.12189 (2024). **Moderator: Chenyang**
+
+### Nov 11, 2024
+Feng, Nick, et al. [Normative Requirements Operationalization with Large Language Models](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10628513). 2024 IEEE 32nd International Requirements Engineering Conference (RE). IEEE, 2024. **Moderator: Christian**
 
 ### Nov 4, 2024
 Liang, Jenny T., et al. [Prompts are programs too! Understanding how developers build software containing prompts](https://arxiv.org/pdf/2409.12447). *arXiv preprint* arXiv:2409.12447 (2024). **Moderator: Nadia**
