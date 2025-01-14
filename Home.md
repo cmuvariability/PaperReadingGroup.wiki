@@ -23,7 +23,7 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### Dec 2, 2024
+### Dec 9, 2024
 Paradis, Elise, et al. [How much does AI impact development speed? An enterprise-based randomized controlled trial](https://arxiv.org/pdf/2410.12944). arXiv preprint arXiv:2410.12944 (2024). **Moderator: Courtney**
 
 ### Dec 2, 2024
