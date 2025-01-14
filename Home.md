@@ -24,6 +24,9 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Dec 2, 2024
+Paradis, Elise, et al. [How much does AI impact development speed? An enterprise-based randomized controlled trial](https://arxiv.org/pdf/2410.12944). arXiv preprint arXiv:2410.12944 (2024). **Moderator: Courtney**
+
+### Dec 2, 2024
 Devanbu, Prem, Thomas Zimmermann, and Christian Bird. [Belief & evidence in empirical software engineering](https://dl.acm.org/doi/pdf/10.1145/2884781.2884812). Proceedings of the 38th international conference on software engineering. 2016. **Moderator: Hao**
 
 ### Nov 25, 2024
