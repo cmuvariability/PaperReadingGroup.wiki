@@ -24,6 +24,13 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 The archive of discussed papers can be found [[here|Archive]].
 
 ### Jan 17, 2025
+Ding, Yangruibo, et al. [Vulnerability detection with code language models: How far are we](https://arxiv.org/pdf/2403.18624)? arXiv preprint arXiv:2403.18624 (2024). **Moderator: Christian**
+
+### Jan 31, 2025
+Parnin, Chris, et al. [Building Your Own Product Copilot: Challenges, Opportunities, and Needs](https://arxiv.org/pdf/2312.14231). arXiv preprint arXiv:2312.14231 (2023). **Moderator: Nadia**
+
+
+### Jan 17, 2025
 Rismani, Shalaleh, et al. [From plane crashes to algorithmic harm: applicability of safety engineering frameworks for responsible ML](https://dl.acm.org/doi/pdf/10.1145/3544548.3581407). Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems. 2023. **Moderator: Yining**
 
 ### Dec 9, 2024
