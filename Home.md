@@ -23,12 +23,20 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
-### Jan 17, 2025
+### Mar 14, 2025
+Hossain, Soneya Binta, and Matthew Dwyer. [Togll: Correct and strong test oracle generation with llms](https://arxiv.org/pdf/2405.03786). arXiv preprint arXiv:2405.03786 (2024). **Moderator: Alex**
+
+### Feb 21, 2025
+Rouge, Phoebe, et al. [Checkout checkup: Misuse of payment data from web skimming](https://plaintextresponse.com/static/papers/ecrime2020-rouge.pdf). 2020. **Moderator: Hao**
+
+### Feb 14, 2025
+Titzer, Ben L., et al. [Flexible Non-intrusive Dynamic Instrumentation for WebAssembly](https://dl.acm.org/doi/abs/10.1145/3620666.3651338). Proceedings of the 29th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 3. 2024. **Moderator: Chenyang**
+
+### Feb 7, 2025
 Ding, Yangruibo, et al. [Vulnerability detection with code language models: How far are we](https://arxiv.org/pdf/2403.18624)? arXiv preprint arXiv:2403.18624 (2024). **Moderator: Christian**
 
 ### Jan 31, 2025
 Parnin, Chris, et al. [Building Your Own Product Copilot: Challenges, Opportunities, and Needs](https://arxiv.org/pdf/2312.14231). arXiv preprint arXiv:2312.14231 (2023). **Moderator: Nadia**
-
 
 ### Jan 17, 2025
 Rismani, Shalaleh, et al. [From plane crashes to algorithmic harm: applicability of safety engineering frameworks for responsible ML](https://dl.acm.org/doi/pdf/10.1145/3544548.3581407). Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems. 2023. **Moderator: Yining**
