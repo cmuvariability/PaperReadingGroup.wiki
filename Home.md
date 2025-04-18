@@ -23,6 +23,15 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### April 18, 2025
+South, Tobin, et al. [Authenticated Delegation and Authorized AI Agents](https://arxiv.org/abs/2501.09674). arXiv preprint arXiv:2501.09674 (2025). **Moderator: Yining**
+
+### Mar 28, 2025
+Németh, Brigitta, and Johannes Wachs. [Anchor Sponsor Firms in Open Source Software Ecosystems](https://arxiv.org/pdf/2502.09060). arXiv preprint arXiv:2502.09060 (2025). **Moderator: Hao**
+
+### Mar 21, 2025
+Perry, Neil, et al. [Do users write more insecure code with ai assistants?](https://dl.acm.org/doi/pdf/10.1145/3576915.3623157). arXiv preprint arXiv:2211.03622 (2022). **Moderator: Courtney**
+
 ### Mar 14, 2025
 Hossain, Soneya Binta, and Matthew Dwyer. [Togll: Correct and strong test oracle generation with llms](https://arxiv.org/pdf/2405.03786). arXiv preprint arXiv:2405.03786 (2024). **Moderator: Alex**
 
