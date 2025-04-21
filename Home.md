@@ -23,6 +23,9 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### April 25, 2025
+Wang, Chenyu, et al. [Quality assurance for artificial intelligence: A study of industrial concerns, challenges and best practices](https://arxiv.org/pdf/2402.16391). arXiv preprint arXiv:2402.16391 (2024). **Moderator: Nadia**
+
 ### April 18, 2025
 South, Tobin, et al. [Authenticated Delegation and Authorized AI Agents](https://arxiv.org/abs/2501.09674). arXiv preprint arXiv:2501.09674 (2025). **Moderator: Yining**
 
