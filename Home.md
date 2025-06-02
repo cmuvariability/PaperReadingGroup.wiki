@@ -23,6 +23,15 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### June 6, 2025
+Shankar, Shreya, et al. [We Have No Idea How Models will Behave in Production until Production": How Engineers Operationalize Machine Learning](https://dl.acm.org/doi/pdf/10.1145/3653697). Proceedings of the ACM on Human-Computer Interaction 8.CSCW1 (2024): 1-34. **Moderator: Yining**
+
+### May 16, 2025
+Shao, Yuchen, et al. [Are LLMs Correctly Integrated into Software Systems](https://arxiv.org/pdf/2407.05138)? 2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE). IEEE Computer Society, 2025. **Moderator: Alex**
+
+### May 9, 2025
+Ayoola, Bimpe, et al. [User Personas Improve Social Sustainability by Encouraging Software Developers to Deprioritize Antisocial Features](https://arxiv.org/pdf/2412.10672). arXiv preprint arXiv:2412.10672 (2024). **Moderator: Christian**
+
 ### April 25, 2025
 Wang, Chenyu, et al. [Quality assurance for artificial intelligence: A study of industrial concerns, challenges and best practices](https://arxiv.org/pdf/2402.16391). arXiv preprint arXiv:2402.16391 (2024). **Moderator: Nadia**
 
