@@ -23,6 +23,25 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### July 25, 2025
+Wang, Jianwei, et al. [LLM-based HSE Compliance Assessment: Benchmark, Performance, and Advancements](https://arxiv.org/pdf/2505.22959v1.pdf). *arXiv preprint* arXiv:2505.22959 (2025). **Moderator: Erica**
+
+
+### July 18, 2025
+Ahmed, Toufique, et al. [Can LLMs replace manual annotation of software engineering artifacts?](https://arxiv.org/pdf/2408.05534). *2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)*. IEEE, 2025. **Moderator: Jofred**
+
+### July 11, 2025
+Ginart, Tony, Martin Jinye Zhang, and James Zou. [Mldemon: Deployment monitoring for machine learning systems](https://arxiv.org/pdf/2104.13621). *International Conference on Artificial Intelligence and Statistics*. PMLR, 2022. **Moderator: Jason**
+
+### June 27, 2025
+Costa, Manuel, et al. [Securing AI Agents with Information-Flow Control](https://arxiv.org/pdf/2505.23643) *arXiv preprint* arXiv:2505.23643 (2025). **Moderator: Aarya**
+
+### June 20, 2025
+Pedro, Rodrigo, et al. [From prompt injections to sql injection attacks: How protected is your llm-integrated web application?](https://arxiv.org/pdf/2308.01990) *arXiv preprint* arXiv:2308.01990 (2023). **Moderator: Abhi**
+
+### June 13, 2025
+Protschky, Dominik, et al. [What Gets Measured Gets Improved: Monitoring Machine Learning Applications in their Production Environments.](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10886935&tag=1) *IEEE Access* (2025). **Moderator: Nadia**
+
 ### June 6, 2025
 Shankar, Shreya, et al. [We Have No Idea How Models will Behave in Production until Production": How Engineers Operationalize Machine Learning](https://dl.acm.org/doi/pdf/10.1145/3653697). Proceedings of the ACM on Human-Computer Interaction 8.CSCW1 (2024): 1-34. **Moderator: Yining**
 
