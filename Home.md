@@ -23,6 +23,26 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### October 28, 2025
+Wang, Haoyu, et al. [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://arxiv.org/abs/2503.18666). *arXiv preprint* arXiv:2503.18666 (2025). **Moderator: Yining**
+
+
+### October 7, 2025  
+Choudhuri, Rudrajit, et al. [What Guides Our Choices? Modeling Developers’ Trust and Behavioral Intentions Towards GenAI](https://arxiv.org/pdf/2409.04099). *Proceedings of the 47th IEEE/ACM International Conference on Software Engineering (ICSE)* (2025). **Moderator: Nadia**
+
+### September 23, 2025
+Xiao, Tao, et al. [Self-admitted GenAI Usage in Open-Source Software](https://arxiv.org/pdf/2507.10422). *arXiv preprint* arXiv:2507.10422 (2025). **Moderator: Hao**
+
+
+### September 16, 2025
+Feng, et al. [Charting Uncertain Waters: A Socio-Technical Framework for Navigating GenAI’s Impact on Open Source Communities](https://arxiv.org/pdf/2508.04921). *arXiv preprint* arXiv:2508.04921 (2025). **Moderator: Courtney**
+
+### September 9, 2025
+Buyl, Maarten, et al. [AI Alignment at Your Discretion](https://arxiv.org/pdf/2502.10441). *Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency* (2025). **Moderator: Chenyang**
+
+### September 2, 2025
+Becker, Joel, Nate Rush, Elizabeth Barnes, and David Rein. [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://arxiv.org/abs/2507.09089). *arXiv preprint* arXiv:2507.09089 (2025). **Moderator: Christian**
+
 ### July 25, 2025
 Wang, Jianwei, et al. [LLM-based HSE Compliance Assessment: Benchmark, Performance, and Advancements](https://arxiv.org/pdf/2505.22959v1.pdf). *arXiv preprint* arXiv:2505.22959 (2025). **Moderator: Erica**
 
