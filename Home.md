@@ -23,9 +23,23 @@ Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
 
 The archive of discussed papers can be found [[here|Archive]].
 
+### December 16, 2025
+Tian, Zhao, et al. [Aligning Requirement for Large Language Model’s Code Generation](https://arxiv.org/abs/2509.01313). *arXiv preprint* arXiv:2509.01313 (2025). **Moderator: Nadia**
+
+### December 9, 2025
+Sarkar, Suproteem K., et al. [AI Agents, Productivity, and Higher-Order Thinking: Early Evidence From Software Development](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5713646). *SSRN working paper* (2025). **Moderator: Hao He**
+
+### December 2, 2025
+White, Jules, et al. [ChatGPT Prompt Patterns for Improving Code Quality, Refactoring, Requirements Elicitation, and Software Design](https://arxiv.org/abs/2303.07839). *Generative AI for Effective Software Development*. Springer Nature Switzerland (2024), pp. 71–108. **Moderator: Courtney Miller**
+
+### November 18, 2025
+Sporsem, T., et al. [Clash of Requirements: Users First vs. Model First](https://dl.acm.org/doi/10.1145/3696630.3731668). *Proceedings of the ACM Symposium on Foundations of Software Engineering (FSE)* (2025). **Moderator: Christian Kästner**
+
+### November 11, 2025
+Wang, Zora Zhiruo, et al. [How Do AI Agents Do Human Work? Comparing AI and Human Workflows Across Diverse Occupations](https://arxiv.org/abs/2510.22780). *arXiv preprint* arXiv:2510.22780 (2025). **Moderator: Chenyang Yang**
+
 ### October 28, 2025
 Wang, Haoyu, et al. [AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents](https://arxiv.org/abs/2503.18666). *arXiv preprint* arXiv:2503.18666 (2025). **Moderator: Yining**
-
 
 ### October 7, 2025  
 Choudhuri, Rudrajit, et al. [What Guides Our Choices? Modeling Developers’ Trust and Behavioral Intentions Towards GenAI](https://arxiv.org/pdf/2409.04099). *Proceedings of the 47th IEEE/ACM International Conference on Software Engineering (ICSE)* (2025). **Moderator: Nadia**
