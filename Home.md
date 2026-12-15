@@ -13,15 +13,83 @@ The goals of the reading group are:
 
 The discussion is limited to one hour. The discussion is led by a moderator, who may also set a focus for the discussion. The moderator will kick off the meeting by giving a short summary of the paper and raising a few points for discussion. The moderator should try to incorporate all participants into the discussion. The moderator role rotates through all participants. The moderator is encouraged to help with the selection of a paper that week.
 
-**Time and location: Monday 11am-12pm at TCS 360 (remote participation is possible, zoom link on request)** 
-
-Coordinator: Nadia Nahar (nadian at andrew dot cmu dot edu)
-
-**Subscribe for announcements on the feature-prg@lists.andrew.cmu.edu mailing list here: https://lists.andrew.cmu.edu/mailman/listinfo/feature-prg**
-
 ## Agenda 
 
 The archive of discussed papers can be found [[here|Archive]].
+
+
+### December 7, 2026
+Lin, Wenhao, et al. [DreamGuard: Efficient Runtime Guardrail for LLM Agents via Risk-Aware World Model](https://arxiv.org/abs/2608.05695). *arXiv preprint* arXiv:2608.05695 (2026). **Moderator: Yining**
+ 
+### November 30, 2026
+Ojewale, Victor, and Suresh Venkatasubramanian. [Designing for Doubt: The Case for Informed Abstention in Autonomous Agents](https://ojs.aaai.org/index.php/AIES/article/view/43281). *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society (AIES)* 9(3) (2026). **Moderator: Christian**
+ 
+### November 23, 2026
+Mathai, Alex, et al. [TRIM: Reducing AI-Generated CodeSlop via Agent Trajectory Minimization](https://arxiv.org/abs/2607.18161). *arXiv preprint* arXiv:2607.18161 (2026). **Moderator: Shyam**
+ 
+### November 16, 2026
+Wang, Peiran, Ying Li, and Yuan Tian. [Reframing LLM Agent Security as an Agent-Human Interaction Problem](https://arxiv.org/abs/2605.24309). *arXiv preprint* arXiv:2605.24309 (2026). **Moderator: Yining**
+ 
+### November 9, 2026
+Narayanan, Arvind, and Sayash Kapoor. [AI as Normal Technology](https://knightcolumbia.org/content/ai-as-normal-technology). *Knight First Amendment Institute at Columbia University* (2025). **Moderator: Christian**
+ 
+### November 3, 2026
+Demirer, Mert, Leon Musolff, and Liyuan Yang. [Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools](https://www.nber.org/papers/w35275). *NBER Working Paper* No. 35275 (2026). **Moderator: Shyam**
+ 
+### October 27, 2026
+Cranor, Lorrie Faith. [A Framework for Reasoning About the Human in the Loop](https://www.usenix.org/event/upsec08/tech/full_papers/cranor/cranor.pdf). *Usability, Psychology, and Security (UPSEC '08)*. USENIX (2008). **Moderator: Yining**
+ 
+### October 20, 2026
+Robillard, Martin P., et al. [Communicating Study Design Trade-offs in Software Engineering](https://dl.acm.org/doi/full/10.1145/3649598). *ACM Transactions on Software Engineering and Methodology* 33(5) (2024). **Moderator: Christian**
+ 
+### September 29, 2026
+Bouras, Dimitrios Stamatios, et al. [HoarePrompt: Structural Reasoning About Program Correctness in Natural Language](https://arxiv.org/abs/2503.19599). *arXiv preprint* arXiv:2503.19599 (2025). **Moderator: Shyam**
+ 
+### September 22, 2026
+Sun, Weifeng, et al. [How Reasoning Shapes Social Bias in LLM-Generated Code?](https://arxiv.org/abs/2608.06829). *arXiv preprint* arXiv:2608.06829 (2026). **Moderator: Shyam**
+ 
+### September 15, 2026
+Trivedi, Priyansh, and Olivier Schmitt. [Does Code Cleanliness Affect Coding Agents? A Controlled Minimal-Pair Study](https://arxiv.org/abs/2605.20049). *arXiv preprint* arXiv:2605.20049 (2026). **Moderator: Niru**
+ 
+### September 1, 2026
+Zheng, Yusheng, et al. [ActPlane: Programmable OS-Level Policy Enforcement for Agent Harnesses](https://arxiv.org/abs/2606.25189). *arXiv preprint* arXiv:2606.25189 (2026). **Moderator: Yining**
+ 
+### April 28, 2026
+Lim, Brian Y., et al. [Diagrammatization and Abduction to Improve AI Interpretability With Domain-Aligned Explanations for Medical Diagnosis](https://dl.acm.org/doi/full/10.1145/3706598.3714058). *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems (CHI)* (2025). **Moderator: Nadia**
+ 
+### April 21, 2026
+Bem, Daryl J. [Writing the Empirical Journal Article](https://psychology.yale.edu/sites/default/files/bemempirical.pdf). In M. P. Zanna & J. M. Darley (Eds.), *The Compleat Academic: A Practical Guide for the Beginning Social Scientist* (pp. 171–201). Random House (1987). **Moderator: Christian**
+ 
+### April 7, 2026
+Koren, Miklós, et al. [Vibe Coding Kills Open Source](https://zenodo.org/records/19374601). *Preprint*, Zenodo (2026). **Moderator: Christian**
+ 
+### March 31, 2026
+Agrawal, Lakshya A., et al. [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457). *International Conference on Learning Representations (ICLR)* (2026). **Moderator: Chenyang**
+ 
+### March 24, 2026
+Gloaguen, Thibaud, et al. [Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?](https://arxiv.org/abs/2602.11988). *arXiv preprint* arXiv:2602.11988 (2026). **Moderator: Courtney**
+ 
+### March 10, 2026
+Li, Peiran, et al. [Traversal-as-Policy: Log-Distilled Gated Behavior Trees as Externalized, Verifiable Policies for Safe, Robust, and Efficient Agents](https://arxiv.org/abs/2603.05517). *arXiv preprint* arXiv:2603.05517 (2026). **Moderator: Yining**
+ 
+### February 24, 2026
+Guo, Jinyao, et al. [RepoAudit: An Autonomous LLM-Agent for Repository-Level Code Auditing](https://arxiv.org/abs/2501.18160). *arXiv preprint* arXiv:2501.18160 (2025). **Moderator: Christian**
+ 
+### February 17, 2026
+Chen, Simin, Yixin He, Suman Jana, and Baishakhi Ray. [Red Teaming Program Repair Agents: When Correct Patches can Hide Vulnerabilities](https://arxiv.org/abs/2509.25894). *arXiv preprint* arXiv:2509.25894 (2025). **Moderator: Nadia**
+ 
+### February 10, 2026
+Xia, Chunqiu Steven, et al. [Demystifying LLM-Based Software Engineering Agents](https://dl.acm.org/doi/abs/10.1145/3715754). *Proceedings of the ACM on Software Engineering* 2(FSE) (2025). **Moderator: Christian**
+ 
+### February 3, 2026
+Brynjolfsson, Erik, Bharat Chandar, and Ruyu Chen. [Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/). *Stanford Digital Economy Lab working paper* (2025). **Moderator: Hao**
+ 
+### January 20, 2026
+Ouyang, Siru, et al. [ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](https://arxiv.org/abs/2509.25140). *International Conference on Learning Representations (ICLR)* (2026). **Moderator: Chenyang**
+ 
+### January 13, 2026
+Kamath, Adharsh, et al. [Enforcing Temporal Constraints for LLM Agents](https://arxiv.org/abs/2512.23738). *arXiv preprint* arXiv:2512.23738 (2025). **Moderator: Yining**
+ 
 
 ### December 16, 2025
 Tian, Zhao, et al. [Aligning Requirement for Large Language Model’s Code Generation](https://arxiv.org/abs/2509.01313). *arXiv preprint* arXiv:2509.01313 (2025). **Moderator: Nadia**
